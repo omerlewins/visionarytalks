@@ -40,6 +40,12 @@ const netWorthCovers = new Set([
   "sanjay-mehrotra-net-worth",
   "brian-moynihan-net-worth",
   "darren-woods-net-worth",
+  "who-owns-panda-express",
+  "discord-ipo",
+  "who-owns-wawa",
+  "who-owns-skims",
+  "waymo-stock",
+  "who-owns-five-guys",
 ]);
 export function storyFeaturedImage(s: Story) {
   const coverSlug = s.path.replace(/\//g, "");

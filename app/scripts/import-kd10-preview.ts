@@ -317,6 +317,23 @@ const batches = {
     );
   },
   // November 2026: Middle East PR agency leaders guide.
+  // November 2026 private company valuation and ownership deep dives.
+  "private-2026-11": async () => {
+    const dir = "growth/articles/2026-11-private/";
+    const pages: [string, Input["kind"], string][] = [
+      ["who-owns-panda-express", "ownership", "Ownership"],
+      ["discord-ipo", "article", "Money"],
+      ["who-owns-wawa", "ownership", "Ownership"],
+      ["who-owns-skims", "ownership", "Ownership"],
+      ["waymo-stock", "article", "Money"],
+      ["who-owns-five-guys", "ownership", "Ownership"],
+    ];
+    return Promise.all(
+      pages.map(([file, kind, category]) =>
+        markdownArticle(dir + file + ".md", kind, category),
+      ),
+    );
+  },
   "pr-leaders-2026-11": async () => [
     await markdownArticle(
       "growth/articles/2026-11-pr-leaders/middle-east-pr-leaders.md",
