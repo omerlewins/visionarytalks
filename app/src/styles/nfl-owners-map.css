@@ -411,3 +411,21 @@
     gap: 8px;
   }
 }
+/* Keep host article styles (numbered h2 eyebrows, rules) out of the widget. */
+.legacy-content .nfl-map h2 {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 10px;
+}
+.legacy-content .nfl-map h2::before {
+  content: none;
+  counter-increment: none;
+}
+.legacy-content .nfl-map h3 {
+  border: 0;
+  padding: 0;
+}
+.legacy-content .nfl-bars h3 {
+  font: 700 12px/1.4 Arial, Helvetica, sans-serif;
+  letter-spacing: 0.12em;
+}
