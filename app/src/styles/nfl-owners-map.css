@@ -1,0 +1,413 @@
+.nfl-map {
+  --nfl-bg: #0b1a12;
+  --nfl-panel: #12271b;
+  --nfl-line: #2a4434;
+  --nfl-text: #eef3ee;
+  --nfl-muted: #9fb3a5;
+  --nfl-bought: #f5c451;
+  --nfl-inherited: #6fd3a8;
+  --nfl-public: #7fb6ff;
+  position: relative;
+  margin: 36px 0;
+  padding: 30px 28px 24px;
+  color: var(--nfl-text);
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0 1px,
+      transparent 1px 10%
+    ),
+    radial-gradient(120% 80% at 50% 0%, #17352a 0%, var(--nfl-bg) 70%);
+  border-radius: 6px;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.nfl-map::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--nfl-bought),
+    var(--nfl-inherited),
+    var(--nfl-public)
+  );
+}
+.nfl-eyebrow {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--nfl-bought);
+  font-weight: 700;
+}
+.nfl-map-head h2 {
+  margin: 10px 0 8px;
+  font: 700 clamp(28px, 4vw, 44px) / 1.05 Georgia, "Times New Roman", serif;
+  color: #fff;
+}
+.nfl-map-head p {
+  margin: 0;
+  max-width: 640px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--nfl-muted);
+}
+.nfl-map-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  margin: 22px 0 8px;
+}
+.nfl-map-controls [role="group"] {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.nfl-map-controls span {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--nfl-muted);
+  margin-right: 4px;
+}
+.nfl-map-controls button {
+  border: 1px solid var(--nfl-line);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--nfl-text);
+  padding: 8px 13px;
+  border-radius: 999px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.nfl-map-controls button:hover {
+  border-color: var(--nfl-muted);
+}
+.nfl-map-controls button[aria-pressed="true"] {
+  background: var(--nfl-text);
+  color: var(--nfl-bg);
+  border-color: var(--nfl-text);
+  font-weight: 700;
+}
+.nfl-map-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 22px;
+  align-items: start;
+}
+.nfl-map-canvas svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.nfl-states path {
+  fill: #183526;
+  stroke: #2f5240;
+  stroke-width: 0.8;
+}
+.nfl-pin {
+  cursor: pointer;
+  outline: none;
+  transition: opacity 0.2s;
+}
+.nfl-pin.is-dim {
+  opacity: 0.12;
+  pointer-events: none;
+}
+.nfl-dot {
+  stroke: var(--nfl-bg);
+  stroke-width: 1.5;
+  fill-opacity: 0.88;
+  transition: r 0.35s ease, fill-opacity 0.2s;
+}
+.nfl-pin.is-bought .nfl-dot {
+  fill: var(--nfl-bought);
+}
+.nfl-pin.is-inherited .nfl-dot {
+  fill: var(--nfl-inherited);
+}
+.nfl-pin.is-public .nfl-dot {
+  fill: var(--nfl-public);
+}
+.nfl-dot.is-na {
+  fill-opacity: 0.15 !important;
+  stroke-width: 2;
+  stroke: currentColor;
+}
+.nfl-pin.is-bought {
+  color: var(--nfl-bought);
+}
+.nfl-pin.is-inherited {
+  color: var(--nfl-inherited);
+}
+.nfl-pin.is-public {
+  color: var(--nfl-public);
+}
+.nfl-pin:hover .nfl-dot,
+.nfl-pin:focus-visible .nfl-dot,
+.nfl-pin.is-active .nfl-dot {
+  fill-opacity: 1;
+  stroke: #fff;
+  stroke-width: 2.5;
+}
+.nfl-pin text {
+  font: 700 10px Arial, sans-serif;
+  fill: #0b1a12;
+  pointer-events: none;
+}
+.nfl-dot.is-na + text {
+  fill: #fff;
+}
+.nfl-halo {
+  animation: nfl-pulse 2.4s ease-in-out infinite;
+}
+@keyframes nfl-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nfl-halo {
+    animation: none;
+  }
+  .nfl-dot {
+    transition: none;
+  }
+}
+.nfl-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--nfl-muted);
+}
+.nfl-legend i,
+.nfl-tag::before {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+.nfl-legend b {
+  color: var(--nfl-text);
+}
+.is-bought.nfl-tag::before,
+.nfl-legend i.is-bought,
+.nfl-bar-track i.is-bought {
+  background: var(--nfl-bought);
+}
+.is-inherited.nfl-tag::before,
+.nfl-legend i.is-inherited,
+.nfl-bar-track i.is-inherited {
+  background: var(--nfl-inherited);
+}
+.is-public.nfl-tag::before,
+.nfl-legend i.is-public,
+.nfl-bar-track i.is-public {
+  background: var(--nfl-public);
+}
+.nfl-tag::before {
+  content: "";
+}
+.nfl-card {
+  background: var(--nfl-panel);
+  border: 1px solid var(--nfl-line);
+  border-top: 3px solid var(--nfl-bought);
+  border-radius: 6px;
+  padding: 20px;
+  min-height: 420px;
+}
+.nfl-card.is-inherited {
+  border-top-color: var(--nfl-inherited);
+}
+.nfl-card.is-public {
+  border-top-color: var(--nfl-public);
+}
+.nfl-card h3 {
+  margin: 8px 0 4px;
+  font: 700 26px/1.1 Georgia, "Times New Roman", serif;
+  color: #fff;
+}
+.nfl-owner {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: var(--nfl-text);
+}
+.nfl-tag {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--nfl-muted);
+}
+.nfl-card dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 12px;
+  margin: 18px 0 12px;
+}
+.nfl-card dl div {
+  border-top: 1px solid var(--nfl-line);
+  padding-top: 8px;
+}
+.nfl-card dt {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--nfl-muted);
+}
+.nfl-card dd {
+  margin: 4px 0 0;
+  font: 700 16px/1.25 Arial, sans-serif;
+}
+.nfl-card dd.is-text {
+  font-size: 13px;
+  font-weight: 400;
+}
+.nfl-card .is-big dd {
+  font: 700 28px/1.1 Georgia, serif;
+  color: #fff;
+}
+.nfl-card small {
+  display: block;
+  margin-top: 4px;
+  font-size: 10.5px;
+  line-height: 1.35;
+  color: var(--nfl-muted);
+}
+.nfl-note {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--nfl-text);
+}
+.nfl-rank {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--nfl-bought);
+  font-weight: 700;
+}
+.nfl-bars {
+  margin-top: 28px;
+  border-top: 1px solid var(--nfl-line);
+  padding-top: 18px;
+}
+.nfl-bars h3 {
+  margin: 0 0 12px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--nfl-muted);
+}
+.nfl-bars ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 28px;
+}
+.nfl-bars li {
+  break-inside: avoid;
+  transition: opacity 0.2s;
+}
+.nfl-bars li.is-dim {
+  opacity: 0.25;
+}
+.nfl-bars button {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1.2fr) minmax(0, 1fr) 62px;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 6px 6px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--nfl-text);
+  text-align: left;
+  cursor: pointer;
+}
+.nfl-bars button:hover,
+.nfl-bars li.is-active button {
+  background: rgba(255, 255, 255, 0.06);
+}
+.nfl-bar-rank {
+  font: 700 12px Arial, sans-serif;
+  color: var(--nfl-muted);
+  text-align: right;
+}
+.nfl-bar-label b {
+  display: block;
+  font-size: 12.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nfl-bar-label small {
+  display: block;
+  font-size: 11px;
+  color: var(--nfl-muted);
+}
+.nfl-bar-track {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.nfl-bar-track i {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+.nfl-bar-value {
+  font: 700 12.5px Arial, sans-serif;
+  text-align: right;
+}
+.nfl-method {
+  margin-top: 18px;
+  font-size: 12.5px;
+  color: var(--nfl-muted);
+}
+.nfl-method summary {
+  cursor: pointer;
+  color: var(--nfl-text);
+}
+.nfl-method p {
+  line-height: 1.65;
+}
+.nfl-method a {
+  color: var(--nfl-bought);
+}
+@media (max-width: 900px) {
+  .nfl-map-stage {
+    grid-template-columns: 1fr;
+  }
+  .nfl-card {
+    min-height: 0;
+  }
+  .nfl-bars ol {
+    columns: 1;
+  }
+}
+@media (max-width: 560px) {
+  .nfl-map {
+    padding: 22px 16px 18px;
+    margin-inline: -16px;
+    border-radius: 0;
+  }
+  .nfl-pin text {
+    font-size: 13px;
+  }
+  .nfl-card .is-big dd {
+    font-size: 23px;
+  }
+  .nfl-bars button {
+    grid-template-columns: 20px minmax(0, 1fr) 70px 56px;
+    gap: 8px;
+  }
+}

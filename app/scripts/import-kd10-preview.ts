@@ -317,6 +317,14 @@ const batches = {
     );
   },
   // November 2026: Middle East PR agency leaders guide.
+  // December 2026: NFL owners hub with interactive stadium map.
+  "nfl-owners-2026-12": async () => [
+    await markdownArticle(
+      "growth/articles/2026-12-nfl/nfl-owners.md",
+      "ownership",
+      "Ownership",
+    ),
+  ],
   // November 2026 private company valuation and ownership deep dives.
   "private-2026-11": async () => {
     const dir = "growth/articles/2026-11-private/";

@@ -1576,5 +1576,54 @@
    }
   ],
   "caption": "About 2,000 restaurants worldwide in 30 countries, Sept. 2026."
+ },
+ {
+  "slug": "nfl-owners",
+  "name": "NFL owners",
+  "kicker": "Ownership / Sports",
+  "headline": [
+   "Who owns",
+   "every NFL team?"
+  ],
+  "subtitle": [
+   "32 teams, ranked by",
+   "the owner's net worth."
+  ],
+  "footer": "Forbes Sept 2026 team values, Forbes and PFN net worth.",
+  "panelTitle": "Richest NFL owners, 2026",
+  "panelNote": "Estimated net worth, billions",
+  "bars": [
+   {
+    "label": "Rob Walton",
+    "sub": "Denver Broncos",
+    "value": 126,
+    "display": "$126B"
+   },
+   {
+    "label": "Clark Hunt family",
+    "sub": "Kansas City Chiefs",
+    "value": 24.8,
+    "display": "$24.8B"
+   },
+   {
+    "label": "Stan Kroenke",
+    "sub": "Los Angeles Rams",
+    "value": 24.3,
+    "display": "$24.3B"
+   },
+   {
+    "label": "David Tepper",
+    "sub": "Carolina Panthers",
+    "value": 23.7,
+    "display": "$23.7B"
+   },
+   {
+    "label": "Jerry Jones",
+    "sub": "Dallas Cowboys",
+    "value": 19.2,
+    "display": "$19.2B"
+   }
+  ],
+  "caption": "Cowboys are the most valuable team at $17B (Forbes, Sept 2026)."
  }
 ]
