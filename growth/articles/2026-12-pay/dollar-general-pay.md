@@ -2,7 +2,7 @@
 title: "How Much Does Dollar General Pay? Store Associate and Manager Pay in 2026"
 seoTitle: "How Much Does Dollar General Pay in 2026? Associate and Manager Pay"
 slug: /dollar-general-pay/
-metaDescription: "The median Dollar General employee, a full-time store associate, earned $18,876 in fiscal 2025, according to its 2026 proxy, against $8.2 million for CEO Todd Vasos, a ratio of 432 to 1. A typical store runs on a manager, one or two assistants and four or more associates. What each job pays, how the median has changed and why store manager turnover matters."
+metaDescription: "The median Dollar General employee, a full-time store associate, earned $18,876 in fiscal 2025, according to its 2026 proxy, against $8.2 million for CEO Todd Vasos, a ratio of 432 to 1. A typical store runs on a manager, one or more assistants and four or more associates. What each job pays, how the median has changed and why store manager turnover matters."
 shortAnswer: "Dollar General does not publish an hourly wage scale, but its 2026 proxy statement says the median employee, a full-time store associate, earned $18,876 in fiscal 2025, the year ended January 30, 2026. That median covers 185,811 US full-time, part-time and temporary employees, most of whom work in stores. CEO Todd Vasos received $8,163,197, a ratio of 432 to 1. A typical Dollar General store is staffed by a store manager, one or more assistant store managers and four or more sales associates; nationally, cashiers earned a median of $15.81 an hour in May 2025."
 targetKeyword: how much does dollar general pay
 secondaryKeywords:
@@ -47,7 +47,7 @@ sources:
 
 Dollar General does not publish an hourly wage scale, but its 2026 proxy statement says the median employee, a full-time store associate, earned $18,876 in fiscal 2025, the year ended January 30, 2026. That median covers 185,811 US full-time, part-time and temporary employees, most of whom work in stores. CEO Todd Vasos received $8,163,197, a ratio of 432 to 1. A typical Dollar General store is staffed by a store manager, one or more assistant store managers and four or more sales associates; nationally, cashiers earned a median of $15.81 an hour in May 2025.
 
-Dollar General is the largest discount retailer in the US by store count, with 20,959 stores as of February 27, 2026. Its stores are small and thinly staffed, and that shapes the pay story more than any single hourly rate does.
+Dollar General is the largest discount retailer in the US by store count, with 20,959 stores as of February 27, 2026. Its stores are small, with only a handful of staff each, and that shapes the pay story more than any single hourly rate does.
 
 ## Dollar General pay at a glance
 
