@@ -1625,5 +1625,544 @@
    }
   ],
   "caption": "Cowboys are the most valuable team at $17B (Forbes, Sept 2026)."
+ },
+ {
+  "slug": "costco-salary",
+  "name": "Costco salary",
+  "kicker": "Pay / Retail",
+  "headline": [
+   "Costco salary",
+   "2026"
+  ],
+  "subtitle": [
+   "$20 to $31.90 an hour,",
+   "+$1 in 2026 and 2027."
+  ],
+  "footer": "Costco 2025 proxy, CBS News March 2025.",
+  "panelTitle": "Median employee pay, 2025",
+  "panelNote": "From each company's proxy statement",
+  "bars": [
+   {
+    "label": "Costco",
+    "sub": "all employees",
+    "value": 49186,
+    "display": "$49,186"
+   },
+   {
+    "label": "Amazon",
+    "sub": "worldwide",
+    "value": 40206,
+    "display": "$40,206"
+   },
+   {
+    "label": "Publix",
+    "sub": "all employees",
+    "value": 29292,
+    "display": "$29,292"
+   },
+   {
+    "label": "Target",
+    "sub": "part-time",
+    "value": 27506,
+    "display": "$27,506"
+   },
+   {
+    "label": "McDonald's",
+    "sub": "crew, Poland",
+    "value": 19020,
+    "display": "$19,020"
+   },
+   {
+    "label": "Dollar General",
+    "sub": "full-time associate",
+    "value": 18876,
+    "display": "$18,876"
+   }
+  ],
+  "caption": "Costco CEO pay ratio: 283 to 1 (fiscal 2025)."
+ },
+ {
+  "slug": "amazon-pay",
+  "name": "Amazon pay",
+  "kicker": "Pay / Retail",
+  "headline": [
+   "How much does",
+   "Amazon pay?"
+  ],
+  "subtitle": [
+   "$20 minimum, nearly $24",
+   "average in warehouses."
+  ],
+  "footer": "Amazon, Sept 2026; Amazon 2026 proxy.",
+  "panelTitle": "Amazon pay, 2026",
+  "panelNote": "Dollars per hour",
+  "bars": [
+   {
+    "label": "Total comp avg",
+    "sub": "with benefits",
+    "value": 32,
+    "display": "$32+"
+   },
+   {
+    "label": "Average pay",
+    "sub": "core operations",
+    "value": 24,
+    "display": "~$24"
+   },
+   {
+    "label": "Minimum start",
+    "sub": "full-time",
+    "value": 20,
+    "display": "$20"
+   },
+   {
+    "label": "Seasonal avg",
+    "sub": "holiday 2026",
+    "value": 20,
+    "display": "$20"
+   },
+   {
+    "label": "BLS median",
+    "sub": "material movers",
+    "value": 18.38,
+    "display": "$18.38"
+   }
+  ],
+  "caption": "Median US full-time employee: $53,211 (2025)."
+ },
+ {
+  "slug": "publix-pay",
+  "name": "Publix pay",
+  "kicker": "Pay / Retail",
+  "headline": [
+   "How much does",
+   "Publix pay?"
+  ],
+  "subtitle": [
+   "Pay plus free stock",
+   "every year."
+  ],
+  "footer": "Publix 2026 proxy (SEC).",
+  "panelTitle": "Median employee pay, 2025",
+  "panelNote": "From each company's proxy statement",
+  "bars": [
+   {
+    "label": "Publix full-time",
+    "sub": "median",
+    "value": 51191,
+    "display": "$51,191"
+   },
+   {
+    "label": "Costco",
+    "sub": "all employees",
+    "value": 49186,
+    "display": "$49,186"
+   },
+   {
+    "label": "Publix",
+    "sub": "all employees",
+    "value": 29292,
+    "display": "$29,292"
+   },
+   {
+    "label": "Target",
+    "sub": "part-time",
+    "value": 27506,
+    "display": "$27,506"
+   },
+   {
+    "label": "Dollar General",
+    "sub": "full-time associate",
+    "value": 18876,
+    "display": "$18,876"
+   }
+  ],
+  "caption": "Employee stock plan owns 20.93% of Publix."
+ },
+ {
+  "slug": "target-pay",
+  "name": "Target pay",
+  "kicker": "Pay / Retail",
+  "headline": [
+   "How much does",
+   "Target pay?"
+  ],
+  "subtitle": [
+   "$15 to $24 an hour,",
+   "seasonal jobs included."
+  ],
+  "footer": "Target, Oct 2026; Target 2026 proxy.",
+  "panelTitle": "Median employee pay, 2025",
+  "panelNote": "From each company's proxy statement",
+  "bars": [
+   {
+    "label": "Costco",
+    "sub": "all employees",
+    "value": 49186,
+    "display": "$49,186"
+   },
+   {
+    "label": "Amazon",
+    "sub": "worldwide",
+    "value": 40206,
+    "display": "$40,206"
+   },
+   {
+    "label": "Publix",
+    "sub": "all employees",
+    "value": 29292,
+    "display": "$29,292"
+   },
+   {
+    "label": "Target",
+    "sub": "part-time",
+    "value": 27506,
+    "display": "$27,506"
+   },
+   {
+    "label": "McDonald's",
+    "sub": "crew, Poland",
+    "value": 19020,
+    "display": "$19,020"
+   },
+   {
+    "label": "Dollar General",
+    "sub": "full-time associate",
+    "value": 18876,
+    "display": "$18,876"
+   }
+  ],
+  "caption": "Target CEO pay ratio: 794 to 1 (fiscal 2025)."
+ },
+ {
+  "slug": "dollar-general-pay",
+  "name": "Dollar General pay",
+  "kicker": "Pay / Retail",
+  "headline": [
+   "How much does",
+   "Dollar General pay?"
+  ],
+  "subtitle": [
+   "Median employee:",
+   "$18,876 a year."
+  ],
+  "footer": "Dollar General 2024 to 2026 proxies.",
+  "panelTitle": "Median employee pay, 2025",
+  "panelNote": "From each company's proxy statement",
+  "bars": [
+   {
+    "label": "Costco",
+    "sub": "all employees",
+    "value": 49186,
+    "display": "$49,186"
+   },
+   {
+    "label": "Amazon",
+    "sub": "worldwide",
+    "value": 40206,
+    "display": "$40,206"
+   },
+   {
+    "label": "Publix",
+    "sub": "all employees",
+    "value": 29292,
+    "display": "$29,292"
+   },
+   {
+    "label": "Target",
+    "sub": "part-time",
+    "value": 27506,
+    "display": "$27,506"
+   },
+   {
+    "label": "McDonald's",
+    "sub": "crew, Poland",
+    "value": 19020,
+    "display": "$19,020"
+   },
+   {
+    "label": "Dollar General",
+    "sub": "full-time associate",
+    "value": 18876,
+    "display": "$18,876"
+   }
+  ],
+  "caption": "Dollar General CEO pay ratio: 432 to 1."
+ },
+ {
+  "slug": "starbucks-pay",
+  "name": "Starbucks pay",
+  "kicker": "Pay / Restaurants",
+  "headline": [
+   "How much does",
+   "Starbucks pay?"
+  ],
+  "subtitle": [
+   "Up to $1,200 a year",
+   "in new store bonuses."
+  ],
+  "footer": "Starbucks 2026 proxy; Fortune Apr 2026.",
+  "panelTitle": "Median employee pay, 2025",
+  "panelNote": "From each company's proxy statement",
+  "bars": [
+   {
+    "label": "Costco",
+    "sub": "all employees",
+    "value": 49186,
+    "display": "$49,186"
+   },
+   {
+    "label": "Target",
+    "sub": "part-time",
+    "value": 27506,
+    "display": "$27,506"
+   },
+   {
+    "label": "McDonald's",
+    "sub": "crew, Poland",
+    "value": 19020,
+    "display": "$19,020"
+   },
+   {
+    "label": "Starbucks",
+    "sub": "part-time barista",
+    "value": 17279,
+    "display": "$17,279"
+   }
+  ],
+  "caption": "Starbucks CEO pay ratio: 1,794 to 1 (fiscal 2025)."
+ },
+ {
+  "slug": "mcdonalds-pay",
+  "name": "McDonald's pay",
+  "kicker": "Pay / Restaurants",
+  "headline": [
+   "How much does",
+   "McDonald's pay?"
+  ],
+  "subtitle": [
+   "95% of US stores are",
+   "franchised: owners set pay."
+  ],
+  "footer": "McDonald's 2026 proxy and 10-K; BLS.",
+  "panelTitle": "Fast food pay benchmarks",
+  "panelNote": "Dollars per hour",
+  "bars": [
+   {
+    "label": "California minimum",
+    "sub": "fast food, since 2024",
+    "value": 20,
+    "display": "$20.00"
+   },
+   {
+    "label": "Company-owned avg",
+    "sub": "2024 target (2021)",
+    "value": 15,
+    "display": "$15.00"
+   },
+   {
+    "label": "BLS median",
+    "sub": "fast food workers",
+    "value": 15,
+    "display": "$15.00"
+   },
+   {
+    "label": "BLS median",
+    "sub": "fast food cooks",
+    "value": 14.85,
+    "display": "$14.85"
+   }
+  ],
+  "caption": "CEO pay ratio: 1,082 to 1 (2025)."
+ },
+ {
+  "slug": "chick-fil-a-pay",
+  "name": "Chick-fil-A pay",
+  "kicker": "Pay / Restaurants",
+  "headline": [
+   "How much does",
+   "Chick-fil-A pay?"
+  ],
+  "subtitle": [
+   "Each Operator sets pay.",
+   "Here are the benchmarks."
+  ],
+  "footer": "BLS May 2025; Chick-fil-A 2025 report.",
+  "panelTitle": "Fast food pay benchmarks",
+  "panelNote": "Dollars per hour",
+  "bars": [
+   {
+    "label": "California minimum",
+    "sub": "fast food, since 2024",
+    "value": 20,
+    "display": "$20.00"
+   },
+   {
+    "label": "Restaurant cooks",
+    "sub": "BLS median",
+    "value": 17.98,
+    "display": "$17.98"
+   },
+   {
+    "label": "Fast food workers",
+    "sub": "BLS median",
+    "value": 15,
+    "display": "$15.00"
+   },
+   {
+    "label": "Fast food cooks",
+    "sub": "BLS median",
+    "value": 14.85,
+    "display": "$14.85"
+   }
+  ],
+  "caption": "$27M+ in scholarships to 15,000+ team members (2025)."
+ },
+ {
+  "slug": "in-n-out-pay",
+  "name": "In-N-Out pay",
+  "kicker": "Pay / Restaurants",
+  "headline": [
+   "How much does",
+   "In-N-Out pay?"
+  ],
+  "subtitle": [
+   "Store managers average",
+   "more than $200,000."
+  ],
+  "footer": "In-N-Out via Inc., Sept 2026; BLS.",
+  "panelTitle": "Restaurant manager pay",
+  "panelNote": "Thousands of dollars a year",
+  "bars": [
+   {
+    "label": "In-N-Out manager",
+    "sub": "average, 2026",
+    "value": 200,
+    "display": "$200K+"
+   },
+   {
+    "label": "In-N-Out manager",
+    "sub": "average, 2018",
+    "value": 163,
+    "display": "~$163K"
+   },
+   {
+    "label": "All US managers",
+    "sub": "BLS median, 2025",
+    "value": 69.39,
+    "display": "$69K"
+   }
+  ],
+  "caption": "California associates start at $22 to $23 an hour."
+ },
+ {
+  "slug": "highest-paying-trade-jobs",
+  "name": "Trade jobs",
+  "kicker": "Careers / Trades",
+  "headline": [
+   "Highest paying",
+   "trade jobs 2026"
+  ],
+  "subtitle": [
+   "15 trades ranked by",
+   "median pay."
+  ],
+  "footer": "BLS Occupational Outlook Handbook.",
+  "panelTitle": "Top trades by median pay",
+  "panelNote": "2025 median, thousands of dollars",
+  "bars": [
+   {
+    "label": "Elevator installers",
+    "sub": "+6% by 2035",
+    "value": 109.91,
+    "display": "$109.9K"
+   },
+   {
+    "label": "Power plant operators",
+    "sub": "-4% by 2035",
+    "value": 105.08,
+    "display": "$105.1K"
+   },
+   {
+    "label": "Linemen",
+    "sub": "+10% by 2035",
+    "value": 95.32,
+    "display": "$95.3K"
+   },
+   {
+    "label": "Aircraft mechanics",
+    "sub": "+6% by 2035",
+    "value": 80.18,
+    "display": "$80.2K"
+   },
+   {
+    "label": "Boilermakers",
+    "sub": "-2% by 2035",
+    "value": 76.41,
+    "display": "$76.4K"
+   },
+   {
+    "label": "Electricians",
+    "sub": "+9% by 2035",
+    "value": 63.19,
+    "display": "$63.2K"
+   }
+  ],
+  "caption": "Wind turbine techs grow fastest: +30% by 2035."
+ },
+ {
+  "slug": "best-paying-remote-jobs",
+  "name": "Remote jobs",
+  "kicker": "Careers / Remote work",
+  "headline": [
+   "Best paying",
+   "remote jobs 2026"
+  ],
+  "subtitle": [
+   "17 jobs ranked by pay",
+   "and remote share."
+  ],
+  "footer": "BLS OOH 2025 pay; CPS telework Oct 2026.",
+  "panelTitle": "Top remote-friendly jobs",
+  "panelNote": "2025 median, thousands of dollars",
+  "bars": [
+   {
+    "label": "IT managers",
+    "sub": "38.7% remote field",
+    "value": 175.14,
+    "display": "$175.1K"
+   },
+   {
+    "label": "Financial managers",
+    "sub": "38.7% remote field",
+    "value": 166.57,
+    "display": "$166.6K"
+   },
+   {
+    "label": "Software developers",
+    "sub": "63.1% remote field",
+    "value": 134.04,
+    "display": "$134.0K"
+   },
+   {
+    "label": "Actuaries",
+    "sub": "63.1% remote field",
+    "value": 130,
+    "display": "$130.0K"
+   },
+   {
+    "label": "Security analysts",
+    "sub": "63.1% remote field",
+    "value": 129.18,
+    "display": "$129.2K"
+   },
+   {
+    "label": "Data scientists",
+    "sub": "63.1% remote field",
+    "value": 120.23,
+    "display": "$120.2K"
+   }
+  ],
+  "caption": "22.1% of all US workers teleworked in Oct 2026."
  }
 ]

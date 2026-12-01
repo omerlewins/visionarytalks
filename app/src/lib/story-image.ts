@@ -5,6 +5,17 @@ import { socialImage } from "./seo";
 // Data-graphic covers for the November 2026 net worth investigations,
 // rendered by growth/articles/2026-11-net-worth/covers/render.js.
 const netWorthCovers = new Set([
+  "costco-salary",
+  "amazon-pay",
+  "publix-pay",
+  "target-pay",
+  "dollar-general-pay",
+  "starbucks-pay",
+  "mcdonalds-pay",
+  "chick-fil-a-pay",
+  "in-n-out-pay",
+  "highest-paying-trade-jobs",
+  "best-paying-remote-jobs",
   "nfl-owners",
   "axel-dumas-net-worth",
   "brian-roberts-net-worth",
