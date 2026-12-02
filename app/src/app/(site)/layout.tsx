@@ -1,5 +1,6 @@
 import { publicIntegrationSettings } from "@/lib/integration-settings";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import { analyticsConsentRequired } from "@/lib/analytics-preferences";
 import { headers } from "next/headers";
 import type { Metadata } from "next";
 import "@/styles/reference.css";
@@ -127,6 +128,9 @@ export default async function Layout({
               requestHeaders.get("sec-gpc") === "1" ||
               requestHeaders.get("dnt") === "1"
             }
+            consentRequired={analyticsConsentRequired(
+              requestHeaders.get("x-vercel-ip-country"),
+            )}
           />
         )}
       </body>

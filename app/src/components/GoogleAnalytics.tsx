@@ -35,15 +35,18 @@ function clearAnalyticsCookies() {
 export function GoogleAnalytics({
   measurementId,
   privacySignal = false,
+  consentRequired = true,
 }: {
   measurementId: string;
   privacySignal?: boolean;
+  consentRequired?: boolean;
 }) {
   const pathname = usePathname();
   const [choice, setChoice] = useState<AnalyticsChoice>(null),
     [loaded, setLoaded] = useState(false),
     [ready, setReady] = useState(false),
-    [blocked, setBlocked] = useState(false);
+    [blocked, setBlocked] = useState(false),
+    [implied, setImplied] = useState(false);
   const current = useRef<AnalyticsChoice>(null);
   const configured = useRef(false);
   function setDisabled(value: boolean) {
@@ -84,8 +87,11 @@ export function GoogleAnalytics({
         .globalPrivacyControl === true ||
       navigator.doNotTrack === "1" ||
       navigator.doNotTrack === "yes";
-    const selected = initialAnalyticsChoice(saved, signal);
+    const selected = initialAnalyticsChoice(saved, signal, consentRequired);
     current.current = selected;
+    setImplied(
+      selected === "granted" && saved !== "granted" && !consentRequired,
+    );
     setDisabled(selected === "denied");
     setChoice(selected);
     setBlocked(signal);
@@ -99,10 +105,11 @@ export function GoogleAnalytics({
       clearAnalyticsCookies();
     } else prepare(selected);
     setLoaded(true);
-  }, [privacySignal, measurementId]);
+  }, [privacySignal, measurementId, consentRequired]);
   function choose(value: "granted" | "denied") {
     if (blocked && value === "granted") return;
     current.current = value;
+    setImplied(false);
     setDisabled(value !== "granted");
     setChoice(value);
     try {
@@ -150,6 +157,16 @@ export function GoogleAnalytics({
             Analytics is off because your browser requests privacy.{" "}
             <Link href="/privacy/">Privacy notice</Link>
           </p>
+        ) : choice === "granted" && implied ? (
+          <>
+            <p>
+              We use Google Analytics to count readers. You can opt out at any
+              time. <Link href="/privacy/">Privacy notice</Link>
+            </p>
+            <button type="button" onClick={() => choose("denied")}>
+              Opt out of analytics
+            </button>
+          </>
         ) : choice === "granted" ? (
           <>
             <p>
