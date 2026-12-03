@@ -317,6 +317,20 @@ const batches = {
     );
   },
   // November 2026: Middle East PR agency leaders guide.
+  // December 2026: Hal Steinbrenner net worth, plus a Steinbrenner family
+  // section and link on the Yankees page (kept under its plan-2026-11 key).
+  "networth-2026-12": async () => [
+    await markdownArticle(
+      "growth/articles/2026-12-net-worth/hal-steinbrenner-net-worth.md",
+      "article",
+      "Leaders",
+    ),
+    await markdownArticle(
+      "growth/articles/2026-11-plan/who-owns-the-yankees.md",
+      "ownership",
+      "Ownership",
+    ),
+  ],
   // December 2026: NFL owners hub with interactive stadium map.
   "nfl-owners-2026-12": async () => [
     await markdownArticle(
@@ -401,7 +415,13 @@ try {
     throw Error("Existing owner and Daniel Mercer author must be present");
   for (const input of inputs) {
     const { sourceRecords, shortAnswer, checked, ...article } = input;
-    const jobKey = `preview-import:${batch}:` + article.path;
+    // A page first imported by an earlier batch keeps that batch's key, so
+    // a later batch can update it instead of being refused as another story.
+    const keyBatch =
+      batch === "networth-2026-12" && article.path === "/who-owns-the-yankees/"
+        ? "plan-2026-11"
+        : batch;
+    const jobKey = `preview-import:${keyBatch}:` + article.path;
     const checksum = createHash("sha256")
       .update(JSON.stringify(input))
       .digest("hex");

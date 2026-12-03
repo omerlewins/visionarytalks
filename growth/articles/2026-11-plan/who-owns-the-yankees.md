@@ -10,6 +10,7 @@ secondaryKeywords:
   - who owns the new york yankees
   - hal steinbrenner
   - yankee global enterprises
+  - steinbrenner family net worth
   - apollo yankees stake
   - how much are the yankees worth
 byline: Daniel Mercer
@@ -102,6 +103,10 @@ A 12-member group led by George Steinbrenner bought the Yankees from CBS on Janu
 
 From $8.8 million in 1973 to Forbes' $8.5 billion in 2026 is nearly a 1,000-fold increase in 53 years.
 
+## Steinbrenner family net worth
+
+Forbes estimated the Steinbrenner family's fortune at $3.8 billion in 2015, according to Wikipedia. Today the family's "bit more than 60%" of Yankee Global Enterprises is worth about $6 billion to $7.2 billion at the $10 billion to $12 billion values reported for the 2026 Apollo deal, by our math. George Steinbrenner left about a quarter of his estate to each of his four children, Forbes says, and Forbes puts Hal Steinbrenner alone at $1.7 billion as of December 3, 2026. The full breakdown is in our [Hal Steinbrenner net worth](/hal-steinbrenner-net-worth/) profile.
+
 ## Every Yankees owner
 
 | Controlling owner | Years | How they got the team | Price |
@@ -141,6 +146,7 @@ Hal Steinbrenner sets the budget as managing general partner. Randy Levine is pr
 
 ## Related reading
 
+- [Hal Steinbrenner net worth](/hal-steinbrenner-net-worth/)
 - [Who owns the Dallas Cowboys?](/who-owns-the-dallas-cowboys/)
 - [Who owns the Lakers?](/who-owns-the-lakers/)
 - [Who owns Costco?](/who-owns-costco/)

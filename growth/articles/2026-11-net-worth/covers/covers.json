@@ -1625,5 +1625,44 @@
    }
   ],
   "caption": "Cowboys are the most valuable team at $17B (Forbes, Sept 2026)."
+ },
+ {
+  "slug": "hal-steinbrenner-net-worth",
+  "name": "Hal Steinbrenner",
+  "subtitle": [
+   "Yankees managing partner.",
+   "A quarter of the family's",
+   "60% of the Yankees' parent."
+  ],
+  "footer": "Forbes, Apollo deal reports and our math.",
+  "panelTitle": "The Steinbrenner money",
+  "panelNote": "In billions of dollars, Dec. 3, 2026",
+  "bars": [
+   {
+    "label": "Yankee Global Enterprises",
+    "sub": "Value in the 2026 Apollo deal",
+    "value": 12,
+    "display": "$10B-12B"
+   },
+   {
+    "label": "Steinbrenner family stake",
+    "sub": "A bit more than 60%",
+    "value": 7.2,
+    "display": "$6B-7.2B"
+   },
+   {
+    "label": "Hal's quarter",
+    "sub": "Our math",
+    "value": 1.8,
+    "display": "$1.5B-1.8B"
+   },
+   {
+    "label": "Forbes estimate",
+    "sub": "Real-time, Dec. 3, 2026",
+    "value": 1.7,
+    "display": "$1.7B"
+   }
+  ],
+  "caption": "Apollo is set to own up to 16%; the family keeps control."
  }
 ]
