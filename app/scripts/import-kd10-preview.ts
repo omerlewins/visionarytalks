@@ -38,6 +38,9 @@ type Input = {
   title: string;
   path: string;
   kind: "article" | "ownership" | "salary";
+  // Re-import a story under the batch that first created it (same job key),
+  // so a later batch can update it in place.
+  jobBatch?: string;
   category: string;
   dek: string;
   seo: { title: string; description: string };
@@ -332,7 +335,18 @@ const batches = {
     ),
   ],
   // December 2026: Albrecht family (Aldi) tree and net worth.
+  // The Aldi explainer (first imported by kd10-2026-10) gets the corrected
+  // Forbes table and a link to the family page; it goes first so a key
+  // mismatch stops the batch before anything is written.
   "albrecht-2026-12": async () => [
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-10-kd10/who-owns-aldi.md",
+        "ownership",
+        "Ownership",
+      )),
+      jobBatch: "kd10-2026-10",
+    },
     await markdownArticle(
       "growth/articles/2026-12-albrecht/albrecht-family.md",
       "article",
@@ -430,13 +444,15 @@ try {
   if (!user || !author)
     throw Error("Existing owner and Daniel Mercer author must be present");
   for (const input of inputs) {
-    const { sourceRecords, shortAnswer, checked, ...article } = input;
+    const { sourceRecords, shortAnswer, checked, jobBatch, ...article } =
+      input;
     // A page first imported by an earlier batch keeps that batch's key, so
     // a later batch can update it instead of being refused as another story.
     const keyBatch =
-      batch === "networth-2026-12" && article.path === "/who-owns-the-yankees/"
+      jobBatch ??
+      (batch === "networth-2026-12" && article.path === "/who-owns-the-yankees/"
         ? "plan-2026-11"
-        : batch;
+        : batch);
     const jobKey = `preview-import:${keyBatch}:` + article.path;
     const checksum = createHash("sha256")
       .update(JSON.stringify(input))

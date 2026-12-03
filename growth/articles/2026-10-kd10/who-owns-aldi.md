@@ -32,14 +32,17 @@ sources:
     url: https://gruppe.schwarz/en
     date: "accessed 2026-10-16"
   - title: "Forbes profile: Karl Albrecht Jr. & family"
-    url: https://www.forbes.com/profile/beate-heister-karl-albrecht-jr/
-    date: "2026-10-16"
+    url: https://www.forbes.com/profile/karl-albrecht-jr/
+    date: "accessed 2026-12-03"
   - title: "Forbes profile: Beate Heister"
     url: https://www.forbes.com/profile/beate-heister/
-    date: "2026-10-12"
+    date: "accessed 2026-12-03"
   - title: "Forbes profile: Theo Albrecht Jr."
     url: https://www.forbes.com/profile/theo-albrecht-jr/
-    date: "2026-10-14"
+    date: "accessed 2026-12-03"
+  - title: "Das sind die reichsten Deutschen 2026, on the manager magazin list (nordbayern.de)"
+    url: https://www.nordbayern.de/schlagzeilen/uberraschender-thronwechsel-an-der-spitze-das-sind-die-reichsten-deutschen-2026-1.15305387
+    date: "2026-10-06"
   - title: "German Billionaire Berthold Albrecht, Heir To Aldi Markets And Trader Joe's, Dead At Age 58 (Forbes)"
     url: https://www.forbes.com/sites/kerryadolan/2012/12/07/german-billionaire-berthold-albrecht-heir-to-aldi-markets-and-trader-joes-dead-at-age-58/
     date: "2012-12-07"
@@ -138,15 +141,16 @@ In 1971, Theo Albrecht was kidnapped and held for 17 days in Düsseldorf. The ra
 
 ## How rich is the Albrecht family?
 
-Forbes tracks the Albrecht heirs in separate profiles. These are real-time estimates and move daily:
+Forbes tracks the Albrecht heirs in two fortunes, one per branch. These are real-time estimates and move daily:
 
-| Heir (Forbes profile) | Family branch | Forbes real-time net worth | As of |
+| Branch (Forbes profile) | Heirs | Forbes real-time net worth | As of |
 |---|---|---|---|
-| Karl Albrecht Jr. & family | Aldi Süd | $17.4 billion | Oct 16, 2026 |
-| Beate Heister | Aldi Süd | $17.2 billion | Oct 12, 2026 |
-| Theo Albrecht Jr. | Aldi Nord, Trader Joe's | $16.4 billion | Oct 14, 2026 |
+| Aldi Süd (Karl Albrecht Jr. & family; Beate Heister) | Karl Albrecht Jr. and his sister Beate Heister | $17.8 billion, shared | Dec 3, 2026 |
+| Aldi Nord, Trader Joe's (Theo Albrecht, Jr. & family) | Theo Albrecht Jr. and the heirs of his late brother Berthold | $17 billion | Dec 3, 2026 |
 
-Forbes' Karl Albrecht Jr. profile describes him as #146 on its 2026 Billionaires list. The Beate Heister profile carries the same 2026 list rank. On the day I checked, the real-time ranks were #154 for Karl Albrecht Jr. & family and #167 for Theo Albrecht Jr.
+The two Aldi Süd profiles show the same figure and the same rank (#163 in the world on December 3, 2026), so they describe one shared fortune, not two; adding them together double counts it. On Forbes' 2026 Billionaires list the Aldi Süd siblings ranked #146 and Theo Albrecht Jr. & family #158. The German magazine manager magazin, in its October 2026 ranking, put the Aldi Süd families at €29.8 billion and the Aldi Nord families at €17.8 billion.
+
+For the full family tree, with every heir, the foundations and the Aldi Nord family feud, see [the Albrecht family: Aldi's family tree and net worth](/albrecht-family/).
 
 Note what these numbers measure. The heirs do not own Aldi shares directly; the foundations do. Forbes' 2014 Karl Albrecht obituary described the arrangement on the Nord side as a family foundation that owns the company, pays dividends to the heirs, and keeps rival family branches from breaking it up. That same split created conflict: private banking magazin reported in February 2023 that the Theo Jr. and Berthold branches were settling a long dispute over control of Aldi Nord by moving to the joint holding structure described above.
 
