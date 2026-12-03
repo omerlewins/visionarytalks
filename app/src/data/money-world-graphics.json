@@ -1,0 +1,1719 @@
+{
+ "checked": "2026-12-03",
+ "ladder": [
+  {
+   "id": "cash",
+   "label": "Physical cash",
+   "scope": "US, euro area, China and Japan",
+   "value": 7.3,
+   "asOf": "October to November 2026",
+   "source": "Fed, ECB, PBoC, BoJ",
+   "note": "Notes and coins in circulation."
+  },
+  {
+   "id": "m1",
+   "label": "Narrow money (M1)",
+   "scope": "Same four currency areas",
+   "value": 57.3,
+   "asOf": "October 2026",
+   "source": "Fed, ECB, PBoC, BoJ",
+   "note": "Cash plus checking and other instant-access deposits."
+  },
+  {
+   "id": "m2",
+   "label": "Broad money (M2)",
+   "scope": "Same four currency areas",
+   "value": 105.5,
+   "asOf": "October 2026",
+   "source": "Fed, ECB, PBoC, BoJ",
+   "note": "M1 plus savings and short-term deposits (M3 for the euro area)."
+  },
+  {
+   "id": "world",
+   "label": "Broad money, whole world",
+   "scope": "All countries",
+   "value": 151.5,
+   "asOf": "2024",
+   "source": "World Bank",
+   "note": "135.7% of world GDP of $111.7 trillion.",
+   "world": true
+  },
+  {
+   "id": "debt",
+   "label": "Global debt",
+   "scope": "Governments, companies, households, banks",
+   "value": 365.5,
+   "asOf": "June 30, 2026",
+   "source": "IIF",
+   "note": "Not money: what borrowers owe.",
+   "world": true
+  },
+  {
+   "id": "wealth",
+   "label": "Personal wealth",
+   "scope": "Adults in 56 markets",
+   "value": 518,
+   "asOf": "December 31, 2025",
+   "source": "UBS",
+   "note": "Homes, shares, pensions and deposits, after debts.",
+   "world": true
+  },
+  {
+   "id": "derivatives",
+   "label": "OTC derivatives, notional",
+   "scope": "Contracts reported to the BIS",
+   "value": 844.6,
+   "asOf": "December 31, 2025",
+   "source": "BIS",
+   "note": "The size of the bets, not money that changes hands.",
+   "world": true
+  }
+ ],
+ "worldPopulation2024": 8140897523,
+ "areas": [
+  {
+   "name": "United States",
+   "cash": 2.5,
+   "m1": 20.17,
+   "m2": 23.53,
+   "m2Label": "M2",
+   "asOf": "October 2026 (cash: week to Nov 25)",
+   "growth": 5.9
+  },
+  {
+   "name": "Euro area",
+   "cash": 1.81,
+   "m1": 12.7,
+   "m2": 19.83,
+   "m2Label": "M3",
+   "asOf": "October 2026",
+   "growth": 3.6
+  },
+  {
+   "name": "China",
+   "cash": 2.25,
+   "m1": 17.57,
+   "m2": 53.96,
+   "m2Label": "M2",
+   "asOf": "October 31, 2026",
+   "growth": 7.1
+  },
+  {
+   "name": "Japan",
+   "cash": 0.69,
+   "m1": 6.84,
+   "m2": 8.2,
+   "m2Label": "M2",
+   "asOf": "October 2026 average",
+   "growth": 1.7
+  }
+ ],
+ "history": [
+  {
+   "year": 1960,
+   "trillions": 0.67,
+   "pctGdp": 49.2,
+   "perPerson": 223
+  },
+  {
+   "year": 1961,
+   "trillions": 0.73,
+   "pctGdp": 50.3,
+   "perPerson": 237
+  },
+  {
+   "year": 1962,
+   "trillions": 0.8,
+   "pctGdp": 51.9,
+   "perPerson": 258
+  },
+  {
+   "year": 1963,
+   "trillions": 0.89,
+   "pctGdp": 53.2,
+   "perPerson": 279
+  },
+  {
+   "year": 1964,
+   "trillions": 0.98,
+   "pctGdp": 53.4,
+   "perPerson": 301
+  },
+  {
+   "year": 1965,
+   "trillions": 1.07,
+   "pctGdp": 53.8,
+   "perPerson": 324
+  },
+  {
+   "year": 1966,
+   "trillions": 1.14,
+   "pctGdp": 52.6,
+   "perPerson": 336
+  },
+  {
+   "year": 1967,
+   "trillions": 1.26,
+   "pctGdp": 54.7,
+   "perPerson": 363
+  },
+  {
+   "year": 1968,
+   "trillions": 1.37,
+   "pctGdp": 55.0,
+   "perPerson": 387
+  },
+  {
+   "year": 1969,
+   "trillions": 1.44,
+   "pctGdp": 52.4,
+   "perPerson": 399
+  },
+  {
+   "year": 1970,
+   "trillions": 1.72,
+   "pctGdp": 57.2,
+   "perPerson": 468
+  },
+  {
+   "year": 1971,
+   "trillions": 2.01,
+   "pctGdp": 60.5,
+   "perPerson": 535
+  },
+  {
+   "year": 1972,
+   "trillions": 2.48,
+   "pctGdp": 64.4,
+   "perPerson": 646
+  },
+  {
+   "year": 1973,
+   "trillions": 3.01,
+   "pctGdp": 64.1,
+   "perPerson": 770
+  },
+  {
+   "year": 1974,
+   "trillions": 3.25,
+   "pctGdp": 59.9,
+   "perPerson": 815
+  },
+  {
+   "year": 1975,
+   "trillions": 3.7,
+   "pctGdp": 61.3,
+   "perPerson": 912
+  },
+  {
+   "year": 1976,
+   "trillions": 4.07,
+   "pctGdp": 61.8,
+   "perPerson": 983
+  },
+  {
+   "year": 1977,
+   "trillions": 4.62,
+   "pctGdp": 62.1,
+   "perPerson": 1097
+  },
+  {
+   "year": 1978,
+   "trillions": 5.76,
+   "pctGdp": 65.4,
+   "perPerson": 1344
+  },
+  {
+   "year": 1979,
+   "trillions": 6.53,
+   "pctGdp": 64.1,
+   "perPerson": 1497
+  },
+  {
+   "year": 1980,
+   "trillions": 7.23,
+   "pctGdp": 62.9,
+   "perPerson": 1628
+  },
+  {
+   "year": 1981,
+   "trillions": 7.68,
+   "pctGdp": 64.7,
+   "perPerson": 1700
+  },
+  {
+   "year": 1982,
+   "trillions": 7.92,
+   "pctGdp": 67.4,
+   "perPerson": 1721
+  },
+  {
+   "year": 1983,
+   "trillions": 8.49,
+   "pctGdp": 70.8,
+   "perPerson": 1813
+  },
+  {
+   "year": 1984,
+   "trillions": 9.12,
+   "pctGdp": 73.2,
+   "perPerson": 1913
+  },
+  {
+   "year": 1985,
+   "trillions": 9.74,
+   "pctGdp": 74.7,
+   "perPerson": 2009
+  },
+  {
+   "year": 1986,
+   "trillions": 12.73,
+   "pctGdp": 82.7,
+   "perPerson": 2579
+  },
+  {
+   "year": 1987,
+   "trillions": 15.32,
+   "pctGdp": 87.4,
+   "perPerson": 3048
+  },
+  {
+   "year": 1988,
+   "trillions": 17.84,
+   "pctGdp": 91.0,
+   "perPerson": 3486
+  },
+  {
+   "year": 1989,
+   "trillions": 18.87,
+   "pctGdp": 92.2,
+   "perPerson": 3624
+  },
+  {
+   "year": 1990,
+   "trillions": 19.99,
+   "pctGdp": 86.9,
+   "perPerson": 3773
+  },
+  {
+   "year": 1991,
+   "trillions": 21.2,
+   "pctGdp": 88.3,
+   "perPerson": 3934
+  },
+  {
+   "year": 1992,
+   "trillions": 22.28,
+   "pctGdp": 86.9,
+   "perPerson": 4068
+  },
+  {
+   "year": 1993,
+   "trillions": 23.6,
+   "pctGdp": 90.5,
+   "perPerson": 4241
+  },
+  {
+   "year": 1994,
+   "trillions": 25.35,
+   "pctGdp": 90.3,
+   "perPerson": 4486
+  },
+  {
+   "year": 1995,
+   "trillions": 28.67,
+   "pctGdp": 91.5,
+   "perPerson": 4998
+  },
+  {
+   "year": 1996,
+   "trillions": 28.44,
+   "pctGdp": 88.7,
+   "perPerson": 4885
+  },
+  {
+   "year": 1997,
+   "trillions": 28.49,
+   "pctGdp": 89.2,
+   "perPerson": 4822
+  },
+  {
+   "year": 1998,
+   "trillions": 29.2,
+   "pctGdp": 91.9,
+   "perPerson": 4872
+  },
+  {
+   "year": 1999,
+   "trillions": 32.36,
+   "pctGdp": 98.6,
+   "perPerson": 5324
+  },
+  {
+   "year": 2000,
+   "trillions": 33.51,
+   "pctGdp": 98.7,
+   "perPerson": 5438
+  },
+  {
+   "year": 2001,
+   "trillions": 32.2,
+   "pctGdp": 95.4,
+   "perPerson": 5157
+  },
+  {
+   "year": 2002,
+   "trillions": 33.73,
+   "pctGdp": 96.2,
+   "perPerson": 5331
+  },
+  {
+   "year": 2003,
+   "trillions": 38.15,
+   "pctGdp": 97.1,
+   "perPerson": 5952
+  },
+  {
+   "year": 2004,
+   "trillions": 42.46,
+   "pctGdp": 95.9,
+   "perPerson": 6539
+  },
+  {
+   "year": 2005,
+   "trillions": 45.68,
+   "pctGdp": 95.3,
+   "perPerson": 6947
+  },
+  {
+   "year": 2006,
+   "trillions": 49.94,
+   "pctGdp": 96.1,
+   "perPerson": 7499
+  },
+  {
+   "year": 2007,
+   "trillions": 56.47,
+   "pctGdp": 96.4,
+   "perPerson": 8374
+  },
+  {
+   "year": 2008,
+   "trillions": 64.38,
+   "pctGdp": 100.0,
+   "perPerson": 9426
+  },
+  {
+   "year": 2009,
+   "trillions": 67.77,
+   "pctGdp": 111.0,
+   "perPerson": 9799
+  },
+  {
+   "year": 2010,
+   "trillions": 72.21,
+   "pctGdp": 107.9,
+   "perPerson": 10315
+  },
+  {
+   "year": 2011,
+   "trillions": 81.23,
+   "pctGdp": 109.2,
+   "perPerson": 11462
+  },
+  {
+   "year": 2012,
+   "trillions": 84.81,
+   "pctGdp": 111.5,
+   "perPerson": 11817
+  },
+  {
+   "year": 2013,
+   "trillions": 87.63,
+   "pctGdp": 112.1,
+   "perPerson": 12061
+  },
+  {
+   "year": 2014,
+   "trillions": 91.9,
+   "pctGdp": 114.5,
+   "perPerson": 12498
+  },
+  {
+   "year": 2015,
+   "trillions": 89.29,
+   "pctGdp": 117.7,
+   "perPerson": 12000
+  },
+  {
+   "year": 2016,
+   "trillions": 93.79,
+   "pctGdp": 121.7,
+   "perPerson": 12458
+  },
+  {
+   "year": 2017,
+   "trillions": 98.5,
+   "pctGdp": 120.0,
+   "perPerson": 12937
+  },
+  {
+   "year": 2018,
+   "trillions": 104.95,
+   "pctGdp": 120.2,
+   "perPerson": 13637
+  },
+  {
+   "year": 2019,
+   "trillions": 108.58,
+   "pctGdp": 122.3,
+   "perPerson": 13962
+  },
+  {
+   "year": 2020,
+   "trillions": 121.02,
+   "pctGdp": 140.1,
+   "perPerson": 15408
+  },
+  {
+   "year": 2021,
+   "trillions": 138.21,
+   "pctGdp": 139.9,
+   "perPerson": 17452
+  },
+  {
+   "year": 2022,
+   "trillions": 140.71,
+   "pctGdp": 136.8,
+   "perPerson": 17614
+  },
+  {
+   "year": 2023,
+   "trillions": 145.42,
+   "pctGdp": 135.5,
+   "perPerson": 18035
+  },
+  {
+   "year": 2024,
+   "trillions": 151.49,
+   "pctGdp": 135.7,
+   "perPerson": 18609
+  }
+ ],
+ "bands": [
+  {
+   "band": "Over $1 million",
+   "adultsPct": 1.5,
+   "adults": "58 million",
+   "wealthPct": 48.4,
+   "wealth": 250.59
+  },
+  {
+   "band": "$100,000 to $1 million",
+   "adultsPct": 15.3,
+   "adults": "588 million",
+   "wealthPct": 38.8,
+   "wealth": 200.72
+  },
+  {
+   "band": "$10,000 to $100,000",
+   "adultsPct": 41.1,
+   "adults": "1.58 billion",
+   "wealthPct": 12.2,
+   "wealth": 63.16
+  },
+  {
+   "band": "Under $10,000",
+   "adultsPct": 42.1,
+   "adults": "1.62 billion",
+   "wealthPct": 0.6,
+   "wealth": 3.22
+  }
+ ],
+ "usWealth": [
+  {
+   "q": "1989 Q3",
+   "top01": 1.76,
+   "next09": 2.9,
+   "next9": 7.77,
+   "next40": 7.29,
+   "bottom50": 0.72
+  },
+  {
+   "q": "1989 Q4",
+   "top01": 1.81,
+   "next09": 2.97,
+   "next9": 7.89,
+   "next40": 7.43,
+   "bottom50": 0.71
+  },
+  {
+   "q": "1990 Q1",
+   "top01": 1.8,
+   "next09": 2.96,
+   "next9": 7.87,
+   "next40": 7.51,
+   "bottom50": 0.73
+  },
+  {
+   "q": "1990 Q2",
+   "top01": 1.84,
+   "next09": 3.01,
+   "next9": 7.95,
+   "next40": 7.62,
+   "bottom50": 0.71
+  },
+  {
+   "q": "1990 Q3",
+   "top01": 1.77,
+   "next09": 2.95,
+   "next9": 7.86,
+   "next40": 7.69,
+   "bottom50": 0.74
+  },
+  {
+   "q": "1990 Q4",
+   "top01": 1.87,
+   "next09": 3.04,
+   "next9": 7.99,
+   "next40": 7.79,
+   "bottom50": 0.77
+  },
+  {
+   "q": "1991 Q1",
+   "top01": 1.95,
+   "next09": 3.13,
+   "next9": 8.14,
+   "next40": 7.93,
+   "bottom50": 0.78
+  },
+  {
+   "q": "1991 Q2",
+   "top01": 1.95,
+   "next09": 3.14,
+   "next9": 8.14,
+   "next40": 8.01,
+   "bottom50": 0.78
+  },
+  {
+   "q": "1991 Q3",
+   "top01": 1.98,
+   "next09": 3.19,
+   "next9": 8.2,
+   "next40": 8.15,
+   "bottom50": 0.83
+  },
+  {
+   "q": "1991 Q4",
+   "top01": 2.09,
+   "next09": 3.32,
+   "next9": 8.37,
+   "next40": 8.3,
+   "bottom50": 0.86
+  },
+  {
+   "q": "1992 Q1",
+   "top01": 2.07,
+   "next09": 3.32,
+   "next9": 8.35,
+   "next40": 8.36,
+   "bottom50": 0.87
+  },
+  {
+   "q": "1992 Q2",
+   "top01": 2.05,
+   "next09": 3.29,
+   "next9": 8.4,
+   "next40": 8.45,
+   "bottom50": 0.89
+  },
+  {
+   "q": "1992 Q3",
+   "top01": 2.08,
+   "next09": 3.31,
+   "next9": 8.52,
+   "next40": 8.61,
+   "bottom50": 0.96
+  },
+  {
+   "q": "1992 Q4",
+   "top01": 2.21,
+   "next09": 3.44,
+   "next9": 8.71,
+   "next40": 8.74,
+   "bottom50": 0.97
+  },
+  {
+   "q": "1993 Q1",
+   "top01": 2.32,
+   "next09": 3.54,
+   "next9": 8.82,
+   "next40": 8.79,
+   "bottom50": 0.92
+  },
+  {
+   "q": "1993 Q2",
+   "top01": 2.37,
+   "next09": 3.59,
+   "next9": 8.86,
+   "next40": 8.89,
+   "bottom50": 0.94
+  },
+  {
+   "q": "1993 Q3",
+   "top01": 2.46,
+   "next09": 3.68,
+   "next9": 8.96,
+   "next40": 9.03,
+   "bottom50": 0.95
+  },
+  {
+   "q": "1993 Q4",
+   "top01": 2.58,
+   "next09": 3.79,
+   "next9": 9.07,
+   "next40": 9.13,
+   "bottom50": 0.94
+  },
+  {
+   "q": "1994 Q1",
+   "top01": 2.63,
+   "next09": 3.83,
+   "next9": 9.09,
+   "next40": 9.2,
+   "bottom50": 0.91
+  },
+  {
+   "q": "1994 Q2",
+   "top01": 2.69,
+   "next09": 3.87,
+   "next9": 9.1,
+   "next40": 9.28,
+   "bottom50": 0.89
+  },
+  {
+   "q": "1994 Q3",
+   "top01": 2.75,
+   "next09": 3.95,
+   "next9": 9.17,
+   "next40": 9.4,
+   "bottom50": 0.91
+  },
+  {
+   "q": "1994 Q4",
+   "top01": 2.85,
+   "next09": 4.02,
+   "next9": 9.18,
+   "next40": 9.43,
+   "bottom50": 0.92
+  },
+  {
+   "q": "1995 Q1",
+   "top01": 2.95,
+   "next09": 4.13,
+   "next9": 9.33,
+   "next40": 9.56,
+   "bottom50": 0.94
+  },
+  {
+   "q": "1995 Q2",
+   "top01": 3.05,
+   "next09": 4.28,
+   "next9": 9.41,
+   "next40": 9.75,
+   "bottom50": 0.99
+  },
+  {
+   "q": "1995 Q3",
+   "top01": 3.19,
+   "next09": 4.43,
+   "next9": 9.46,
+   "next40": 9.79,
+   "bottom50": 1.02
+  },
+  {
+   "q": "1995 Q4",
+   "top01": 3.3,
+   "next09": 4.55,
+   "next9": 9.72,
+   "next40": 9.98,
+   "bottom50": 1.02
+  },
+  {
+   "q": "1996 Q1",
+   "top01": 3.33,
+   "next09": 4.61,
+   "next9": 9.93,
+   "next40": 10.19,
+   "bottom50": 1.01
+  },
+  {
+   "q": "1996 Q2",
+   "top01": 3.37,
+   "next09": 4.68,
+   "next9": 10.1,
+   "next40": 10.36,
+   "bottom50": 1.02
+  },
+  {
+   "q": "1996 Q3",
+   "top01": 3.36,
+   "next09": 4.7,
+   "next9": 10.24,
+   "next40": 10.5,
+   "bottom50": 1.03
+  },
+  {
+   "q": "1996 Q4",
+   "top01": 3.46,
+   "next09": 4.81,
+   "next9": 10.5,
+   "next40": 10.66,
+   "bottom50": 1.03
+  },
+  {
+   "q": "1997 Q1",
+   "top01": 3.43,
+   "next09": 4.82,
+   "next9": 10.65,
+   "next40": 10.77,
+   "bottom50": 1.04
+  },
+  {
+   "q": "1997 Q2",
+   "top01": 3.63,
+   "next09": 5.07,
+   "next9": 11.15,
+   "next40": 11.1,
+   "bottom50": 1.08
+  },
+  {
+   "q": "1997 Q3",
+   "top01": 3.76,
+   "next09": 5.24,
+   "next9": 11.52,
+   "next40": 11.37,
+   "bottom50": 1.11
+  },
+  {
+   "q": "1997 Q4",
+   "top01": 3.85,
+   "next09": 5.34,
+   "next9": 11.75,
+   "next40": 11.49,
+   "bottom50": 1.1
+  },
+  {
+   "q": "1998 Q1",
+   "top01": 4.1,
+   "next09": 5.64,
+   "next9": 12.35,
+   "next40": 11.88,
+   "bottom50": 1.16
+  },
+  {
+   "q": "1998 Q2",
+   "top01": 4.18,
+   "next09": 5.77,
+   "next9": 12.61,
+   "next40": 12.1,
+   "bottom50": 1.15
+  },
+  {
+   "q": "1998 Q3",
+   "top01": 3.95,
+   "next09": 5.59,
+   "next9": 12.36,
+   "next40": 12.08,
+   "bottom50": 1.22
+  },
+  {
+   "q": "1998 Q4",
+   "top01": 4.27,
+   "next09": 6.03,
+   "next9": 13.2,
+   "next40": 12.5,
+   "bottom50": 1.21
+  },
+  {
+   "q": "1999 Q1",
+   "top01": 4.2,
+   "next09": 6.07,
+   "next9": 13.34,
+   "next40": 12.65,
+   "bottom50": 1.25
+  },
+  {
+   "q": "1999 Q2",
+   "top01": 4.33,
+   "next09": 6.31,
+   "next9": 13.79,
+   "next40": 12.93,
+   "bottom50": 1.23
+  },
+  {
+   "q": "1999 Q3",
+   "top01": 4.23,
+   "next09": 6.27,
+   "next9": 13.76,
+   "next40": 13.01,
+   "bottom50": 1.25
+  },
+  {
+   "q": "1999 Q4",
+   "top01": 4.64,
+   "next09": 6.81,
+   "next9": 14.71,
+   "next40": 13.49,
+   "bottom50": 1.3
+  },
+  {
+   "q": "2000 Q1",
+   "top01": 4.69,
+   "next09": 7.01,
+   "next9": 15.09,
+   "next40": 13.9,
+   "bottom50": 1.35
+  },
+  {
+   "q": "2000 Q2",
+   "top01": 4.55,
+   "next09": 6.97,
+   "next9": 15.1,
+   "next40": 14.07,
+   "bottom50": 1.35
+  },
+  {
+   "q": "2000 Q3",
+   "top01": 4.54,
+   "next09": 7.05,
+   "next9": 15.28,
+   "next40": 14.32,
+   "bottom50": 1.38
+  },
+  {
+   "q": "2000 Q4",
+   "top01": 4.33,
+   "next09": 6.89,
+   "next9": 15.07,
+   "next40": 14.39,
+   "bottom50": 1.32
+  },
+  {
+   "q": "2001 Q1",
+   "top01": 4.13,
+   "next09": 6.76,
+   "next9": 14.96,
+   "next40": 14.68,
+   "bottom50": 1.33
+  },
+  {
+   "q": "2001 Q2",
+   "top01": 4.27,
+   "next09": 6.98,
+   "next9": 15.46,
+   "next40": 15.07,
+   "bottom50": 1.32
+  },
+  {
+   "q": "2001 Q3",
+   "top01": 4.01,
+   "next09": 6.72,
+   "next9": 15.03,
+   "next40": 14.99,
+   "bottom50": 1.32
+  },
+  {
+   "q": "2001 Q4",
+   "top01": 4.19,
+   "next09": 7.02,
+   "next9": 15.69,
+   "next40": 15.4,
+   "bottom50": 1.29
+  },
+  {
+   "q": "2002 Q1",
+   "top01": 4.2,
+   "next09": 7.13,
+   "next9": 15.95,
+   "next40": 15.64,
+   "bottom50": 1.3
+  },
+  {
+   "q": "2002 Q2",
+   "top01": 4.06,
+   "next09": 7.02,
+   "next9": 15.78,
+   "next40": 15.53,
+   "bottom50": 1.27
+  },
+  {
+   "q": "2002 Q3",
+   "top01": 3.79,
+   "next09": 6.74,
+   "next9": 15.39,
+   "next40": 15.39,
+   "bottom50": 1.26
+  },
+  {
+   "q": "2002 Q4",
+   "top01": 3.86,
+   "next09": 6.92,
+   "next9": 15.73,
+   "next40": 15.66,
+   "bottom50": 1.27
+  },
+  {
+   "q": "2003 Q1",
+   "top01": 3.82,
+   "next09": 6.93,
+   "next9": 15.86,
+   "next40": 15.79,
+   "bottom50": 1.22
+  },
+  {
+   "q": "2003 Q2",
+   "top01": 4.15,
+   "next09": 7.34,
+   "next9": 16.57,
+   "next40": 16.17,
+   "bottom50": 1.2
+  },
+  {
+   "q": "2003 Q3",
+   "top01": 4.26,
+   "next09": 7.55,
+   "next9": 16.93,
+   "next40": 16.36,
+   "bottom50": 1.23
+  },
+  {
+   "q": "2003 Q4",
+   "top01": 4.53,
+   "next09": 7.92,
+   "next9": 17.65,
+   "next40": 16.78,
+   "bottom50": 1.24
+  },
+  {
+   "q": "2004 Q1",
+   "top01": 4.99,
+   "next09": 8.44,
+   "next9": 18.46,
+   "next40": 17.37,
+   "bottom50": 1.27
+  },
+  {
+   "q": "2004 Q2",
+   "top01": 5.05,
+   "next09": 8.58,
+   "next9": 18.73,
+   "next40": 17.63,
+   "bottom50": 1.31
+  },
+  {
+   "q": "2004 Q3",
+   "top01": 5.22,
+   "next09": 8.82,
+   "next9": 19.17,
+   "next40": 17.93,
+   "bottom50": 1.3
+  },
+  {
+   "q": "2004 Q4",
+   "top01": 5.57,
+   "next09": 9.2,
+   "next9": 19.97,
+   "next40": 18.5,
+   "bottom50": 1.34
+  },
+  {
+   "q": "2005 Q1",
+   "top01": 5.64,
+   "next09": 9.29,
+   "next9": 20.35,
+   "next40": 18.79,
+   "bottom50": 1.37
+  },
+  {
+   "q": "2005 Q2",
+   "top01": 5.9,
+   "next09": 9.54,
+   "next9": 20.98,
+   "next40": 19.1,
+   "bottom50": 1.38
+  },
+  {
+   "q": "2005 Q3",
+   "top01": 6.12,
+   "next09": 9.78,
+   "next9": 21.62,
+   "next40": 19.51,
+   "bottom50": 1.45
+  },
+  {
+   "q": "2005 Q4",
+   "top01": 6.29,
+   "next09": 9.97,
+   "next9": 22.13,
+   "next40": 19.92,
+   "bottom50": 1.51
+  },
+  {
+   "q": "2006 Q1",
+   "top01": 6.75,
+   "next09": 10.41,
+   "next9": 22.91,
+   "next40": 20.08,
+   "bottom50": 1.48
+  },
+  {
+   "q": "2006 Q2",
+   "top01": 6.76,
+   "next09": 10.38,
+   "next9": 23.03,
+   "next40": 20.14,
+   "bottom50": 1.49
+  },
+  {
+   "q": "2006 Q3",
+   "top01": 6.94,
+   "next09": 10.55,
+   "next9": 23.48,
+   "next40": 20.35,
+   "bottom50": 1.49
+  },
+  {
+   "q": "2006 Q4",
+   "top01": 7.22,
+   "next09": 10.83,
+   "next9": 24.08,
+   "next40": 20.57,
+   "bottom50": 1.47
+  },
+  {
+   "q": "2007 Q1",
+   "top01": 7.48,
+   "next09": 11.05,
+   "next9": 24.49,
+   "next40": 20.59,
+   "bottom50": 1.42
+  },
+  {
+   "q": "2007 Q2",
+   "top01": 7.66,
+   "next09": 11.18,
+   "next9": 24.84,
+   "next40": 20.57,
+   "bottom50": 1.38
+  },
+  {
+   "q": "2007 Q3",
+   "top01": 7.9,
+   "next09": 11.34,
+   "next9": 25.22,
+   "next40": 20.63,
+   "bottom50": 1.33
+  },
+  {
+   "q": "2007 Q4",
+   "top01": 7.79,
+   "next09": 11.25,
+   "next9": 25.01,
+   "next40": 20.5,
+   "bottom50": 1.12
+  },
+  {
+   "q": "2008 Q1",
+   "top01": 7.47,
+   "next09": 10.95,
+   "next9": 24.33,
+   "next40": 20.04,
+   "bottom50": 0.95
+  },
+  {
+   "q": "2008 Q2",
+   "top01": 7.26,
+   "next09": 10.82,
+   "next9": 24.02,
+   "next40": 19.71,
+   "bottom50": 0.94
+  },
+  {
+   "q": "2008 Q3",
+   "top01": 6.81,
+   "next09": 10.44,
+   "next9": 23.28,
+   "next40": 19.24,
+   "bottom50": 0.74
+  },
+  {
+   "q": "2008 Q4",
+   "top01": 6.07,
+   "next09": 9.81,
+   "next9": 22.34,
+   "next40": 18.74,
+   "bottom50": 0.58
+  },
+  {
+   "q": "2009 Q1",
+   "top01": 5.71,
+   "next09": 9.49,
+   "next9": 21.8,
+   "next40": 18.37,
+   "bottom50": 0.42
+  },
+  {
+   "q": "2009 Q2",
+   "top01": 5.75,
+   "next09": 9.7,
+   "next9": 22.19,
+   "next40": 18.37,
+   "bottom50": 0.42
+  },
+  {
+   "q": "2009 Q3",
+   "top01": 6.12,
+   "next09": 10.14,
+   "next9": 22.95,
+   "next40": 18.55,
+   "bottom50": 0.39
+  },
+  {
+   "q": "2009 Q4",
+   "top01": 6.09,
+   "next09": 10.21,
+   "next9": 23.14,
+   "next40": 18.57,
+   "bottom50": 0.34
+  },
+  {
+   "q": "2010 Q1",
+   "top01": 6.29,
+   "next09": 10.46,
+   "next9": 23.62,
+   "next40": 18.79,
+   "bottom50": 0.33
+  },
+  {
+   "q": "2010 Q2",
+   "top01": 6.17,
+   "next09": 10.31,
+   "next9": 23.45,
+   "next40": 18.56,
+   "bottom50": 0.31
+  },
+  {
+   "q": "2010 Q3",
+   "top01": 6.53,
+   "next09": 10.75,
+   "next9": 24.32,
+   "next40": 18.85,
+   "bottom50": 0.33
+  },
+  {
+   "q": "2010 Q4",
+   "top01": 6.87,
+   "next09": 11.11,
+   "next9": 24.97,
+   "next40": 19.18,
+   "bottom50": 0.25
+  },
+  {
+   "q": "2011 Q1",
+   "top01": 7.12,
+   "next09": 11.36,
+   "next9": 25.34,
+   "next40": 19.35,
+   "bottom50": 0.26
+  },
+  {
+   "q": "2011 Q2",
+   "top01": 7.23,
+   "next09": 11.44,
+   "next9": 25.45,
+   "next40": 19.44,
+   "bottom50": 0.28
+  },
+  {
+   "q": "2011 Q3",
+   "top01": 6.87,
+   "next09": 11.01,
+   "next9": 24.65,
+   "next40": 19.22,
+   "bottom50": 0.29
+  },
+  {
+   "q": "2011 Q4",
+   "top01": 7.15,
+   "next09": 11.27,
+   "next9": 25.16,
+   "next40": 19.52,
+   "bottom50": 0.27
+  },
+  {
+   "q": "2012 Q1",
+   "top01": 7.56,
+   "next09": 11.69,
+   "next9": 25.87,
+   "next40": 19.86,
+   "bottom50": 0.29
+  },
+  {
+   "q": "2012 Q2",
+   "top01": 7.59,
+   "next09": 11.66,
+   "next9": 25.82,
+   "next40": 19.89,
+   "bottom50": 0.37
+  },
+  {
+   "q": "2012 Q3",
+   "top01": 7.95,
+   "next09": 12.0,
+   "next9": 26.43,
+   "next40": 20.32,
+   "bottom50": 0.4
+  },
+  {
+   "q": "2012 Q4",
+   "top01": 7.87,
+   "next09": 11.84,
+   "next9": 26.54,
+   "next40": 20.52,
+   "bottom50": 0.49
+  },
+  {
+   "q": "2013 Q1",
+   "top01": 8.37,
+   "next09": 12.35,
+   "next9": 27.64,
+   "next40": 21.22,
+   "bottom50": 0.47
+  },
+  {
+   "q": "2013 Q2",
+   "top01": 8.47,
+   "next09": 12.42,
+   "next9": 28.01,
+   "next40": 21.55,
+   "bottom50": 0.57
+  },
+  {
+   "q": "2013 Q3",
+   "top01": 8.83,
+   "next09": 12.78,
+   "next9": 28.82,
+   "next40": 22.2,
+   "bottom50": 0.67
+  },
+  {
+   "q": "2013 Q4",
+   "top01": 9.1,
+   "next09": 13.17,
+   "next9": 29.62,
+   "next40": 22.65,
+   "bottom50": 0.69
+  },
+  {
+   "q": "2014 Q1",
+   "top01": 9.39,
+   "next09": 13.57,
+   "next9": 30.25,
+   "next40": 22.93,
+   "bottom50": 0.73
+  },
+  {
+   "q": "2014 Q2",
+   "top01": 9.77,
+   "next09": 14.02,
+   "next9": 31.02,
+   "next40": 23.26,
+   "bottom50": 0.82
+  },
+  {
+   "q": "2014 Q3",
+   "top01": 9.82,
+   "next09": 14.14,
+   "next9": 31.26,
+   "next40": 23.41,
+   "bottom50": 0.84
+  },
+  {
+   "q": "2014 Q4",
+   "top01": 10.1,
+   "next09": 14.48,
+   "next9": 31.83,
+   "next40": 23.64,
+   "bottom50": 0.84
+  },
+  {
+   "q": "2015 Q1",
+   "top01": 10.33,
+   "next09": 14.79,
+   "next9": 32.4,
+   "next40": 23.98,
+   "bottom50": 0.88
+  },
+  {
+   "q": "2015 Q2",
+   "top01": 10.47,
+   "next09": 14.96,
+   "next9": 32.74,
+   "next40": 24.09,
+   "bottom50": 0.92
+  },
+  {
+   "q": "2015 Q3",
+   "top01": 10.2,
+   "next09": 14.73,
+   "next9": 32.37,
+   "next40": 24.01,
+   "bottom50": 0.92
+  },
+  {
+   "q": "2015 Q4",
+   "top01": 10.4,
+   "next09": 15.02,
+   "next9": 32.9,
+   "next40": 24.38,
+   "bottom50": 1.01
+  },
+  {
+   "q": "2016 Q1",
+   "top01": 10.55,
+   "next09": 15.25,
+   "next9": 33.36,
+   "next40": 24.65,
+   "bottom50": 1.04
+  },
+  {
+   "q": "2016 Q2",
+   "top01": 10.85,
+   "next09": 15.6,
+   "next9": 33.99,
+   "next40": 24.96,
+   "bottom50": 1.04
+  },
+  {
+   "q": "2016 Q3",
+   "top01": 11.08,
+   "next09": 15.91,
+   "next9": 34.54,
+   "next40": 25.39,
+   "bottom50": 1.17
+  },
+  {
+   "q": "2016 Q4",
+   "top01": 11.06,
+   "next09": 15.99,
+   "next9": 34.83,
+   "next40": 25.69,
+   "bottom50": 1.15
+  },
+  {
+   "q": "2017 Q1",
+   "top01": 11.35,
+   "next09": 16.42,
+   "next9": 35.76,
+   "next40": 26.29,
+   "bottom50": 1.22
+  },
+  {
+   "q": "2017 Q2",
+   "top01": 11.63,
+   "next09": 16.77,
+   "next9": 36.54,
+   "next40": 26.68,
+   "bottom50": 1.3
+  },
+  {
+   "q": "2017 Q3",
+   "top01": 11.78,
+   "next09": 17.05,
+   "next9": 37.21,
+   "next40": 27.15,
+   "bottom50": 1.35
+  },
+  {
+   "q": "2017 Q4",
+   "top01": 12.15,
+   "next09": 17.54,
+   "next9": 38.2,
+   "next40": 27.71,
+   "bottom50": 1.4
+  },
+  {
+   "q": "2018 Q1",
+   "top01": 12.15,
+   "next09": 17.66,
+   "next9": 38.62,
+   "next40": 28.14,
+   "bottom50": 1.49
+  },
+  {
+   "q": "2018 Q2",
+   "top01": 12.26,
+   "next09": 17.88,
+   "next9": 39.18,
+   "next40": 28.4,
+   "bottom50": 1.57
+  },
+  {
+   "q": "2018 Q3",
+   "top01": 12.54,
+   "next09": 18.29,
+   "next9": 40.03,
+   "next40": 28.86,
+   "bottom50": 1.59
+  },
+  {
+   "q": "2018 Q4",
+   "top01": 11.56,
+   "next09": 17.36,
+   "next9": 38.53,
+   "next40": 28.05,
+   "bottom50": 1.55
+  },
+  {
+   "q": "2019 Q1",
+   "top01": 12.49,
+   "next09": 18.41,
+   "next9": 40.51,
+   "next40": 28.85,
+   "bottom50": 1.62
+  },
+  {
+   "q": "2019 Q2",
+   "top01": 12.79,
+   "next09": 18.86,
+   "next9": 41.5,
+   "next40": 29.63,
+   "bottom50": 1.68
+  },
+  {
+   "q": "2019 Q3",
+   "top01": 12.71,
+   "next09": 18.9,
+   "next9": 41.7,
+   "next40": 29.75,
+   "bottom50": 1.81
+  },
+  {
+   "q": "2019 Q4",
+   "top01": 13.36,
+   "next09": 19.33,
+   "next9": 42.56,
+   "next40": 30.54,
+   "bottom50": 1.86
+  },
+  {
+   "q": "2020 Q1",
+   "top01": 11.88,
+   "next09": 17.63,
+   "next9": 40.01,
+   "next40": 30.32,
+   "bottom50": 1.93
+  },
+  {
+   "q": "2020 Q2",
+   "top01": 13.34,
+   "next09": 18.95,
+   "next9": 42.45,
+   "next40": 32.12,
+   "bottom50": 2.21
+  },
+  {
+   "q": "2020 Q3",
+   "top01": 14.23,
+   "next09": 19.68,
+   "next9": 43.93,
+   "next40": 33.57,
+   "bottom50": 2.41
+  },
+  {
+   "q": "2020 Q4",
+   "top01": 15.83,
+   "next09": 21.15,
+   "next9": 46.59,
+   "next40": 35.52,
+   "bottom50": 2.7
+  },
+  {
+   "q": "2021 Q1",
+   "top01": 16.85,
+   "next09": 22.03,
+   "next9": 48.24,
+   "next40": 37.25,
+   "bottom50": 2.96
+  },
+  {
+   "q": "2021 Q2",
+   "top01": 18.13,
+   "next09": 23.2,
+   "next9": 50.55,
+   "next40": 39.47,
+   "bottom50": 3.16
+  },
+  {
+   "q": "2021 Q3",
+   "top01": 18.68,
+   "next09": 23.56,
+   "next9": 51.42,
+   "next40": 40.75,
+   "bottom50": 3.32
+  },
+  {
+   "q": "2021 Q4",
+   "top01": 19.52,
+   "next09": 24.21,
+   "next9": 52.7,
+   "next40": 41.92,
+   "bottom50": 3.47
+  },
+  {
+   "q": "2022 Q1",
+   "top01": 19.36,
+   "next09": 23.91,
+   "next9": 52.43,
+   "next40": 43.11,
+   "bottom50": 3.64
+  },
+  {
+   "q": "2022 Q2",
+   "top01": 17.88,
+   "next09": 22.24,
+   "next9": 49.9,
+   "next40": 42.98,
+   "bottom50": 3.73
+  },
+  {
+   "q": "2022 Q3",
+   "top01": 17.46,
+   "next09": 21.58,
+   "next9": 48.5,
+   "next40": 42.02,
+   "bottom50": 3.62
+  },
+  {
+   "q": "2022 Q4",
+   "top01": 17.88,
+   "next09": 21.99,
+   "next9": 48.96,
+   "next40": 41.82,
+   "bottom50": 3.48
+  },
+  {
+   "q": "2023 Q1",
+   "top01": 18.52,
+   "next09": 22.71,
+   "next9": 50.31,
+   "next40": 42.54,
+   "bottom50": 3.59
+  },
+  {
+   "q": "2023 Q2",
+   "top01": 19.32,
+   "next09": 23.64,
+   "next9": 52.21,
+   "next40": 44.47,
+   "bottom50": 3.69
+  },
+  {
+   "q": "2023 Q3",
+   "top01": 19.01,
+   "next09": 23.34,
+   "next9": 51.85,
+   "next40": 44.41,
+   "bottom50": 3.66
+  },
+  {
+   "q": "2023 Q4",
+   "top01": 19.96,
+   "next09": 24.36,
+   "next9": 53.54,
+   "next40": 45.07,
+   "bottom50": 3.67
+  },
+  {
+   "q": "2024 Q1",
+   "top01": 20.86,
+   "next09": 25.39,
+   "next9": 55.43,
+   "next40": 46.48,
+   "bottom50": 3.8
+  },
+  {
+   "q": "2024 Q2",
+   "top01": 21.2,
+   "next09": 25.82,
+   "next9": 56.36,
+   "next40": 47.6,
+   "bottom50": 3.83
+  },
+  {
+   "q": "2024 Q3",
+   "top01": 22.13,
+   "next09": 26.74,
+   "next9": 57.89,
+   "next40": 48.09,
+   "bottom50": 3.84
+  },
+  {
+   "q": "2024 Q4",
+   "top01": 22.37,
+   "next09": 26.91,
+   "next9": 58.14,
+   "next40": 48.05,
+   "bottom50": 3.9
+  },
+  {
+   "q": "2025 Q1",
+   "top01": 22.27,
+   "next09": 26.85,
+   "next9": 58.1,
+   "next40": 48.31,
+   "bottom50": 3.88
+  },
+  {
+   "q": "2025 Q2",
+   "top01": 23.45,
+   "next09": 28.12,
+   "next9": 60.43,
+   "next40": 49.86,
+   "bottom50": 4.0
+  },
+  {
+   "q": "2025 Q3",
+   "top01": 24.66,
+   "next09": 29.28,
+   "next9": 62.3,
+   "next40": 50.46,
+   "bottom50": 4.08
+  },
+  {
+   "q": "2025 Q4",
+   "top01": 25.1,
+   "next09": 29.69,
+   "next9": 62.93,
+   "next40": 50.61,
+   "bottom50": 4.14
+  },
+  {
+   "q": "2026 Q1",
+   "top01": 25.14,
+   "next09": 29.69,
+   "next9": 63.03,
+   "next40": 51.11,
+   "bottom50": 4.15
+  },
+  {
+   "q": "2026 Q2",
+   "top01": 27.87,
+   "next09": 32.45,
+   "next9": 67.63,
+   "next40": 53.43,
+   "bottom50": 4.28
+  }
+ ]
+}
