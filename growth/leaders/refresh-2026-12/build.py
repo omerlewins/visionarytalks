@@ -206,7 +206,7 @@ brockman = {
             ],
         },
         {
-            "stage": "origin",
+            "stage": "finding",
             "heading": "Greg Brockman's net worth over time",
             "paragraphs": [
                 "Brockman joined the Forbes 400 for the first time in September 2026 at $25.5 billion, ranked No. 45, after the May testimony put a public number on his stake. Bloomberg's index also had him at $25.5 billion in mid-2026.",
@@ -314,7 +314,7 @@ ghodsi = {
             ],
         },
         {
-            "stage": "origin",
+            "stage": "finding",
             "heading": "Ali Ghodsi's net worth over time",
             "paragraphs": [
                 "Forbes first estimated his fortune at $1.8 billion in August 2021, after Databricks' Series H at $38 billion. By October 2026 it was $7.6 billion.",
@@ -419,7 +419,7 @@ guo = {
             ],
         },
         {
-            "stage": "origin",
+            "stage": "finding",
             "heading": "Lucy Guo's net worth over time",
             "paragraphs": [
                 "Forbes put her at $1.25 billion in mid-2025, $1.4 billion at the end of 2025 and $1.5 billion through the second half of 2026. The changes are small because the value of Scale has barely moved since the Meta deal.",
