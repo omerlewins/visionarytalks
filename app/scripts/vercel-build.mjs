@@ -35,20 +35,23 @@ if (
     run("npx tsx scripts/refresh-leader-story.ts --apply --slug " + slug);
 }
 run("npm run build");
-const productionBatch = process.env.PRODUCTION_CMS_IMPORT;
-if (
-  ["kd10-2026-10", "nuuly-2026-10", "refresh-2026-10", "plan-2026-11", "networth-2026-11", "networth-2026-11b", "pr-leaders-2026-11", "networth-2026-11c", "private-2026-11", "nfl-owners-2026-12", "networth-2026-12", "albrecht-2026-12", "refresh-2026-12"].includes(productionBatch) &&
-  process.env.VERCEL_ENV === "production" &&
-  process.env.APP_ENV === "production" &&
-  process.env.NEON_PROJECT_ID === "rough-wave-60456912"
-)
-  run(
-    "npx tsx scripts/import-kd10-preview.ts --production --apply --batch " +
-      productionBatch +
-      (/^[a-z0-9/,-]+$/.test(process.env.PRODUCTION_CMS_ONLY || "")
-        ? " --only " + process.env.PRODUCTION_CMS_ONLY
-        : ""),
-  );
+// PRODUCTION_CMS_IMPORT may name several allowlisted batches, comma-separated.
+const approvedProductionBatches = ["kd10-2026-10", "nuuly-2026-10", "refresh-2026-10", "plan-2026-11", "networth-2026-11", "networth-2026-11b", "pr-leaders-2026-11", "networth-2026-11c", "private-2026-11", "nfl-owners-2026-12", "networth-2026-12", "albrecht-2026-12", "refresh-2026-12"];
+for (const productionBatch of (process.env.PRODUCTION_CMS_IMPORT || "")
+  .split(",")
+  .filter((b) => approvedProductionBatches.includes(b)))
+  if (
+    process.env.VERCEL_ENV === "production" &&
+    process.env.APP_ENV === "production" &&
+    process.env.NEON_PROJECT_ID === "rough-wave-60456912"
+  )
+    run(
+      "npx tsx scripts/import-kd10-preview.ts --production --apply --batch " +
+        productionBatch +
+        (/^[a-z0-9/,-]+$/.test(process.env.PRODUCTION_CMS_ONLY || "")
+          ? " --only " + process.env.PRODUCTION_CMS_ONLY
+          : ""),
+    );
 // Approved leader refreshes; PRODUCTION_LEADER_REFRESH may list several.
 const approvedLeaderRefresh = [
   "leopold-aschenbrenner",
