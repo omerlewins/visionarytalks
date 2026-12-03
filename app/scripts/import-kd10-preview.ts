@@ -331,6 +331,14 @@ const batches = {
       "Ownership",
     ),
   ],
+  // December 2026: Albrecht family (Aldi) tree and net worth.
+  "albrecht-2026-12": async () => [
+    await markdownArticle(
+      "growth/articles/2026-12-albrecht/albrecht-family.md",
+      "article",
+      "Leaders",
+    ),
+  ],
   // December 2026: NFL owners hub with interactive stadium map.
   "nfl-owners-2026-12": async () => [
     await markdownArticle(

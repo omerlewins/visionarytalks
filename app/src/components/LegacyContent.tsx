@@ -9,6 +9,7 @@ import {
 import { MoneyWorldMap } from "./MoneyWorldMap";
 import { MiddleEastPrMap } from "./MiddleEastPrMap";
 import { NflOwnersMap } from "./NflOwnersMap";
+import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
 import { publicationText } from "@/lib/editorial-punctuation";
 import { ownershipTimelines } from "@/migration/timeline";
@@ -33,6 +34,8 @@ function WithMoneyMap({ html }: { html: string }) {
 const prMapMarker = '<div id="vt-pr-map"></div>';
 // /nfl-owners/ places its owners map with <div id="vt-nfl-owners-map"></div>.
 const nflMapMarker = '<div id="vt-nfl-owners-map"></div>';
+// /albrecht-family/ places its family tree with <div id="vt-albrecht-tree"></div>.
+const albrechtTreeMarker = '<div id="vt-albrecht-tree"></div>';
 export function LegacyContent({
   html,
   ownership,
@@ -141,14 +144,22 @@ function WithPrMap({
   html: string;
   opening: (value: string) => string;
 }) {
-  const marker = html.includes(nflMapMarker) ? nflMapMarker : prMapMarker;
+  const marker = [nflMapMarker, albrechtTreeMarker].find((m) =>
+    html.includes(m),
+  ) ?? prMapMarker;
   const [before, after] = html.split(marker);
   if (after === undefined)
     return <div dangerouslySetInnerHTML={{ __html: opening(html) }} />;
   return (
     <>
       <div dangerouslySetInnerHTML={{ __html: opening(before) }} />
-      {marker === nflMapMarker ? <NflOwnersMap /> : <MiddleEastPrMap />}
+      {marker === nflMapMarker ? (
+        <NflOwnersMap />
+      ) : marker === albrechtTreeMarker ? (
+        <AlbrechtFamilyTree />
+      ) : (
+        <MiddleEastPrMap />
+      )}
       <div dangerouslySetInnerHTML={{ __html: editorialTables(after) }} />
     </>
   );

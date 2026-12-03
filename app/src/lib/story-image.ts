@@ -7,6 +7,7 @@ import { socialImage } from "./seo";
 const netWorthCovers = new Set([
   "nfl-owners",
   "hal-steinbrenner-net-worth",
+  "albrecht-family",
   "axel-dumas-net-worth",
   "brian-roberts-net-worth",
   "chuck-robbins-net-worth",
