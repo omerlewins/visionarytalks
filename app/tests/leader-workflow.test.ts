@@ -9,12 +9,14 @@ import { validateLeader } from "../src/lib/leader-validation";
 import { sectionsForStages } from "../src/lib/leader-flow";
 import starter from "../../growth/leaders/PROFILE_STARTER.json";
 const today = "2026-11-17";
+// The latest profile check date; profiles refreshed after `today` use it.
+const latestCheck = "2026-12-03";
 const fixture = () =>
   structuredClone(leaderProfiles.find((p) => p.slug === "michael-truell")!);
 test("all current profiles satisfy the shared structural contract", () => {
   for (const p of leaderProfiles)
     assert.deepEqual(
-      validateLeader(p, leaderSources, today).errors,
+      validateLeader(p, leaderSources, latestCheck).errors,
       [],
       p.name,
     );

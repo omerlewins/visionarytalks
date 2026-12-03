@@ -1,5 +1,5 @@
 {
-  "checked": "2026-10-12",
+  "checked": "2026-12-03",
   "sources": {
     "wealth-forbes-2025": {
       "id": "wealth-forbes-2025",
@@ -88,6 +88,14 @@
       "date": "2026-05-01",
       "type": "Historical wealth estimate",
       "accessed": "2026-10-11"
+    },
+    "wealth-daniela-bloomberg-nov2026": {
+      "id": "wealth-daniela-bloomberg-nov2026",
+      "title": "Fortune, citing Bloomberg: Daniela Amodei at $24 billion after the Anthropic IPO",
+      "url": "https://fortune.com/2026/11/20/daniela-amodei-anthropic-ipo-richest-woman-billionaire-safety/",
+      "date": "2026-11-20",
+      "type": "Historical wealth estimate",
+      "accessed": "2026-12-03"
     }
   },
   "profiles": {
@@ -225,9 +233,18 @@
           "basis": "Forbes personal wealth estimate",
           "dateBasis": "Source observation",
           "note": "Prior dated observation retained; company valuations are separate."
+        },
+        {
+          "date": "2026-11-20",
+          "value": 24,
+          "display": "$24B",
+          "sourceId": "wealth-daniela-bloomberg-nov2026",
+          "basis": "Bloomberg Billionaires Index estimate, as reported by Fortune",
+          "dateBasis": "Report publication",
+          "note": "The day after the IPO; a different estimator from Forbes."
         }
       ],
-      "summary": "The [2025 Forbes list](https://www.forbes.com.au/news/billionaires/meet-the-2025-ai-boom-billionaires/) estimated $1.2 billion; the [June 2026 ranking](https://www.forbes.com/sites/gracechung/2026/06/03/forbes-ranking-of-americas-richest-self-made-women-2026/) put her at $15.5 billion. Changes in private-company marks and provider assumptions affect the comparison."
+      "summary": "The [2025 Forbes list](https://www.forbes.com.au/news/billionaires/meet-the-2025-ai-boom-billionaires/) estimated $1.2 billion and the [June 2026 ranking](https://www.forbes.com/sites/gracechung/2026/06/03/forbes-ranking-of-americas-richest-self-made-women-2026/) $15.5 billion. After the November 19, 2026 IPO, Bloomberg put her at $24 billion [as reported by Fortune](https://fortune.com/2026/11/20/daniela-amodei-anthropic-ipo-richest-woman-billionaire-safety/) and Forbes at $28.6 billion on December 3. Her stake now has a daily market price."
     },
     "ali-ghodsi": {
       "observations": [
@@ -262,7 +279,7 @@
           "sourceId": "wealth-adcock-2024",
           "basis": "Forbes personal wealth estimate",
           "dateBasis": "Report publication",
-          "note": "The newsletter states a personal net-worth estimate separately from Figure’s company valuation."
+          "note": "The newsletter states a personal net-worth estimate separately from Figure\u2019s company valuation."
         },
         {
           "date": "2026-10-07",
@@ -308,7 +325,7 @@
           "note": "Prior dated observation retained; company valuations are separate."
         }
       ],
-      "summary": "The [2025 Forbes list](https://www.forbes.com.au/news/billionaires/meet-the-2025-ai-boom-billionaires/) estimated $3.1 billion before CoreWeave’s IPO. We keep that personal estimate separate from subsequent stock-price changes and unreconciled share transactions."
+      "summary": "The [2025 Forbes list](https://www.forbes.com.au/news/billionaires/meet-the-2025-ai-boom-billionaires/) estimated $3.1 billion before CoreWeave\u2019s IPO. We keep that personal estimate separate from subsequent stock-price changes and unreconciled share transactions."
     },
     "edwin-chen": {
       "observations": [
@@ -391,7 +408,7 @@
           "sourceId": "wealth-masad-mar2026",
           "basis": "Forbes personal wealth estimate",
           "dateBasis": "Report publication",
-          "note": "Personal estimate in the March 2026 feature following Replit’s financing; earlier company valuations are not personal estimates."
+          "note": "Personal estimate in the March 2026 feature following Replit\u2019s financing; earlier company valuations are not personal estimates."
         },
         {
           "date": "2026-10-10",

@@ -156,7 +156,7 @@ Anthropic filed its S-1 publicly on October 26, 2026, after a confidential draft
 
 The S-1 sets up an unusual structure. A single share of Class F stock, held by an LLC of the seven co-founders, will carry a fixed 50.1% of the votes on ordinary matters, so the founders control the company after the IPO. Separately, the Long-Term Benefit Trust holds the one share of Class T stock and elects a majority of the board. Amazon and Google will hold Class N shares, which have no vote.
 
-The S-1 lists Dario Amodei with 245.3 million Class A shares (including shares he votes by proxy) and Daniela Amodei with 241.4 million as of September 30, 2026. Ownership percentages are left blank until the share count is set. I cover the ownership in detail in [who owns Anthropic and Claude](/who-owns-anthropic-claude/).
+The S-1 lists Dario Amodei with 245.3 million Class A shares (including shares he votes by proxy) and [Daniela Amodei](/leaders/daniela-amodei/) with 241.4 million as of September 30, 2026. Ownership percentages are left blank until the share count is set. I cover the ownership in detail in [who owns Anthropic and Claude](/who-owns-anthropic-claude/).
 
 ## How I checked these numbers
 
@@ -167,6 +167,7 @@ I read the S-1 on SEC EDGAR on October 30, 2026 for revenue, losses, cash, the l
 - [Anthropic stock: ANT share price and how to buy](/anthropic-stock/)
 - [Who owns Anthropic and Claude?](/who-owns-anthropic-claude/)
 - [Anthropic salary](/anthropic-salary/)
+- [Daniela Amodei net worth](/leaders/daniela-amodei/)
 - [Sam Altman net worth](/sam-altman-net-worth/)
 
 ## Sources

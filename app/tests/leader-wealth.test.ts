@@ -56,7 +56,7 @@ test("historical observations are chronological and retain explicit valuation da
   );
   assert.deepEqual(
     o.map((p) => p.date),
-    ["2025-03-07", "2026-06-01", "2026-10-11", "2026-10-12"],
+    ["2025-03-07", "2026-06-01", "2026-10-11", "2026-11-20", "2026-12-03"],
   );
   assert.equal(o[0].dateBasis, "Valuation date");
 });
