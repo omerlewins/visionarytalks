@@ -371,6 +371,14 @@ const batches = {
       "Leaders",
     ),
   ],
+  // December 2026: money-in-the-world refresh with interactive graphics.
+  "refresh-2026-12": async () => [
+    await markdownArticle(
+      "growth/articles/2026-12-refresh/how-much-money-is-there-in-the-world.md",
+      "article",
+      "Money",
+    ),
+  ],
   "refresh-2026-10": async () => {
     const dir = "growth/articles/2026-10-refresh/";
     return Promise.all(

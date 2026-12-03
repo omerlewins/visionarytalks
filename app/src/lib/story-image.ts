@@ -67,7 +67,7 @@ export function storyFeaturedImage(s: Story) {
   if (s.path === "/how-much-money-is-there-in-the-world/")
     return {
       url: "/reference/money-in-the-world-cover.png",
-      alt: "How much money is in the world: a world map of broad money by country and bars for cash ($7.3T), broad money ($106T and $151T) and personal wealth ($518T)",
+      alt: "How much money is in the world, drawn to scale: nested squares for cash ($7.3T), M1 ($57.3T), M2 in the four largest currency areas ($105.5T), world broad money ($151.5T), global debt ($365.5T), personal wealth ($518T) and derivatives ($844.6T)",
       credit: "Visionary Talks editorial graphic.",
     };
   const leader = leaderProfiles.find((p) => p.path === s.path);

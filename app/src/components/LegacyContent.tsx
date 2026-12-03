@@ -10,6 +10,7 @@ import { MoneyWorldMap } from "./MoneyWorldMap";
 import { MiddleEastPrMap } from "./MiddleEastPrMap";
 import { NflOwnersMap } from "./NflOwnersMap";
 import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
+import { MoneyGraphic } from "./MoneyWorldGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
 import { publicationText } from "@/lib/editorial-punctuation";
 import { ownershipTimelines } from "@/migration/timeline";
@@ -36,6 +37,12 @@ const prMapMarker = '<div id="vt-pr-map"></div>';
 const nflMapMarker = '<div id="vt-nfl-owners-map"></div>';
 // /albrecht-family/ places its family tree with <div id="vt-albrecht-tree"></div>.
 const albrechtTreeMarker = '<div id="vt-albrecht-tree"></div>';
+// /how-much-money-is-there-in-the-world/ mixes the money map with its
+// interactive graphics (<div id="vt-mw-KIND"></div>).
+const moneyGraphicsMarker =
+  /<div id="vt-mw-(?:scale|history|breakdown|pyramid|us-wealth)"><\/div>/;
+const moneyPageMarkers =
+  /<div id="vt-(money-map|mw-(?:scale|history|breakdown|pyramid|us-wealth))"><\/div>/g;
 export function LegacyContent({
   html,
   ownership,
@@ -60,6 +67,30 @@ export function LegacyContent({
   const chart = extractLegacyChart(clean);
   const opening = (value: string) =>
     editorialTables(ownership ? ownershipOpening(value) : value);
+  if (moneyGraphicsMarker.test(clean)) {
+    // split() with one capture group alternates HTML and marker kinds.
+    const parts = clean.split(moneyPageMarkers);
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            part === "money-map" ? (
+              <MoneyWorldMap key={i} />
+            ) : (
+              <MoneyGraphic key={i} kind={part.slice(3)} />
+            )
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
   const tableChart = extractTableChart(clean);
   if (tableChart)
     return (
