@@ -9,7 +9,7 @@ import {
 import { MoneyWorldMap } from "./MoneyWorldMap";
 import { MiddleEastPrMap } from "./MiddleEastPrMap";
 import { NflOwnersMap } from "./NflOwnersMap";
-import { MoneyGraphic, moneyGraphicsMarker } from "./MoneyWorldGraphics";
+import { MoneyGraphic } from "./MoneyWorldGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
 import { publicationText } from "@/lib/editorial-punctuation";
 import { ownershipTimelines } from "@/migration/timeline";
@@ -36,6 +36,8 @@ const prMapMarker = '<div id="vt-pr-map"></div>';
 const nflMapMarker = '<div id="vt-nfl-owners-map"></div>';
 // /how-much-money-is-there-in-the-world/ mixes the money map with its
 // interactive graphics (<div id="vt-mw-KIND"></div>).
+const moneyGraphicsMarker =
+  /<div id="vt-mw-(?:scale|history|breakdown|pyramid|us-wealth)"><\/div>/;
 const moneyPageMarkers =
   /<div id="vt-(money-map|mw-(?:scale|history|breakdown|pyramid|us-wealth))"><\/div>/g;
 export function LegacyContent({

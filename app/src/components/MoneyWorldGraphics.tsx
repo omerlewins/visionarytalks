@@ -5,9 +5,9 @@ import data from "@/data/money-world-graphics.json";
 import "@/styles/money-world-graphics.css";
 
 // Interactive graphics for /how-much-money-is-there-in-the-world/.
-// Article HTML places each one with <div id="vt-mw-KIND"></div>.
-export const moneyGraphicsMarker =
-  /<div id="vt-mw-(scale|history|breakdown|pyramid|us-wealth)"><\/div>/;
+// Article HTML places each one with <div id="vt-mw-KIND"></div>; the
+// marker pattern lives in LegacyContent, a server component (a value
+// exported from this client module would reach it only as a reference).
 
 const trillions = (n: number, digits = 1) =>
   `$${n.toLocaleString("en-US", {
