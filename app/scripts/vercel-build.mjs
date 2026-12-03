@@ -22,13 +22,17 @@ if (
   });
   run(
     "npx tsx scripts/import-kd10-preview.ts --apply --batch " +
-      (process.env.PREVIEW_CMS_BATCH || "kd10-2026-10"),
+      (process.env.PREVIEW_CMS_BATCH || "kd10-2026-10") +
+      // PREVIEW_CMS_ONLY=/a/,/b/ limits the import to some of the batch.
+      (process.env.PREVIEW_CMS_ONLY
+        ? " --only " + process.env.PREVIEW_CMS_ONLY
+        : ""),
   );
-  if (process.env.PREVIEW_LEADER_REFRESH)
-    run(
-      "npx tsx scripts/refresh-leader-story.ts --apply --slug " +
-        process.env.PREVIEW_LEADER_REFRESH,
-    );
+  // PREVIEW_LEADER_REFRESH may name several slugs, comma-separated.
+  for (const slug of (process.env.PREVIEW_LEADER_REFRESH || "")
+    .split(",")
+    .filter(Boolean))
+    run("npx tsx scripts/refresh-leader-story.ts --apply --slug " + slug);
 }
 run("npm run build");
 const productionBatch = process.env.PRODUCTION_CMS_IMPORT;
@@ -40,18 +44,28 @@ if (
 )
   run(
     "npx tsx scripts/import-kd10-preview.ts --production --apply --batch " +
-      productionBatch,
+      productionBatch +
+      (/^[a-z0-9/,-]+$/.test(process.env.PRODUCTION_CMS_ONLY || "")
+        ? " --only " + process.env.PRODUCTION_CMS_ONLY
+        : ""),
   );
+// Approved leader refreshes; PRODUCTION_LEADER_REFRESH may list several.
+const approvedLeaderRefresh = [
+  "leopold-aschenbrenner",
+  "daniela-amodei",
+  "greg-brockman",
+  "ali-ghodsi",
+  "lucy-guo",
+];
 if (
-  ["leopold-aschenbrenner"].includes(process.env.PRODUCTION_LEADER_REFRESH) &&
   process.env.VERCEL_ENV === "production" &&
   process.env.APP_ENV === "production" &&
   process.env.NEON_PROJECT_ID === "rough-wave-60456912"
 )
-  run(
-    "npx tsx scripts/refresh-leader-story.ts --apply --slug " +
-      process.env.PRODUCTION_LEADER_REFRESH,
-  );
+  for (const slug of (process.env.PRODUCTION_LEADER_REFRESH || "")
+    .split(",")
+    .filter((s) => approvedLeaderRefresh.includes(s)))
+    run("npx tsx scripts/refresh-leader-story.ts --apply --slug " + slug);
 if (
   ["/small-business-marketing-strategies/"].includes(process.env.PRODUCTION_UNPUBLISH) &&
   process.env.VERCEL_ENV === "production" &&

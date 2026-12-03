@@ -31,8 +31,14 @@ const slug = process.argv[process.argv.indexOf("--slug") + 1];
 const profile = leaderProfiles.find((p) => p.slug === slug);
 if (!process.argv.includes("--slug") || !profile)
   throw Error("Unknown leader " + slug);
+// Profiles kept in their own file hash that file; profiles kept in the shared
+// leader-profiles.json batch hash their own record.
 const reviewHash = createHash("sha256")
-  .update(await readFile(`src/data/${slug}-profile.json`))
+  .update(
+    await readFile(`src/data/${slug}-profile.json`).catch(() =>
+      JSON.stringify(profile),
+    ),
+  )
   .digest("hex");
 const research = {
   type: "leader",

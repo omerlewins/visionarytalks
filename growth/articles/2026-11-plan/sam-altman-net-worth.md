@@ -103,6 +103,7 @@ I used Forbes for every net worth figure, with its date, and Reuters' reporting 
 
 ## Related reading
 
+- [Greg Brockman net worth](/leaders/greg-brockman/)
 - [Anthropic valuation and revenue](/anthropic-valuation/)
 - [Who owns Anthropic and Claude?](/who-owns-anthropic-claude/)
 - [Palmer Luckey net worth](/palmer-luckey-net-worth/)

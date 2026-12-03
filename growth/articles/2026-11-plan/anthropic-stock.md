@@ -107,7 +107,7 @@ The huge net loss is mostly paper. $94.3 billion of the nine-month loss is the c
 
 *Source: Anthropic S-1/A, principal and selling stockholders table (as of September 30, 2026) and description of capital stock.*
 
-The seven co-founders are Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish and Christopher Olah, and all seven are listed as selling stockholders. More on the share classes is in my [Anthropic valuation](/anthropic-valuation/) page.
+The seven co-founders are Dario Amodei, [Daniela Amodei](/leaders/daniela-amodei/), Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish and Christopher Olah, and all seven are listed as selling stockholders. More on the share classes is in my [Anthropic valuation](/anthropic-valuation/) page.
 
 ## How much will the founders be worth after the IPO?
 
@@ -163,6 +163,7 @@ I read Anthropic's S-1 of October 26 and its Amendment No. 1 of November 2, 2026
 
 - [Anthropic's IPO: who bears the risk when the compute arrives?](/anthropic-ipo/)
 - [Anthropic valuation, revenue and the S-1](/anthropic-valuation/)
+- [Daniela Amodei net worth](/leaders/daniela-amodei/)
 - [Sam Altman net worth](/sam-altman-net-worth/)
 - [Leopold Aschenbrenner net worth](/leopold-aschenbrenner-net-worth/)
 - [Who owns Anthropic and Claude?](/who-owns-anthropic-claude/)

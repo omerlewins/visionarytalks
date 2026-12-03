@@ -129,7 +129,7 @@ None of this is investment advice. Private shares are hard to sell and their pri
 
 | Owner | Role | What is public |
 |---|---|---|
-| Ali Ghodsi | Co-founder and CEO | Stake not disclosed |
+| [Ali Ghodsi](/leaders/ali-ghodsi/) | Co-founder and CEO | Stake not disclosed |
 | Matei Zaharia, Ion Stoica, Reynold Xin, Patrick Wendell, Andy Konwinski, Arsalan Tavakoli | Co-founders | Stakes not disclosed |
 | Andreessen Horowitz | Led Series A, D, E and F | Stake not disclosed |
 | New Enterprise Associates | Led Series B and C | Stake not disclosed |
@@ -157,6 +157,7 @@ I checked SEC EDGAR for a Databricks IPO filing and found none, and read the com
 
 ## Related reading
 
+- [Ali Ghodsi net worth](/leaders/ali-ghodsi/)
 - [Anthropic stock](/anthropic-stock/)
 - [Anduril stock](/anduril-stock/)
 - [Cerebras stock](/cerebras-stock/)
