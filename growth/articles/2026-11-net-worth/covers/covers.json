@@ -1625,5 +1625,48 @@
    }
   ],
   "caption": "Cowboys are the most valuable team at $17B (Forbes, Sept 2026)."
+ },
+ {
+  "slug": "albrecht-family",
+  "name": "Albrecht family",
+  "kicker": "Leaders / Net worth",
+  "headline": [
+   "The Albrecht",
+   "family tree"
+  ],
+  "subtitle": [
+   "Two brothers, two Aldis,",
+   "six foundations."
+  ],
+  "footer": "manager magazin Oct 2026, Forbes Dec 3 2026.",
+  "panelTitle": "What the Aldi families are worth",
+  "panelNote": "Estimated net worth, billions",
+  "bars": [
+   {
+    "label": "Aldi Süd families",
+    "sub": "manager magazin, Oct 2026",
+    "value": 29.8,
+    "display": "€29.8B"
+   },
+   {
+    "label": "Aldi Nord families",
+    "sub": "manager magazin, Oct 2026",
+    "value": 17.8,
+    "display": "€17.8B"
+   },
+   {
+    "label": "Karl Jr. & Beate Heister",
+    "sub": "Forbes, Dec 3 2026",
+    "value": 17.8,
+    "display": "$17.8B"
+   },
+   {
+    "label": "Theo Albrecht Jr. & family",
+    "sub": "Forbes, Dec 3 2026",
+    "value": 17.0,
+    "display": "$17B"
+   }
+  ],
+  "caption": "Karl and Theo Albrecht split Aldi in 1960."
  }
 ]
