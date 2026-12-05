@@ -126,7 +126,7 @@ Forbes estimated the Steinbrenner family's fortune at $3.8 billion in 2015, the 
 | Jessica Steinbrenner | General partner and vice chairperson; runs Kinsman Farm in Ocala, Florida | About one-fourth |
 | Hank Steinbrenner (1957 to 2020) | General partner until his death on April 14, 2020 | His share passed to his heirs, including his son George Michael Steinbrenner IV, who co-owns an IndyCar team |
 
-George Steinbrenner's group paid $10 million for the Yankees on January 3, 1973, $8.8 million net after selling two garages, and he put in $168,000 of his own money, Wikipedia says. For the full ownership history, see [who owns the Yankees](/who-owns-the-yankees/).
+George Steinbrenner's group paid $10 million for the Yankees on January 3, 1973, $8.8 million net after selling two garages, and he put in $168,000 of his own money, Wikipedia says. For the full ownership history, see [who owns the Yankees](/who-owns-the-yankees/). For every branch of the family, including the grandchildren in line to run the team, see the [Steinbrenner family tree and net worth](/steinbrenner-family/).
 
 ## Hal Steinbrenner timeline
 

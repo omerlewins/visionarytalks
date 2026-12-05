@@ -10,6 +10,7 @@ import { MoneyWorldMap } from "./MoneyWorldMap";
 import { MiddleEastPrMap } from "./MiddleEastPrMap";
 import { NflOwnersMap } from "./NflOwnersMap";
 import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
+import { SteinbrennerFamilyTree } from "./SteinbrennerFamilyTree";
 import { MoneyGraphic } from "./MoneyWorldGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
 import { publicationText } from "@/lib/editorial-punctuation";
@@ -37,6 +38,8 @@ const prMapMarker = '<div id="vt-pr-map"></div>';
 const nflMapMarker = '<div id="vt-nfl-owners-map"></div>';
 // /albrecht-family/ places its family tree with <div id="vt-albrecht-tree"></div>.
 const albrechtTreeMarker = '<div id="vt-albrecht-tree"></div>';
+// /steinbrenner-family/ places its family tree with <div id="vt-steinbrenner-tree"></div>.
+const steinbrennerTreeMarker = '<div id="vt-steinbrenner-tree"></div>';
 // /how-much-money-is-there-in-the-world/ mixes the money map with its
 // interactive graphics (<div id="vt-mw-KIND"></div>).
 const moneyGraphicsMarker =
@@ -175,7 +178,7 @@ function WithPrMap({
   html: string;
   opening: (value: string) => string;
 }) {
-  const marker = [nflMapMarker, albrechtTreeMarker].find((m) =>
+  const marker = [nflMapMarker, albrechtTreeMarker, steinbrennerTreeMarker].find((m) =>
     html.includes(m),
   ) ?? prMapMarker;
   const [before, after] = html.split(marker);
@@ -188,6 +191,8 @@ function WithPrMap({
         <NflOwnersMap />
       ) : marker === albrechtTreeMarker ? (
         <AlbrechtFamilyTree />
+      ) : marker === steinbrennerTreeMarker ? (
+        <SteinbrennerFamilyTree />
       ) : (
         <MiddleEastPrMap />
       )}

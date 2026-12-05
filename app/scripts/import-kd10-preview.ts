@@ -334,6 +334,33 @@ const batches = {
       "Ownership",
     ),
   ],
+  // December 2026: Steinbrenner family tree and net worth. The Yankees
+  // explainer (plan-2026-11 key) and Hal Steinbrenner's page
+  // (networth-2026-12 key) get links to it and are updated in place; they go
+  // first so a key mismatch stops the batch before anything is written.
+  "steinbrenner-2026-12": async () => [
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-11-plan/who-owns-the-yankees.md",
+        "ownership",
+        "Ownership",
+      )),
+      jobBatch: "plan-2026-11",
+    },
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-12-net-worth/hal-steinbrenner-net-worth.md",
+        "article",
+        "Leaders",
+      )),
+      jobBatch: "networth-2026-12",
+    },
+    await markdownArticle(
+      "growth/articles/2026-12-steinbrenner/steinbrenner-family.md",
+      "article",
+      "Leaders",
+    ),
+  ],
   // December 2026: Albrecht family (Aldi) tree and net worth.
   // The Aldi explainer (first imported by kd10-2026-10) gets the corrected
   // Forbes table and a link to the family page; it goes first so a key

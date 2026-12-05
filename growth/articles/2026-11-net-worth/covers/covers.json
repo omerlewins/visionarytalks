@@ -1707,5 +1707,48 @@
    }
   ],
   "caption": "Karl and Theo Albrecht split Aldi in 1960."
+ },
+ {
+  "slug": "steinbrenner-family",
+  "name": "Steinbrenner family",
+  "kicker": "Leaders / Net worth",
+  "headline": [
+   "The Steinbrenner",
+   "family tree"
+  ],
+  "subtitle": [
+   "From Great Lakes ships",
+   "to the Yankees."
+  ],
+  "footer": "Forbes Dec 3 2026, Apollo deal values Sept 2026.",
+  "panelTitle": "What the Steinbrenners hold",
+  "panelNote": "Estimated value, billions of dollars",
+  "bars": [
+   {
+    "label": "Yankee Global Enterprises",
+    "sub": "Apollo deal, Sept 2026",
+    "value": 12,
+    "display": "$10B–$12B"
+   },
+   {
+    "label": "Family stake, about 60%",
+    "sub": "Our math",
+    "value": 7.2,
+    "display": "$6B–$7.2B"
+   },
+   {
+    "label": "Family, 2015",
+    "sub": "Forbes",
+    "value": 3.8,
+    "display": "$3.8B"
+   },
+   {
+    "label": "Hal Steinbrenner",
+    "sub": "Forbes, Dec 3 2026",
+    "value": 1.7,
+    "display": "$1.7B"
+   }
+  ],
+  "caption": "George Steinbrenner's group paid $10M for the Yankees in 1973."
  }
 ]
