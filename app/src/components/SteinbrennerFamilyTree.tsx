@@ -303,7 +303,7 @@ export function SteinbrennerFamilyTree() {
           </div>
         </div>
         <span className="stb-note">
-          Bars share one scale. The light end of each bar shows the range.
+          Bars share one scale. The faded end of each bar shows the range.
         </span>
       </div>
     </section>
