@@ -36,7 +36,7 @@ if (
 }
 run("npm run build");
 // PRODUCTION_CMS_IMPORT may name several allowlisted batches, comma-separated.
-const approvedProductionBatches = ["kd10-2026-10", "nuuly-2026-10", "refresh-2026-10", "plan-2026-11", "networth-2026-11", "networth-2026-11b", "pr-leaders-2026-11", "networth-2026-11c", "private-2026-11", "nfl-owners-2026-12", "networth-2026-12", "albrecht-2026-12", "refresh-2026-12", "steinbrenner-2026-12", "family-links-2026-12", "pay-2026-12"];
+const approvedProductionBatches = ["kd10-2026-10", "nuuly-2026-10", "refresh-2026-10", "plan-2026-11", "networth-2026-11", "networth-2026-11b", "pr-leaders-2026-11", "networth-2026-11c", "private-2026-11", "nfl-owners-2026-12", "networth-2026-12", "albrecht-2026-12", "refresh-2026-12", "steinbrenner-2026-12", "family-links-2026-12", "pay-2026-12", "refresh-2026-12-owners"];
 for (const productionBatch of (process.env.PRODUCTION_CMS_IMPORT || "")
   .split(",")
   .filter((b) => approvedProductionBatches.includes(b)))

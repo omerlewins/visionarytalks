@@ -477,6 +477,23 @@ const batches = {
       "Money",
     ),
   ],
+  // December 2026: five WordPress-era who-owns pages whose owners changed
+  // (Versace to Prada; Peet's, Stumptown, Intelligentsia and Keurig after
+  // Keurig Dr Pepper bought JDE Peet's).
+  "refresh-2026-12-owners": async () => {
+    const dir = "growth/articles/2026-12-refresh-owners/";
+    return Promise.all(
+      [
+        "who-owns-versace",
+        "who-owns-peets-coffee",
+        "who-owns-stumptown",
+        "who-owns-intelligentsia",
+        "who-owns-keurig",
+      ].map((file) =>
+        markdownArticle(dir + file + ".md", "ownership", "Ownership"),
+      ),
+    );
+  },
   "refresh-2026-10": async () => {
     const dir = "growth/articles/2026-10-refresh/";
     return Promise.all(
