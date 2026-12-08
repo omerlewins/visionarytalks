@@ -418,6 +418,26 @@ const batches = {
     },
   ],
   // December 2026: NFL owners hub with interactive stadium map.
+  // December 2026 employer pay and career pages.
+  "pay-2026-12": async () => {
+    const dir = "growth/articles/2026-12-pay/";
+    const pages = [
+      "costco-salary",
+      "chick-fil-a-pay",
+      "mcdonalds-pay",
+      "in-n-out-pay",
+      "starbucks-pay",
+      "target-pay",
+      "dollar-general-pay",
+      "publix-pay",
+      "amazon-pay",
+      "highest-paying-trade-jobs",
+      "best-paying-remote-jobs",
+    ];
+    return Promise.all(
+      pages.map((file) => markdownArticle(dir + file + ".md", "salary", "Money")),
+    );
+  },
   "nfl-owners-2026-12": async () => [
     await markdownArticle(
       "growth/articles/2026-12-nfl/nfl-owners.md",
