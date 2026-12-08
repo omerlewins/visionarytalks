@@ -56,6 +56,8 @@ sources:
 
 Trader Joe's is privately owned by the family of the late Theo Albrecht, the Aldi Nord side of Germany's Albrecht family, which bought the chain in 1979. It is not owned by Aldi US, which belongs to the separate Aldi Süd group. Trader Joe's is not publicly traded, and Bryan Palbaum has been its CEO since July 2023.
 
+Who the Aldi Nord heirs are, and how both sides of the family split the fortune, is laid out on our [Albrecht family tree and net worth](/albrecht-family/) page.
+
 Trader Joe's says almost nothing about its owners. Its website does not discuss them, it files nothing with the SEC, and it does not publish revenue. What is on the record comes from Forbes, which tracks the family, and from German filings and press about the Aldi Nord foundations.
 
 ## Who owns Trader Joe's today?

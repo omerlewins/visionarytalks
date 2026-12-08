@@ -53,7 +53,7 @@ sources:
 
 Hal Steinbrenner's net worth is about $1.7 billion, according to Forbes' real-time estimate on December 3, 2026, his 57th birthday. Nearly all of it is his share of Yankee Global Enterprises (YGE), the company that owns the New York Yankees and stakes in the YES Network, Legends, New York City FC and AC Milan.
 
-The math behind that number is simple enough to check. The Steinbrenner family keeps "a bit more than 60%" of YGE after the 2026 Apollo deal, the New York Post reported, and George Steinbrenner left about a quarter of his estate to each of his four children, according to Forbes. At the $10 billion to $12 billion values reported for the Apollo deal, a quarter of the family stake is worth about $1.5 billion to $1.8 billion.
+The math behind that number is simple enough to check. The Steinbrenner family keeps "a bit more than 60%" of YGE after the 2026 Apollo deal, the New York Post reported, and George Steinbrenner left about a quarter of his estate to each of his four children, according to Forbes. At the $10 billion to $12 billion values reported for the Apollo deal, a quarter of the family stake is worth about $1.5 billion to $1.8 billion. How the rest of the stake is split among his sisters and nephews is on our [Steinbrenner family tree and net worth](/steinbrenner-family/) page.
 
 ## Hal Steinbrenner at a glance
 

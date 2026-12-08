@@ -76,7 +76,7 @@ sources:
 
 *By Daniel Mercer. Checked October 16, 2026.*
 
-Aldi is owned by private foundations controlled by two branches of the Albrecht family, and it has been two separate companies since the founding brothers split the business in 1961: Aldi Süd (Karl Albrecht's side) and Aldi Nord (Theo Albrecht's side). The Aldi stores in the United States belong to Aldi Süd, while Trader Joe's sits on the Aldi Nord side of the family.
+Aldi is owned by private foundations controlled by two branches of the Albrecht family, and it has been two separate companies since the founding brothers split the business in 1961: Aldi Süd (Karl Albrecht's side) and Aldi Nord (Theo Albrecht's side). The Aldi stores in the United States belong to Aldi Süd, while Trader Joe's sits on the Aldi Nord side of the family. Every heir on both sides, with the foundations and each branch's net worth, is on our [Albrecht family tree and net worth](/albrecht-family/) page.
 
 Neither group is listed on a stock exchange, so there are no public shareholder filings to read. To map the structure, I pulled the corporate pages of Aldi US and Aldi Süd, the German Bundestag lobby register entry for the Aldi Nord holding company, the Forbes profiles of the Albrecht heirs, and German business press reporting on the foundations. Where a detail is only reported and not filed, I say so.
 

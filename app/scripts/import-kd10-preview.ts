@@ -380,6 +380,43 @@ const batches = {
       "Leaders",
     ),
   ],
+  // December 2026: internal links to the Steinbrenner and Albrecht family
+  // pages from the pages Google shows for "steinbrenner family" and
+  // "albrecht family". Each page keeps its original job key.
+  "family-links-2026-12": async () => [
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-11-plan/who-owns-the-yankees.md",
+        "ownership",
+        "Ownership",
+      )),
+      jobBatch: "plan-2026-11",
+    },
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-11-plan/who-owns-trader-joes.md",
+        "ownership",
+        "Ownership",
+      )),
+      jobBatch: "plan-2026-11",
+    },
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-12-net-worth/hal-steinbrenner-net-worth.md",
+        "article",
+        "Leaders",
+      )),
+      jobBatch: "networth-2026-12",
+    },
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-10-kd10/who-owns-aldi.md",
+        "ownership",
+        "Ownership",
+      )),
+      jobBatch: "kd10-2026-10",
+    },
+  ],
   // December 2026: NFL owners hub with interactive stadium map.
   "nfl-owners-2026-12": async () => [
     await markdownArticle(
