@@ -20,11 +20,12 @@ Start with `README.md`, then `app/docs/SETUP.md` and `app/docs/ACCEPTANCE.md` fo
 
 ## Git workflow (important)
 
-Until 9 Dec 2026, each session branched from the previous session's branch and production was deployed from whichever branch came last. That has stopped. `master` now holds all of that work.
+Until 9 Dec 2026, each session branched from the previous session's branch, and the newest branch was promoted to production. That has stopped. `master` now holds all of that work.
 
 - **Always start from an up-to-date `master`.** Create one branch per task (`ownership-versace-refresh`, `fix-map-card`), never `claude/project-thread-*` chains.
 - Open a PR into `master`. CI ("Application validation") must pass.
-- This is a client site: **merge only after Omer approves.** Production deploys from `master`.
+- This is a client site: **merge only after Omer approves.** Vercel's Production Branch is `master`: merging to `master` is the only way to deploy production.
+- **Never promote a Preview to Production and never run `vercel --prod`** from a feature branch. Before Dec 9, sessions did this, so production ran code that wasn't on `master`.
 - After merging, confirm the change on the live deployment, then **delete the branch**.
 - Never branch from another feature branch unless that branch is already merged.
 
