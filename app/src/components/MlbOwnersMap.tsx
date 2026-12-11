@@ -276,7 +276,9 @@ export function MlbOwnersMap() {
               <span className="mlb-bar-track">
                 <i style={{ width: `${(s.priceB / maxSale) * 100}%` }} />
               </span>
-              <b className="mlb-sale-price">{money(s.priceB)}</b>
+              <b className="mlb-sale-price">
+                ${s.priceB.toLocaleString("en-US", { maximumFractionDigits: 3 })}B
+              </b>
             </li>
           ))}
           <li className="is-pending">
