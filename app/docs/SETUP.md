@@ -102,6 +102,8 @@ Do not copy `.env.local` into a deployment or reuse preview credentials in produ
 | `OPENAI_IMAGE_ORCHESTRATOR_MODEL`, `OPENAI_IMAGE_MODEL` | Explicit approved Responses/tool models; no automatic model substitution |
 | `CONTENT_PROVIDER_URL`, `CONTENT_PROVIDER_TOKEN` | Optional alternate drafting bridge |
 | `IMAGE_PROVIDER_URL`, `IMAGE_PROVIDER_TOKEN` | Optional alternate illustration bridge |
+| `RESEND_API_KEY` | Sends advertise-page enquiries by email; when unset the form falls back to opening the visitor's email app |
+| `ADVERTISE_FROM_EMAIL`, `ADVERTISE_TO_EMAIL` | Optional sender (on a Resend-verified domain) and recipients for advertise enquiries; default sender `advertise@visionarytalks.com`, default recipient the media kit email |
 
 Private uploads and unpublished illustrations must not go into a public bucket.
 The application supports Payload's S3 adapter or its custom private Vercel Blob
