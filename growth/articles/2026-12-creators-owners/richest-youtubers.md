@@ -105,7 +105,7 @@ Two cautions. A private stake can't be sold at that price on demand, and MrBeast
 
 <div id="vt-rg-youtube-sources"></div>
 
-Sorting the 22 by their main source of wealth, as described by Celebrity Net Worth, gives a clear picture. Products and companies (Beast Industries, Jeffree Star Cosmetics, Prime, CrunchLabs, Ipsy) hold about $3.2 billion, 77% of the total, and still lead with $510 million even without MrBeast. After that the categories are close: media studios and film about $275 million, ads and sponsorships $235 million, kids' licensing (Ryan's World, Ms. Rachel, Blippi, Like Nastya) $225 million and boxing, which is all Jake Paul, $200 million. Ad money alone puts nobody in the top five.
+Sorting the 22 by their main source of wealth, as described by Celebrity Net Worth, gives a clear picture. Products and companies (Beast Industries, Jeffree Star Cosmetics, Prime, CrunchLabs, Ipsy) hold about $3.2 billion, 77% of the total, and still lead with $560 million even without MrBeast. After that the categories are close: media studios and film about $275 million, ads and sponsorships $235 million, kids' licensing (Ryan's World, Ms. Rachel, Blippi, Like Nastya) $225 million and boxing, which is all Jake Paul, $200 million. Ad money alone puts nobody in the top five.
 
 ## The richest YouTuber by country
 

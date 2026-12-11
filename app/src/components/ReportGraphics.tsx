@@ -248,7 +248,7 @@ function SpiritBreakup() {
       tone="dark"
       eyebrow="SPIRIT AIRLINES · 2026 BANKRUPTCY SALES"
       title="Where the pieces of Spirit went"
-      lede={`${money(Math.round(total))} raised from the sales below since the May 2 shutdown. Leased jets went back to their owners.`}
+      lede={`More than ${money(Math.floor(total / 100) * 100)} raised from the approved sales below since the May 2 shutdown. Leased jets went back to their owners.`}
       source="Source: court-approved sales reported by Aerospace Global News (Sept 25, 2026), Skift (July 20, 2026), Simple Flying (Dec 6, 2026); Google sale per Wikipedia."
     >
       <ul className="rg-legend rg-legend-inline">
@@ -329,14 +329,14 @@ function SpiritHolders() {
     >
       <div className="rg-dots">
         <div className="rg-dots-axis" aria-hidden="true">
-          {ticks.map((t) => (
-            <span key={t} style={{ left: `${x(t)}%` }}>
+          {ticks.map((t, i) => (
+            <span key={t} className={i % 2 ? "rg-tick-minor" : undefined} style={{ left: `${x(t)}%` }}>
               {tickLabel(t)}
             </span>
           ))}
         </div>
-        {holderEvents.map(([d, label]) => (
-          <div key={d} className="rg-dots-event" style={{ left: `calc(var(--rg-dots-label) + (100% - var(--rg-dots-label)) * ${x(d) / 100})` }}>
+        {holderEvents.map(([d, label], i) => (
+          <div key={d} className={`rg-dots-event${i === holderEvents.length - 1 ? " is-last" : ""}`} style={{ left: `calc(var(--rg-dots-label) + (100% - var(--rg-dots-label)) * ${x(d) / 100})` }}>
             <span>{label}</span>
           </div>
         ))}
@@ -344,10 +344,14 @@ function SpiritHolders() {
           <div className="rg-dots-row" key={h.holder}>
             <span className="rg-dots-name">{h.holder}</span>
             <div className="rg-dots-lane">
-              {h.points.map(([d, pct]) => (
+              {h.points.map(([d, pct], i) => (
                 <span
                   key={d}
-                  className={`rg-dot${pct < 5 ? " is-out" : ""}`}
+                  className={`rg-dot${pct < 5 ? " is-out" : ""}${
+                    h.points[i + 1] && Date.parse(h.points[i + 1][0]) - Date.parse(d) < 90 * 864e5
+                      ? " label-left"
+                      : ""
+                  }`}
                   style={{
                     left: `${x(d)}%`,
                     width: `${10 + Math.max(pct, 2) * 2.2}px`,
@@ -362,6 +366,9 @@ function SpiritHolders() {
           </div>
         ))}
       </div>
+      <p className="rg-dots-key">
+        Dashed lines: emerged from first bankruptcy (Mar 12, 2025) · second Chapter 11 (Aug 29, 2025) · stopped flying (May 2, 2026)
+      </p>
     </Frame>
   );
 }
