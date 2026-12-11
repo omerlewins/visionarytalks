@@ -1,0 +1,404 @@
+{
+ "checked": "2026-12-11",
+ "lists": {
+  "world": {
+   "label": "World",
+   "title": "The 10 richest women in the world",
+   "asOf": "March 1, 2026",
+   "source": {
+    "label": "Forbes World's Billionaires 2026, via Forbes Australia (Grace Chung, March 10, 2026)",
+    "url": "https://www.forbes.com.au/news/billionaires/the-richest-women-in-the-world-2026/"
+   },
+   "people": [
+    {
+     "rank": 1,
+     "name": "Alice Walton",
+     "netWorthB": 134,
+     "source": "Walmart",
+     "country": "United States",
+     "selfMade": false,
+     "age": 76,
+     "note": "Daughter of Walmart founder Sam Walton. Richest woman in the world since September 2024.",
+     "link": null
+    },
+    {
+     "rank": 2,
+     "name": "Françoise Bettencourt Meyers and family",
+     "netWorthB": 100,
+     "source": "L'Oréal",
+     "country": "France",
+     "selfMade": false,
+     "age": 72,
+     "note": "Granddaughter of L'Oréal's founder. In December 2023 she became the first woman worth more than $100 billion.",
+     "link": null
+    },
+    {
+     "rank": 3,
+     "name": "Julia Koch and family",
+     "netWorthB": 81.2,
+     "source": "Koch, Inc.",
+     "country": "United States",
+     "selfMade": false,
+     "age": 63,
+     "note": "Widow of David Koch; the family holds a stake in Koch, Inc.",
+     "link": null
+    },
+    {
+     "rank": 4,
+     "name": "Iris Fontbona and family",
+     "netWorthB": 52.6,
+     "source": "Mining",
+     "country": "Chile",
+     "selfMade": false,
+     "age": 83,
+     "note": "Widow of Andrónico Luksic. Jumped into the top 10 in 2026.",
+     "link": null
+    },
+    {
+     "rank": 5,
+     "name": "Jacqueline Mars",
+     "netWorthB": 49.1,
+     "source": "Candy, pet food",
+     "country": "United States",
+     "selfMade": false,
+     "age": 86,
+     "note": "Granddaughter of Mars founder Frank Mars. Virginia's richest resident.",
+     "link": null
+    },
+    {
+     "rank": 6,
+     "name": "Rafaela Aponte-Diamant",
+     "netWorthB": 44.5,
+     "source": "Shipping",
+     "country": "Switzerland",
+     "selfMade": true,
+     "age": 80,
+     "note": "Co-founded Mediterranean Shipping Company with her husband. The only self-made woman in the top 10.",
+     "link": null
+    },
+    {
+     "rank": 7,
+     "name": "Savitri Jindal and family",
+     "netWorthB": 39.1,
+     "source": "Steel",
+     "country": "India",
+     "selfMade": false,
+     "age": 75,
+     "note": "Widow of O.P. Jindal, founder of the Jindal steel group.",
+     "link": null
+    },
+    {
+     "rank": 8,
+     "name": "Miriam Adelson and family",
+     "netWorthB": 37.5,
+     "source": "Casinos",
+     "country": "United States",
+     "selfMade": false,
+     "age": 80,
+     "note": "Widow of Las Vegas Sands founder Sheldon Adelson.",
+     "link": null
+    },
+    {
+     "rank": 9,
+     "name": "Abigail Johnson",
+     "netWorthB": 33.2,
+     "source": "Fidelity",
+     "country": "United States",
+     "selfMade": false,
+     "age": 64,
+     "note": "Chief executive of Fidelity Investments. Massachusetts' richest resident.",
+     "link": null
+    },
+    {
+     "rank": 10,
+     "name": "Zheng Shuliang and family",
+     "netWorthB": 33.2,
+     "source": "Aluminum products",
+     "country": "China",
+     "selfMade": false,
+     "age": 80,
+     "note": "Widow of Zhang Shiping, founder of China Hongqiao.",
+     "link": null
+    }
+   ]
+  },
+  "america": {
+   "label": "America",
+   "title": "The 10 richest women in America",
+   "asOf": "September 2026 (Forbes 400)",
+   "source": {
+    "label": "Forbes 400 2026, via ¡HOLA! USA (September 18, 2026)",
+    "url": "https://www.hola.com/us/celebrities/20260918924280/americas-richest-women-2026-top-10/"
+   },
+   "people": [
+    {
+     "rank": 1,
+     "name": "Alice Walton",
+     "netWorthB": 118,
+     "source": "Walmart",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Down from $134 billion on the March 1 list.",
+     "link": null
+    },
+    {
+     "rank": 2,
+     "name": "Julia Koch and family",
+     "netWorthB": 84.6,
+     "source": "Koch, Inc.",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Up from $81.2 billion in March.",
+     "link": null
+    },
+    {
+     "rank": 3,
+     "name": "Jacqueline Mars",
+     "netWorthB": 50.3,
+     "source": "Candy, pet food",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Her brother John Mars is tied with her at $50.3 billion.",
+     "link": null
+    },
+    {
+     "rank": 4,
+     "name": "Abigail Johnson",
+     "netWorthB": 41.6,
+     "source": "Fidelity",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Third-generation leader of Fidelity Investments.",
+     "link": null
+    },
+    {
+     "rank": 5,
+     "name": "Marilyn Simons and family",
+     "netWorthB": 36.6,
+     "source": "Hedge funds",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Widow of Renaissance Technologies founder Jim Simons.",
+     "link": null
+    },
+    {
+     "rank": 6,
+     "name": "Melinda French Gates",
+     "netWorthB": 34.6,
+     "source": "Microsoft",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Fortune from her 2021 divorce settlement with Bill Gates.",
+     "link": null
+    },
+    {
+     "rank": 7,
+     "name": "Miriam Adelson and family",
+     "netWorthB": 33.5,
+     "source": "Casinos",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Majority owner of the Dallas Mavericks since 2023.",
+     "link": null
+    },
+    {
+     "rank": 8,
+     "name": "Elaine Marshall and family",
+     "netWorthB": 32.2,
+     "source": "Koch, Inc.",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Her family holds a stake in Koch, Inc. inherited from her late husband.",
+     "link": null
+    },
+    {
+     "rank": 9,
+     "name": "Lyndal Stephens Greth and family",
+     "netWorthB": 30,
+     "source": "Oil and gas",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Widow of Autry Stephens, founder of Endeavor Energy Resources.",
+     "link": null
+    },
+    {
+     "rank": 10,
+     "name": "MacKenzie Scott",
+     "netWorthB": 27.9,
+     "source": "Amazon",
+     "country": "United States",
+     "selfMade": false,
+     "age": null,
+     "note": "Amazon shares from her 2019 divorce; one of the biggest donors in America.",
+     "link": null
+    }
+   ]
+  },
+  "selfmade": {
+   "label": "Self-made",
+   "title": "America's richest self-made women",
+   "asOf": "June 1, 2026",
+   "source": {
+    "label": "Forbes America's Richest Self-Made Women 2026, via ABC News (June 4, 2026)",
+    "url": "https://goodmorningamerica.com/living/story/5-things-americas-richest-made-women-133591473"
+   },
+   "people": [
+    {
+     "rank": 1,
+     "name": "Diane Hendricks",
+     "netWorthB": 21.7,
+     "source": "ABC Supply",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Top of the list for a ninth straight year. Wisconsin's richest resident.",
+     "link": null
+    },
+    {
+     "rank": 2,
+     "name": "Daniela Amodei",
+     "netWorthB": 15.5,
+     "source": "Anthropic",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Anthropic co-founder and president.",
+     "link": "/leaders/daniela-amodei/"
+    },
+    {
+     "rank": 3,
+     "name": "Judy Faulkner",
+     "netWorthB": 9.6,
+     "source": "Epic Systems",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Founded health records company Epic in 1979.",
+     "link": null
+    },
+    {
+     "rank": 4,
+     "name": "Thai Lee",
+     "netWorthB": 8,
+     "source": "SHI International",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Runs IT reseller SHI International.",
+     "link": null
+    },
+    {
+     "rank": 5,
+     "name": "Marian Ilitch and family",
+     "netWorthB": 7.6,
+     "source": "Little Caesars",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Co-founded Little Caesars with her late husband Mike Ilitch.",
+     "link": null
+    },
+    {
+     "rank": 16,
+     "name": "Oprah Winfrey",
+     "netWorthB": 3.4,
+     "source": "Media",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Media and entertainment.",
+     "link": null
+    },
+    {
+     "rank": 23,
+     "name": "Taylor Swift",
+     "netWorthB": 2,
+     "source": "Music",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Touring, her music catalog and owning her work.",
+     "link": null
+    },
+    {
+     "rank": 25,
+     "name": "Kim Kardashian",
+     "netWorthB": 1.9,
+     "source": "Skims",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Shapewear brand Skims.",
+     "link": "/who-owns-skims/"
+    },
+    {
+     "rank": 39,
+     "name": "Beyoncé",
+     "netWorthB": 1,
+     "source": "Music",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Debuted as a billionaire in 2026.",
+     "link": null
+    },
+    {
+     "rank": 39,
+     "name": "Rihanna",
+     "netWorthB": 1,
+     "source": "Fenty Beauty",
+     "country": "United States",
+     "selfMade": true,
+     "age": null,
+     "note": "Music plus beauty and fashion brands.",
+     "link": null
+    }
+   ]
+  }
+ },
+ "share": {
+  "billionaires": 3428,
+  "women": 481,
+  "womenSelfMade": 122,
+  "womenPrior": 406,
+  "asOf": "March 1, 2026",
+  "forbes400Women": 62,
+  "forbes400WomenWealthB": 954
+ },
+ "titleHistory": [
+  {
+   "year": "Until 2017",
+   "who": "Liliane Bettencourt",
+   "what": "The L'Oréal heiress was the world's richest woman for years until her death in September 2017."
+  },
+  {
+   "year": "Sept 2017",
+   "who": "Françoise Bettencourt Meyers",
+   "what": "Inherits her mother's L'Oréal stake (the family holds about 33% of the company today) and, for several years, the title."
+  },
+  {
+   "year": "Dec 2023",
+   "who": "Françoise Bettencourt Meyers",
+   "what": "First woman worth more than $100 billion."
+  },
+  {
+   "year": "Sept 2024",
+   "who": "Alice Walton",
+   "what": "Forbes first names her the richest woman in the world."
+  },
+  {
+   "year": "March 2026",
+   "who": "Alice Walton",
+   "what": "Still No. 1 on Forbes' annual list, at $134 billion."
+  }
+ ]
+}
