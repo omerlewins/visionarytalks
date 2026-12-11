@@ -6,10 +6,15 @@ export function PublicationPolicy({ name }: { name: PolicyName }) {
   const emailText = (text: string) =>
     text
       .split(
-        /(daniel@visionarytalks.com|https:\/\/policies.google.com\/technologies\/partner-sites)/,
+        /(daniel@visionarytalks.com|office@visionarytalks.com|advertise page|https:\/\/policies.google.com\/technologies\/partner-sites)/,
       )
       .map((part, i) =>
-        part === "daniel@visionarytalks.com" ? (
+        part === "advertise page" ? (
+          <Link href="/advertise/" key={i}>
+            {part}
+          </Link>
+        ) : part === "daniel@visionarytalks.com" ||
+          part === "office@visionarytalks.com" ? (
           <a href={"mailto:" + part} key={i}>
             {part}
           </a>

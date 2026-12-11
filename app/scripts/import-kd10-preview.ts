@@ -123,6 +123,9 @@ function youngestBillionaires(): Input {
     .map((b) => {
       if (b.type === "p") return `<p>${inline(b.text)}</p>`;
       if (b.type === "h2") return `<h2 id="${b.id}">${b.text}</h2>`;
+      if (b.type === "h3") return `<h3 id="${b.id}">${b.text}</h3>`;
+      if (b.type === "table")
+        return `<table><thead><tr>${b.head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
       if (b.type === "ol" || b.type === "ul")
         return `<${b.type}>${b.items.map((x) => `<li>${inline(x)}</li>`).join("")}</${b.type}>`;
       return `<div id="yb-${b.type}"></div>`;
@@ -436,6 +439,62 @@ const batches = {
     ];
     return Promise.all(
       pages.map((file) => markdownArticle(dir + file + ".md", "salary", "Money")),
+    );
+  },
+  "mlb-owners-2026-12": async () => [
+    await markdownArticle(
+      "growth/articles/2026-12-mlb/mlb-owners.md",
+      "ownership",
+      "Ownership",
+    ),
+  ],
+  // December 2026 rich lists: two new interactive pages, and the youngest
+  // billionaires page (kd10 job key) with its expanded self-made section.
+  "rich-lists-2026-12": async () => [
+    { ...youngestBillionaires(), jobBatch: "kd10-2026-10", checked: "2026-12-11" },
+    await markdownArticle(
+      "growth/articles/2026-12-rich-lists/richest-person-in-every-state.md",
+      "article",
+      "Money",
+    ),
+    await markdownArticle(
+      "growth/articles/2026-12-rich-lists/richest-women-in-the-world.md",
+      "article",
+      "Money",
+    ),
+  ],
+  // December 2026 sports pay series with interactive graphics.
+  "sports-pay-2026-12": async () => {
+    const dir = "growth/articles/2026-12-sports-pay/";
+    const pages = [
+      "wnba-salaries",
+      "nfl-minimum-salary",
+      "nfl-practice-squad-salary",
+      "nfl-kicker-salary",
+      "mlb-minimum-salary",
+      "average-mlb-salary",
+      "mls-salaries",
+    ];
+    return Promise.all(
+      pages.map((file) => markdownArticle(dir + file + ".md", "salary", "Money")),
+    );
+  },
+  // December 2026: who owns TikTok and Spirit Airlines, richest YouTubers
+  // and streamers, with interactive graphics (<div id="vt-rg-KIND"></div>).
+  "creators-owners-2026-12": async () => {
+    const dir = "growth/articles/2026-12-creators-owners/";
+    const pages: [string, Input["kind"], string][] = [
+      ["who-owns-tiktok", "ownership", "Ownership"],
+      ["who-owns-spirit-airlines", "ownership", "Ownership"],
+      ["richest-youtubers", "article", "Money"],
+      ["richest-streamers", "article", "Money"],
+    ];
+    return Promise.all(
+      pages
+        .filter(([file]) => !only || only.includes(`/${file}/`))
+        .map(([file, kind, category]) =>
+          markdownArticle(dir + file + ".md", kind, category),
+        ),
     );
   },
   "nfl-owners-2026-12": async () => [

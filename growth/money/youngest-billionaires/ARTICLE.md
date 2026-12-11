@@ -6,7 +6,7 @@ Status: DRAFT, Preview only. Not published. Path: /youngest-billionaires/
 
 SEO title: Youngest Billionaires in the World 2026: All 35 Under 30
 
-Meta description: The youngest billionaire is Amelie Voigt Trejes, 20, worth $1.1B on Forbes' 2026 list (as of 1 March 2026). All 35 under-30 billionaires, mapped and ranked.
+Meta description: The youngest billionaire is Amelie Voigt Trejes, 20; the youngest self-made billionaires are Mercor's three 22-year-old founders. All 35 under-30 billionaires on Forbes' 2026 list, mapped and ranked.
 
 By Daniel Mercer
 
@@ -110,11 +110,44 @@ As of 1 March 2026, Forbes. Ties at the same age are ordered as in the data.
 
 ## Who is the youngest self-made billionaire?
 
-The youngest self-made billionaires are Surya Midha, Brendan Foody and Adarsh Hiremath, the co-founders of AI software company Mercor. Each was 22 and worth $2.2 billion as of 1 March 2026. Forbes names Midha the world's youngest self-made billionaire; with no birth dates published, I list the three together.
+The youngest self-made billionaires in the world are Surya Midha, Brendan Foody and Adarsh Hiremath, the three co-founders of AI hiring and data company Mercor. Each was 22 and worth $2.2 billion as of 1 March 2026. Forbes names Midha the world's youngest self-made billionaire; with no birth dates published, I list the three together.
 
-The other self-made fortunes on the March 2026 list come from the same two places: AI software and prediction markets. Cursor's co-founders Michael Truell and Aman Sanger (both 25), Sualeh Asif and Arvid Lunnemark (both 26) were each worth $1.3 billion. Lovable's Fabian Hedin, 26, had $1.6 billion. Polymarket's Shayne Coplan, 27, had $1.0 billion. Scale AI founder Alexandr Wang, 29, had $3.2 billion, and Kalshi co-founders Tarek Mansour and Luana Lopes Lara, both 29, had $1.3 billion each. Forbes calls Lopes Lara the youngest self-made woman billionaire.
+They became billionaires in October 2025, when a $350 million funding round valued Mercor at $10 billion, led by Felicis Ventures, according to [Forbes' report on the round](https://www.forbes.com.au/news/innovation/meet-the-worlds-three-youngest-self-made-billionaires/) published 31 October 2025. Forbes estimates each founder holds about 22% of the company. That made them younger than Mark Zuckerberg was when he first appeared on Forbes' billionaire list, at 23, in 2008. The title had belonged to Polymarket's Shayne Coplan for about 20 days. Later reports of talks at a $20 billion valuation have not, as far as I can find, closed as an announced round, so I keep Forbes' March figure.
 
-I have traced one of these fortunes in depth in my [Michael Truell net worth](https://visionarytalks.com/michael-truell-net-worth/) file. For how I weigh the evidence and limits behind an AI investor's estimated fortune, see my [Daniel Gross net worth](https://visionarytalks.com/daniel-gross-net-worth/) investigation. Startup valuations have moved since March 2026, and I have not re-verified these fortunes against later rounds, so treat them as March figures.
+Twelve of the 35 under-30 billionaires are self-made, and every one of them built either AI software or a prediction market. The chart places each founder by age and sizes the dot by net worth.
+
+[Interactive component: YoungestSelfMade, self-made under-30 billionaires by age, and record holders]
+
+### Every self-made billionaire under 30
+
+| Name | Age | Net worth | Company |
+|---|---|---|---|
+| Surya Midha | 22 | $2.2B | Mercor |
+| Brendan Foody | 22 | $2.2B | Mercor |
+| Adarsh Hiremath | 22 | $2.2B | Mercor |
+| Michael Truell | 25 | $1.3B | Cursor |
+| Aman Sanger | 25 | $1.3B | Cursor |
+| Fabian Hedin | 26 | $1.6B | Lovable |
+| Sualeh Asif | 26 | $1.3B | Cursor |
+| Arvid Lunnemark | 26 | $1.3B | Cursor |
+| Shayne Coplan | 27 | $1.0B | Polymarket |
+| Alexandr Wang | 29 | $3.2B | Scale AI |
+| Tarek Mansour | 29 | $1.3B | Kalshi |
+| Luana Lopes Lara | 29 | $1.3B | Kalshi |
+
+Ages and net worths as of 1 March 2026 (Forbes). Combined, the 12 held $20.2 billion; Alexandr Wang is the richest of them and the Mercor trio the youngest.
+
+### Who held the record before Mercor?
+
+- **2008, Mark Zuckerberg, 23.** Facebook made him the youngest self-made billionaire, a record that lasted more than a decade.
+- **2019, Kylie Jenner, 21.** Forbes named her the youngest self-made billionaire ever, then said in May 2020, after Coty's filings, that her business was smaller than presented and [she was not a billionaire](https://www.standardmedia.co.ke/business/amp/work-life/article/2001373285/kylie-jenner-is-not-a-billionaire-forbes-magazine-now-says).
+- **2022, Alexandr Wang, 25.** A funding round that valued Scale AI at $7.3 billion made his 15% stake worth about $1 billion, [as NextShark reported in June 2022, citing Forbes](https://www.yahoo.com/news/25-old-college-dropout-now-214958041.html).
+- **October 2025, Shayne Coplan, 27.** Polymarket's founder held the title for about 20 days.
+- **October 2025, Midha, Foody and Hiremath, 22.** Mercor's $10 billion round.
+
+Among women, Luana Lopes Lara of Kalshi is the youngest self-made billionaire. She was 29 on Forbes' March 2026 list, worth $1.3 billion, and took the title from Scale AI co-founder [Lucy Guo](https://visionarytalks.com/leaders/lucy-guo/), then 31, according to [Forbes' 2026 coverage of women billionaires](https://nairametrics.com/2026/03/10/alice-walton-tops-forbes-worlds-richest-women-list-again-beyonce-makes-debut/). By Forbes' June 2026 self-made women ranking she was 30 and worth $2.6 billion.
+
+I have traced one of these fortunes in depth in my [Michael Truell net worth](https://visionarytalks.com/michael-truell-net-worth/) file, and how Cursor is owned in [who owns Cursor](https://visionarytalks.com/who-owns-cursor/). For how I weigh the evidence and limits behind an AI investor's estimated fortune, see my [Daniel Gross net worth](https://visionarytalks.com/daniel-gross-net-worth/) investigation. Startup valuations have moved since March 2026, and I have not re-verified these fortunes against later rounds, so treat them as March figures. For the oldest and biggest fortunes, see the [richest women in the world](https://visionarytalks.com/richest-women-in-the-world/) and the [richest person in every state](https://visionarytalks.com/richest-person-in-every-state/).
 
 ## Are there any Gen Z billionaires?
 
@@ -137,6 +170,7 @@ Forbes' 2026 list has no one under 20, so it cannot name a billionaire child or 
 ## Method
 
 - List date: [Forbes' World's Youngest Billionaires 2026](https://www.forbes.com/sites/simonemelvin/2026/03/10/the-worlds-youngest-billionaires-2026/), published 10 March 2026 and updated 17 March 2026, with net worths as of 1 March 2026. Research checked 16 October 2026.
+- Self-made section expanded 11 December 2026 with the record history and the full self-made list; figures remain Forbes' 1 March 2026 snapshot.
 - Ages are ages at the list date, 1 March 2026, as Forbes reported them. Some people may have had birthdays since.
 - Inherited means not marked self-made by Forbes. I follow Forbes' self-made flag and do not reclassify anyone.
 - Ties at the same age are ordered as in my dataset, which reverses Forbes' oldest-to-youngest article order. Forbes does not publish birth dates, so I could not verify the order within an age.
@@ -150,4 +184,8 @@ Forbes' 2026 list has no one under 20, so it cannot name a billionaire child or 
 - [Youngest Billionaires 2026: All 35 Under 30 on the Forbes List](https://valueaddvc.com/tools/forbes-under30-billionaires), ValueAddVC, Accessed 16 October 2026. Secondary cross-check of the Forbes figures; no disagreements.
 - [Ranked: The Youngest Billionaires in 2026](https://www.visualcapitalist.com/cp/ranked-the-youngest-billionaires-in-2026/), Visual Capitalist, 18 May 2026. Secondary cross-check of the Forbes figures; no disagreements.
 - [Brasileira de 21 anos e a bilionaria mais jovem do mundo](https://economicnewsbrasil.com.br/2026/08/28/bilionaria-mais-jovem-do-mundo-amelie-voigt/), Economic News Brasil, 28 August 2026. Forbes Brasil survey priced 30 June 2026: R$6.7 billion, age 21.
+- [Meet the world's three youngest self-made billionaires](https://www.forbes.com.au/news/innovation/meet-the-worlds-three-youngest-self-made-billionaires/), Forbes Australia, Richard Nieva, 31 October 2025. Mercor's $350 million round at a $10 billion valuation; founders 22 with about 22% each; Coplan held the title for 20 days; Zuckerberg was 23.
+- [Kylie Jenner is not a billionaire, Forbes magazine now says](https://www.standardmedia.co.ke/business/amp/work-life/article/2001373285/kylie-jenner-is-not-a-billionaire-forbes-magazine-now-says), The Standard, May 2020. Forbes withdrew Jenner's billionaire status after Coty's filings.
+- [25-year-old college dropout is now the world's youngest self-made billionaire](https://www.yahoo.com/news/25-old-college-dropout-now-214958041.html), NextShark via Yahoo News, 1 June 2022. Wang, 25, 15% of Scale AI after a round at $7.3 billion, citing Forbes.
+- [Alice Walton tops Forbes world's richest women list again](https://nairametrics.com/2026/03/10/alice-walton-tops-forbes-worlds-richest-women-list-again-beyonce-makes-debut/), Nairametrics, citing Forbes, 10 March 2026. Luana Lopes Lara, 29, youngest self-made woman billionaire, taking the title from Lucy Guo, 31.
 - [Defining generations: Where Millennials end and Generation Z begins](https://www.pewresearch.org/short-reads/2019/01/17/where-millennials-end-and-generation-z-begins/), Pew Research Center, 17 January 2019. Gen Z defined as born 1997 or later.

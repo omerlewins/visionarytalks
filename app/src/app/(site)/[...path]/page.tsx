@@ -56,10 +56,6 @@ const publicationPages: Record<string, [string, string]> = {
     "Corrections",
     "Corrections are reviewed by an editor. A confirmed corrections contact channel is required before launch.",
   ],
-  advertise: [
-    "Advertise",
-    "Sponsorship is clearly labeled and separated from editorial reporting. Advertising enquiries will open with the confirmed publication contact channel.",
-  ],
   privacy: [
     "Privacy",
     "The production privacy notice is pending review of the publication’s actual analytics, newsletter, advertising and data processors.",

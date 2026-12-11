@@ -2289,5 +2289,627 @@
    }
   ],
   "caption": "22.1% of all US workers teleworked in Oct 2026."
+ },
+ {
+  "slug": "mlb-owners",
+  "name": "MLB owners",
+  "kicker": "Ownership / Sports",
+  "headline": [
+   "Who owns",
+   "every MLB team?"
+  ],
+  "subtitle": [
+   "30 teams, ranked by",
+   "the owner's net worth."
+  ],
+  "footer": "Forbes Mar 2026 team values, Forbes-based net worth.",
+  "panelTitle": "Richest MLB owners, 2026",
+  "panelNote": "Estimated net worth, billions",
+  "bars": [
+   {
+    "label": "Steve Cohen",
+    "sub": "New York Mets",
+    "value": 26.7,
+    "display": "$26.7B"
+   },
+   {
+    "label": "Ricketts family",
+    "sub": "Chicago Cubs",
+    "value": 8.4,
+    "display": "$8.4B"
+   },
+   {
+    "label": "Mark Walter",
+    "sub": "Los Angeles Dodgers",
+    "value": 7.3,
+    "display": "$7.3B"
+   },
+   {
+    "label": "Ilitch family",
+    "sub": "Detroit Tigers",
+    "value": 6.9,
+    "display": "$6.9B"
+   },
+   {
+    "label": "Lerner family",
+    "sub": "Washington Nationals",
+    "value": 5.7,
+    "display": "$5.7B"
+   }
+  ],
+  "caption": "Yankees are the most valuable team at $8.5B (Forbes, Mar 2026)."
+ },
+ {
+  "slug": "wnba-salaries",
+  "name": "WNBA salaries",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "WNBA salaries",
+   "2026"
+  ],
+  "subtitle": [
+   "Average pay: $583,000,",
+   "up from about $120,000."
+  ],
+  "footer": "WNBA 2026 CBA, Her Hoop Stats cap sheets.",
+  "panelTitle": "Before and after the new CBA",
+  "panelNote": "2025 vs 2026",
+  "bars": [
+   {
+    "label": "Cap, 2026",
+    "sub": "per team",
+    "value": 7000000,
+    "display": "$7.0M"
+   },
+   {
+    "label": "Cap, 2025",
+    "sub": "per team",
+    "value": 1507100,
+    "display": "$1.5M"
+   },
+   {
+    "label": "Supermax, 2026",
+    "sub": "Wilson, Collier, Mitchell",
+    "value": 1400000,
+    "display": "$1.4M"
+   },
+   {
+    "label": "Average, 2026",
+    "sub": "league",
+    "value": 583000,
+    "display": "$583K"
+   },
+   {
+    "label": "Minimum, 2026",
+    "sub": "rookie",
+    "value": 270000,
+    "display": "$270K"
+   },
+   {
+    "label": "Supermax, 2025",
+    "sub": "old CBA",
+    "value": 249244,
+    "display": "$249K"
+   }
+  ],
+  "caption": "Projected 2032: average above $1M, supermax above $2.4M."
+ },
+ {
+  "slug": "nfl-minimum-salary",
+  "name": "NFL minimum salary",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "NFL minimum",
+   "salary 2026"
+  ],
+  "subtitle": [
+   "$885,000 for rookies,",
+   "$1.3M for veterans."
+  ],
+  "footer": "NFL CBA Article 26, via Over the Cap.",
+  "panelTitle": "2026 minimum by experience",
+  "panelNote": "Credited seasons",
+  "bars": [
+   {
+    "label": "7+ seasons",
+    "sub": "veteran",
+    "value": 1300000,
+    "display": "$1,300,000"
+   },
+   {
+    "label": "4 to 6",
+    "sub": "",
+    "value": 1215000,
+    "display": "$1,215,000"
+   },
+   {
+    "label": "3 seasons",
+    "sub": "",
+    "value": 1145000,
+    "display": "$1,145,000"
+   },
+   {
+    "label": "2 seasons",
+    "sub": "",
+    "value": 1075000,
+    "display": "$1,075,000"
+   },
+   {
+    "label": "1 season",
+    "sub": "",
+    "value": 1005000,
+    "display": "$1,005,000"
+   },
+   {
+    "label": "Rookie",
+    "sub": "0 seasons",
+    "value": 885000,
+    "display": "$885,000"
+   }
+  ],
+  "caption": "Every tier rises $45,000 a year through 2030."
+ },
+ {
+  "slug": "nfl-practice-squad-salary",
+  "name": "NFL practice squad salary",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "NFL practice",
+   "squad salary"
+  ],
+  "subtitle": [
+   "$13,750 a week,",
+   "$247,500 a season."
+  ],
+  "footer": "NFL CBA Article 33, via Over the Cap.",
+  "panelTitle": "2026 season pay, 18 weeks",
+  "panelNote": "Practice squad vs active roster",
+  "bars": [
+   {
+    "label": "Rookie minimum",
+    "sub": "active roster",
+    "value": 885000,
+    "display": "$885,000"
+   },
+   {
+    "label": "Veteran max",
+    "sub": "practice squad",
+    "value": 411300,
+    "display": "$411,300"
+   },
+   {
+    "label": "Veteran min",
+    "sub": "practice squad",
+    "value": 330300,
+    "display": "$330,300"
+   },
+   {
+    "label": "0-2 seasons",
+    "sub": "practice squad",
+    "value": 247500,
+    "display": "$247,500"
+   }
+  ],
+  "caption": "An elevated player earns about $49,167 that week."
+ },
+ {
+  "slug": "nfl-kicker-salary",
+  "name": "NFL kicker salary",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "NFL kicker",
+   "salary 2026"
+  ],
+  "subtitle": [
+   "Top: $7M a year.",
+   "Median: $1.3M."
+  ],
+  "footer": "Over the Cap kicker contracts, Dec 2026.",
+  "panelTitle": "Highest-paid kickers",
+  "panelNote": "Average per year",
+  "bars": [
+   {
+    "label": "Brandon Aubrey",
+    "sub": "Cowboys",
+    "value": 7000000,
+    "display": "$7.0M"
+   },
+   {
+    "label": "Chris Boswell",
+    "sub": "Steelers",
+    "value": 7000000,
+    "display": "$7.0M"
+   },
+   {
+    "label": "Ka'imi Fairbairn",
+    "sub": "Texans",
+    "value": 6640000,
+    "display": "$6.64M"
+   },
+   {
+    "label": "Harrison Butker",
+    "sub": "Chiefs",
+    "value": 6400000,
+    "display": "$6.4M"
+   },
+   {
+    "label": "Median kicker",
+    "sub": "35 contracts",
+    "value": 1300000,
+    "display": "$1.3M"
+   }
+  ],
+  "caption": "Aubrey's $20M guarantee is a record for a kicker."
+ },
+ {
+  "slug": "mlb-minimum-salary",
+  "name": "MLB minimum salary",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "MLB minimum",
+   "salary 2026"
+  ],
+  "subtitle": [
+   "$780,000 now.",
+   "$1M or $1.5M next?"
+  ],
+  "footer": "MLBPA via AP; lockout proposals Dec 2026.",
+  "panelTitle": "The minimum, then and now",
+  "panelNote": "Annual rate",
+  "bars": [
+   {
+    "label": "Players ask",
+    "sub": "2027",
+    "value": 1500000,
+    "display": "$1.5M"
+   },
+   {
+    "label": "Owners offer",
+    "sub": "2027",
+    "value": 1000000,
+    "display": "$1.0M"
+   },
+   {
+    "label": "2026",
+    "sub": "final CBA year",
+    "value": 780000,
+    "display": "$780,000"
+   },
+   {
+    "label": "2021",
+    "sub": "",
+    "value": 570500,
+    "display": "$570,500"
+   },
+   {
+    "label": "2000",
+    "sub": "",
+    "value": 200000,
+    "display": "$200,000"
+   },
+   {
+    "label": "1967",
+    "sub": "",
+    "value": 6000,
+    "display": "$6,000"
+   }
+  ],
+  "caption": "The CBA expired Dec 1, 2026; MLB locked out the players."
+ },
+ {
+  "slug": "average-mlb-salary",
+  "name": "Average MLB salary",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "Average MLB",
+   "salary 2026"
+  ],
+  "subtitle": [
+   "A record $5.34 million.",
+   "The median: far less."
+  ],
+  "footer": "AP opening-day studies; MLBPA via AP.",
+  "panelTitle": "What MLB players make",
+  "panelNote": "Opening day 2026 unless noted",
+  "bars": [
+   {
+    "label": "Juan Soto",
+    "sub": "Mets, top salary",
+    "value": 61900000,
+    "display": "$61.9M"
+   },
+   {
+    "label": "Average",
+    "sub": "opening day",
+    "value": 5340000,
+    "display": "$5.34M"
+   },
+   {
+    "label": "Average, 2025",
+    "sub": "full season",
+    "value": 4721393,
+    "display": "$4.72M"
+   },
+   {
+    "label": "Median",
+    "sub": "opening day 2025",
+    "value": 1350000,
+    "display": "$1.35M"
+   },
+   {
+    "label": "Minimum",
+    "sub": "2026",
+    "value": 780000,
+    "display": "$780K"
+   }
+  ],
+  "caption": "Mets payroll $352.2M; Guardians $62.3M."
+ },
+ {
+  "slug": "mls-salaries",
+  "name": "MLS salaries",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "MLS salaries",
+   "2026"
+  ],
+  "subtitle": [
+   "Average $688,816.",
+   "Median $352,104."
+  ],
+  "footer": "MLSPA 2026 salary guide; MLS roster rules.",
+  "panelTitle": "Highest-paid MLS players",
+  "panelNote": "Guaranteed compensation",
+  "bars": [
+   {
+    "label": "Lionel Messi",
+    "sub": "Inter Miami",
+    "value": 28333333,
+    "display": "$28.3M"
+   },
+   {
+    "label": "Son Heung-min",
+    "sub": "LAFC",
+    "value": 11152852,
+    "display": "$11.2M"
+   },
+   {
+    "label": "Rodrigo De Paul",
+    "sub": "Inter Miami",
+    "value": 9688320,
+    "display": "$9.7M"
+   },
+   {
+    "label": "Hirving Lozano",
+    "sub": "San Diego FC",
+    "value": 9333333,
+    "display": "$9.3M"
+   },
+   {
+    "label": "Median player",
+    "sub": "all MLS",
+    "value": 352104,
+    "display": "$352K"
+   }
+  ],
+  "caption": "Minimum: $88,025 reserve, $113,400 senior."
+ },
+ {
+  "slug": "who-owns-tiktok",
+  "name": "TikTok",
+  "kicker": "Ownership / Technology",
+  "headline": [
+   "Who owns",
+   "TikTok now"
+  ],
+  "subtitle": [
+   "US joint venture since",
+   "Jan 22, 2026.",
+   "ByteDance keeps 19.9%."
+  ],
+  "footer": "Chew memo (CNBC); Oracle 10-Q, Aug 2026.",
+  "panelTitle": "TikTok USDS Joint Venture LLC",
+  "panelNote": "Ownership stake, percent",
+  "bars": [
+   {
+    "label": "ByteDance investors' affiliates",
+    "sub": "existing ByteDance holders",
+    "value": 30.1,
+    "display": "30.1%"
+   },
+   {
+    "label": "ByteDance",
+    "sub": "Chinese parent",
+    "value": 19.9,
+    "display": "19.9%"
+   },
+   {
+    "label": "Oracle",
+    "sub": "security partner",
+    "value": 15,
+    "display": "15%"
+   },
+   {
+    "label": "Silver Lake",
+    "sub": "private equity",
+    "value": 15,
+    "display": "15%"
+   },
+   {
+    "label": "MGX",
+    "sub": "Abu Dhabi fund",
+    "value": 15,
+    "display": "15%"
+   },
+   {
+    "label": "New investors",
+    "sub": "Dell, Niel and 6 more",
+    "value": 5,
+    "display": "5%"
+   }
+  ],
+  "caption": "ByteDance still owns the algorithm, US ads and TikTok Shop."
+ },
+ {
+  "slug": "who-owns-spirit-airlines",
+  "name": "Spirit Airlines",
+  "kicker": "Ownership / Airlines",
+  "headline": [
+   "Who owns",
+   "Spirit Airlines"
+  ],
+  "subtitle": [
+   "Stopped flying May 2, 2026.",
+   "Sold off in pieces",
+   "for its creditors."
+  ],
+  "footer": "Court-approved sales; SEC filings.",
+  "panelTitle": "Where the pieces went",
+  "panelNote": "2026 bankruptcy sales, millions of dollars",
+  "bars": [
+   {
+    "label": "23 jets",
+    "sub": "Spirit's own noteholders",
+    "value": 567.4,
+    "display": "$567.4M"
+   },
+   {
+    "label": "20 jets",
+    "sub": "CSDS Asset Management",
+    "value": 533.5,
+    "display": "$533.5M"
+   },
+   {
+    "label": "4 A321s",
+    "sub": "FTAI Aviation",
+    "value": 100.7,
+    "display": "$100.7M"
+   },
+   {
+    "label": "Headquarters",
+    "sub": "Atlas Air owner's affiliate",
+    "value": 93.25,
+    "display": "$93.3M"
+   },
+   {
+    "label": "LaGuardia slots",
+    "sub": "JetBlue",
+    "value": 58.5,
+    "display": "$58.5M"
+   }
+  ],
+  "caption": "Shareholders expected to get nothing."
+ },
+ {
+  "slug": "richest-youtubers",
+  "name": "YouTubers",
+  "kicker": "Money / Creators",
+  "headline": [
+   "Richest",
+   "YouTubers 2026"
+  ],
+  "subtitle": [
+   "MrBeast is worth more",
+   "than the next 21",
+   "combined."
+  ],
+  "footer": "Celebrity Net Worth, Aug 2026; Forbes 2026.",
+  "panelTitle": "Estimated net worth",
+  "panelNote": "Millions of dollars",
+  "bars": [
+   {
+    "label": "MrBeast",
+    "sub": "Beast Industries",
+    "value": 2600,
+    "display": "$2.6B"
+   },
+   {
+    "label": "Jake Paul",
+    "sub": "boxing, promotions",
+    "value": 200,
+    "display": "$200M"
+   },
+   {
+    "label": "Jeffree Star",
+    "sub": "cosmetics",
+    "value": 160,
+    "display": "$160M"
+   },
+   {
+    "label": "Logan Paul",
+    "sub": "Prime, WWE",
+    "value": 150,
+    "display": "$150M"
+   },
+   {
+    "label": "KSI",
+    "sub": "Prime, Sidemen",
+    "value": 150,
+    "display": "$150M"
+   },
+   {
+    "label": "Ryan Kaji",
+    "sub": "Ryan's World",
+    "value": 100,
+    "display": "$100M"
+   }
+  ],
+  "caption": "Estimates; Forbes puts MrBeast's year at $300M earned."
+ },
+ {
+  "slug": "richest-streamers",
+  "name": "Streamers",
+  "kicker": "Money / Creators",
+  "headline": [
+   "Richest",
+   "streamers 2026"
+  ],
+  "subtitle": [
+   "Platform deals made them.",
+   "Kai Cenat's Amazon deal:",
+   "up to $125 million."
+  ],
+  "footer": "Celebrity Net Worth via GigWise, Nov 2026.",
+  "panelTitle": "Estimated net worth",
+  "panelNote": "Millions of dollars",
+  "bars": [
+   {
+    "label": "Adin Ross",
+    "sub": "Kick; estimates from $24M",
+    "value": 60,
+    "display": "$60M"
+   },
+   {
+    "label": "xQc",
+    "sub": "Kick deal 2023",
+    "value": 50,
+    "display": "$50M"
+   },
+   {
+    "label": "Ninja",
+    "sub": "Mixer deal 2019",
+    "value": 50,
+    "display": "$50M"
+   },
+   {
+    "label": "Kai Cenat",
+    "sub": "before Amazon deal",
+    "value": 45,
+    "display": "$45M"
+   },
+   {
+    "label": "IShowSpeed",
+    "sub": "YouTube",
+    "value": 35,
+    "display": "$35M"
+   },
+   {
+    "label": "Amouranth",
+    "sub": "Twitch and Kick",
+    "value": 35,
+    "display": "$35M"
+   }
+  ],
+  "caption": "Estimates, not audited figures."
  }
 ]

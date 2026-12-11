@@ -33,6 +33,15 @@ const body = a.blocks
       return b.items.map((x, i) => `${i + 1}. ${site(x)}`).join("\n");
     if (b.type === "ul") return b.items.map((x) => `- ${site(x)}`).join("\n");
     if (b.type === "map") return map;
+    if (b.type === "h3") return `### ${b.text}`;
+    if (b.type === "table")
+      return [
+        `| ${b.head.join(" | ")} |`,
+        `|${b.head.map(() => "---").join("|")}|`,
+        ...b.rows.map((r) => `| ${r.join(" | ")} |`),
+      ].join("\n");
+    if (b.type === "selfmade")
+      return "[Interactive component: YoungestSelfMade, self-made under-30 billionaires by age, and record holders]";
     return (
       "[Interactive component: YoungestBillionairesRanking, sortable]\n\n" +
       table

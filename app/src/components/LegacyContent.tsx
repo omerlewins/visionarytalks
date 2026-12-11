@@ -9,10 +9,14 @@ import {
 import { MoneyWorldMap } from "./MoneyWorldMap";
 import { MiddleEastPrMap } from "./MiddleEastPrMap";
 import { NflOwnersMap } from "./NflOwnersMap";
+import { MlbOwnersMap } from "./MlbOwnersMap";
 import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
 import { SteinbrennerFamilyTree } from "./SteinbrennerFamilyTree";
 import { MoneyGraphic } from "./MoneyWorldGraphics";
+import { SportsPayGraphic } from "./SportsPayGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
+import { RichListEmbed, richListMarker } from "./RichListEmbed";
+import { ReportGraphicEmbed, reportGraphicMarker } from "./ReportGraphicsEmbed";
 import { publicationText } from "@/lib/editorial-punctuation";
 import { ownershipTimelines } from "@/migration/timeline";
 
@@ -36,6 +40,8 @@ function WithMoneyMap({ html }: { html: string }) {
 const prMapMarker = '<div id="vt-pr-map"></div>';
 // /nfl-owners/ places its owners map with <div id="vt-nfl-owners-map"></div>.
 const nflMapMarker = '<div id="vt-nfl-owners-map"></div>';
+// /mlb-owners/ places its owners map with <div id="vt-mlb-owners-map"></div>.
+const mlbMapMarker = '<div id="vt-mlb-owners-map"></div>';
 // /albrecht-family/ places its family tree with <div id="vt-albrecht-tree"></div>.
 const albrechtTreeMarker = '<div id="vt-albrecht-tree"></div>';
 // /steinbrenner-family/ places its family tree with <div id="vt-steinbrenner-tree"></div>.
@@ -46,6 +52,10 @@ const moneyGraphicsMarker =
   /<div id="vt-mw-(?:scale|history|breakdown|pyramid|us-wealth)"><\/div>/;
 const moneyPageMarkers =
   /<div id="vt-(money-map|mw-(?:scale|history|breakdown|pyramid|us-wealth))"><\/div>/g;
+// The December 2026 sports pay pages place interactive graphics with
+// <div id="vt-sp-KIND"></div> (kinds handled in SportsPayGraphics).
+const sportsPayMarkers =
+  /<div id="vt-sp-((?:wnba|nfl|mlb|mls|leagues)[a-z-]*)"><\/div>/g;
 export function LegacyContent({
   html,
   ownership,
@@ -94,6 +104,26 @@ export function LegacyContent({
       </div>
     );
   }
+  if (/<div id="vt-sp-[a-z-]+"><\/div>/.test(clean)) {
+    // split() with one capture group alternates HTML and marker kinds.
+    const parts = clean.split(sportsPayMarkers);
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            <SportsPayGraphic key={i} kind={part} />
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
   const tableChart = extractTableChart(clean);
   if (tableChart)
     return (
@@ -109,6 +139,26 @@ export function LegacyContent({
         <WithMoneyMap html={editorialTables(tableChart.after)} />
       </div>
     );
+  if (reportGraphicMarker.test(clean)) {
+    // split() with one capture group alternates HTML and marker kinds.
+    const parts = clean.split(new RegExp(reportGraphicMarker, "g"));
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            <ReportGraphicEmbed key={i} kind={part} />
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
   if (atcPayMarker.test(clean)) {
     const parts = clean.split(new RegExp(atcPayMarker, "g"));
     return (
@@ -120,6 +170,26 @@ export function LegacyContent({
             <div
               key={i}
               dangerouslySetInnerHTML={{ __html: editorialTables(part) }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
+  if (richListMarker.test(clean)) {
+    // split() with one capture group alternates HTML and marker kinds.
+    const parts = clean.split(new RegExp(richListMarker, "g"));
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            <RichListEmbed key={i} kind={part} />
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
             />
           ),
         )}
@@ -178,7 +248,7 @@ function WithPrMap({
   html: string;
   opening: (value: string) => string;
 }) {
-  const marker = [nflMapMarker, albrechtTreeMarker, steinbrennerTreeMarker].find((m) =>
+  const marker = [nflMapMarker, mlbMapMarker, albrechtTreeMarker, steinbrennerTreeMarker].find((m) =>
     html.includes(m),
   ) ?? prMapMarker;
   const [before, after] = html.split(marker);
@@ -189,6 +259,8 @@ function WithPrMap({
       <div dangerouslySetInnerHTML={{ __html: opening(before) }} />
       {marker === nflMapMarker ? (
         <NflOwnersMap />
+      ) : marker === mlbMapMarker ? (
+        <MlbOwnersMap />
       ) : marker === albrechtTreeMarker ? (
         <AlbrechtFamilyTree />
       ) : marker === steinbrennerTreeMarker ? (

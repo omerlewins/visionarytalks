@@ -195,6 +195,30 @@
   background: #f1ecdc;
   font-size: 11px;
 }
+.footer-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  padding: 10px 0 0;
+}
+.footer-contact p {
+  font: 17px/1.5 var(--serif);
+  margin: 10px 0 12px;
+}
+.footer-contact a {
+  display: inline-block;
+  margin-right: 22px;
+  font: 13px/1.8 var(--sans);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+  .footer-contact {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
 .footer-social {
   display: grid;
   grid-template-columns: 1fr 2fr;

@@ -17,6 +17,14 @@ const netWorthCovers = new Set([
   "highest-paying-trade-jobs",
   "best-paying-remote-jobs",
   "nfl-owners",
+  "mlb-owners",
+  "wnba-salaries",
+  "nfl-minimum-salary",
+  "nfl-practice-squad-salary",
+  "nfl-kicker-salary",
+  "mlb-minimum-salary",
+  "average-mlb-salary",
+  "mls-salaries",
   "hal-steinbrenner-net-worth",
   "albrecht-family",
   "steinbrenner-family",
@@ -61,6 +69,10 @@ const netWorthCovers = new Set([
   "who-owns-skims",
   "waymo-stock",
   "who-owns-five-guys",
+  "who-owns-tiktok",
+  "who-owns-spirit-airlines",
+  "richest-youtubers",
+  "richest-streamers",
 ]);
 export function storyFeaturedImage(s: Story) {
   const coverSlug = s.path.replace(/\//g, "");
