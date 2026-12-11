@@ -9,6 +9,7 @@ import {
 import { MoneyWorldMap } from "./MoneyWorldMap";
 import { MiddleEastPrMap } from "./MiddleEastPrMap";
 import { NflOwnersMap } from "./NflOwnersMap";
+import { MlbOwnersMap } from "./MlbOwnersMap";
 import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
 import { SteinbrennerFamilyTree } from "./SteinbrennerFamilyTree";
 import { MoneyGraphic } from "./MoneyWorldGraphics";
@@ -36,6 +37,8 @@ function WithMoneyMap({ html }: { html: string }) {
 const prMapMarker = '<div id="vt-pr-map"></div>';
 // /nfl-owners/ places its owners map with <div id="vt-nfl-owners-map"></div>.
 const nflMapMarker = '<div id="vt-nfl-owners-map"></div>';
+// /mlb-owners/ places its owners map with <div id="vt-mlb-owners-map"></div>.
+const mlbMapMarker = '<div id="vt-mlb-owners-map"></div>';
 // /albrecht-family/ places its family tree with <div id="vt-albrecht-tree"></div>.
 const albrechtTreeMarker = '<div id="vt-albrecht-tree"></div>';
 // /steinbrenner-family/ places its family tree with <div id="vt-steinbrenner-tree"></div>.
@@ -178,7 +181,7 @@ function WithPrMap({
   html: string;
   opening: (value: string) => string;
 }) {
-  const marker = [nflMapMarker, albrechtTreeMarker, steinbrennerTreeMarker].find((m) =>
+  const marker = [nflMapMarker, mlbMapMarker, albrechtTreeMarker, steinbrennerTreeMarker].find((m) =>
     html.includes(m),
   ) ?? prMapMarker;
   const [before, after] = html.split(marker);
@@ -189,6 +192,8 @@ function WithPrMap({
       <div dangerouslySetInnerHTML={{ __html: opening(before) }} />
       {marker === nflMapMarker ? (
         <NflOwnersMap />
+      ) : marker === mlbMapMarker ? (
+        <MlbOwnersMap />
       ) : marker === albrechtTreeMarker ? (
         <AlbrechtFamilyTree />
       ) : marker === steinbrennerTreeMarker ? (
