@@ -1,0 +1,61 @@
+{
+  "email": "office@visionarytalks.com",
+  "updated": "2026-12-11",
+  "audienceStats": [],
+  "facts": [
+    ["COVERAGE", "Ownership, money, careers and leaders"],
+    ["AUDIENCE", "US-led readers arriving from Google search"],
+    ["FORMAT", "Source-linked investigations and interactive data"]
+  ],
+  "readers": [
+    {
+      "title": "The business curious",
+      "text": "Readers who want to know who owns the brands they use, who runs them and how they make money."
+    },
+    {
+      "title": "Investors and deal watchers",
+      "text": "People following private valuations, funding rounds, IPO candidates and the founders behind them."
+    },
+    {
+      "title": "Professionals and job seekers",
+      "text": "Readers comparing what employers pay, which careers are growing and how AI is changing work."
+    }
+  ],
+  "beats": [
+    ["Who owns", "Ownership, investors and control of private and public companies.", "/category/ownership/"],
+    ["Business", "Valuations, revenue and how companies make money.", "/category/business/"],
+    ["Careers", "Employer pay, salary data and the jobs shaping the next economy.", "/category/careers/"],
+    ["Leaders", "Founders, executives and dated, sourced net worth estimates.", "/leaders/"]
+  ],
+  "formats": [
+    {
+      "title": "Sponsored articles",
+      "text": "A commissioned article for a relevant business, finance or careers audience. It carries a visible Sponsored label, and its outbound links are marked as sponsored."
+    },
+    {
+      "title": "Section sponsorship",
+      "text": "Present a hub such as Who Owns, Careers or AI Salaries with a clearly labeled sponsor message beside the reporting."
+    },
+    {
+      "title": "Display placements",
+      "text": "Direct-sold display units in labeled advertising areas on article and section pages, on desktop and mobile."
+    },
+    {
+      "title": "Data and research partnerships",
+      "text": "Co-branded reports, datasets or interactive graphics where the methodology, sources and sponsor are disclosed."
+    }
+  ],
+  "rules": [
+    "Paid placements are labeled and kept separate from the findings in our investigations.",
+    "Payment does not buy an ownership conclusion, a wealth estimate, a favorable ranking or the removal of a documented fact.",
+    "Sponsored links use rel=\"sponsored\", and affiliate relationships are disclosed next to the link.",
+    "We publish a sponsored piece only after the sponsor confirms the content, the price and the terms in writing.",
+    "We review every campaign for fit with a business and finance audience and may decline any request."
+  ],
+  "steps": [
+    ["Tell us your goal", "Email the brand, the audience you want to reach, the format and your timing."],
+    ["Get availability and rates", "We reply with suitable placements, current rates and any editorial requirements."],
+    ["Agree the details", "We confirm the content, the price and the terms in writing before anything goes live."],
+    ["Go live, labeled", "Your placement is published with clear disclosure and the agreed links."]
+  ]
+}
