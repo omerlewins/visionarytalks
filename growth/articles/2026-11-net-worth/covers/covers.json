@@ -2289,5 +2289,223 @@
    }
   ],
   "caption": "22.1% of all US workers teleworked in Oct 2026."
+ },
+ {
+  "slug": "who-owns-tiktok",
+  "name": "TikTok",
+  "kicker": "Ownership / Technology",
+  "headline": [
+   "Who owns",
+   "TikTok now"
+  ],
+  "subtitle": [
+   "US joint venture since",
+   "Jan 22, 2026.",
+   "ByteDance keeps 19.9%."
+  ],
+  "footer": "Chew memo (CNBC); Oracle 10-Q, Aug 2026.",
+  "panelTitle": "TikTok USDS Joint Venture LLC",
+  "panelNote": "Ownership stake, percent",
+  "bars": [
+   {
+    "label": "ByteDance investors' affiliates",
+    "sub": "existing ByteDance holders",
+    "value": 30.1,
+    "display": "30.1%"
+   },
+   {
+    "label": "ByteDance",
+    "sub": "Chinese parent",
+    "value": 19.9,
+    "display": "19.9%"
+   },
+   {
+    "label": "Oracle",
+    "sub": "security partner",
+    "value": 15,
+    "display": "15%"
+   },
+   {
+    "label": "Silver Lake",
+    "sub": "private equity",
+    "value": 15,
+    "display": "15%"
+   },
+   {
+    "label": "MGX",
+    "sub": "Abu Dhabi fund",
+    "value": 15,
+    "display": "15%"
+   },
+   {
+    "label": "New investors",
+    "sub": "Dell, Niel and 6 more",
+    "value": 5,
+    "display": "5%"
+   }
+  ],
+  "caption": "ByteDance still owns the algorithm, US ads and TikTok Shop."
+ },
+ {
+  "slug": "who-owns-spirit-airlines",
+  "name": "Spirit Airlines",
+  "kicker": "Ownership / Airlines",
+  "headline": [
+   "Who owns",
+   "Spirit Airlines"
+  ],
+  "subtitle": [
+   "Stopped flying May 2, 2026.",
+   "Sold off in pieces",
+   "for its creditors."
+  ],
+  "footer": "Court-approved sales; SEC filings.",
+  "panelTitle": "Where the pieces went",
+  "panelNote": "2026 bankruptcy sales, millions of dollars",
+  "bars": [
+   {
+    "label": "23 jets",
+    "sub": "Spirit's own noteholders",
+    "value": 567.4,
+    "display": "$567.4M"
+   },
+   {
+    "label": "20 jets",
+    "sub": "CSDS Asset Management",
+    "value": 533.5,
+    "display": "$533.5M"
+   },
+   {
+    "label": "4 A321s",
+    "sub": "FTAI Aviation",
+    "value": 100.7,
+    "display": "$100.7M"
+   },
+   {
+    "label": "Headquarters",
+    "sub": "Atlas Air owner's affiliate",
+    "value": 93.25,
+    "display": "$93.3M"
+   },
+   {
+    "label": "LaGuardia slots",
+    "sub": "JetBlue",
+    "value": 58.5,
+    "display": "$58.5M"
+   }
+  ],
+  "caption": "Shareholders expected to get nothing."
+ },
+ {
+  "slug": "richest-youtubers",
+  "name": "YouTubers",
+  "kicker": "Money / Creators",
+  "headline": [
+   "Richest",
+   "YouTubers 2026"
+  ],
+  "subtitle": [
+   "MrBeast is worth more",
+   "than the next 21",
+   "combined."
+  ],
+  "footer": "Celebrity Net Worth, Aug 2026; Forbes 2026.",
+  "panelTitle": "Estimated net worth",
+  "panelNote": "Millions of dollars",
+  "bars": [
+   {
+    "label": "MrBeast",
+    "sub": "Beast Industries",
+    "value": 2600,
+    "display": "$2.6B"
+   },
+   {
+    "label": "Jake Paul",
+    "sub": "boxing, promotions",
+    "value": 200,
+    "display": "$200M"
+   },
+   {
+    "label": "Jeffree Star",
+    "sub": "cosmetics",
+    "value": 160,
+    "display": "$160M"
+   },
+   {
+    "label": "Logan Paul",
+    "sub": "Prime, WWE",
+    "value": 150,
+    "display": "$150M"
+   },
+   {
+    "label": "KSI",
+    "sub": "Prime, Sidemen",
+    "value": 150,
+    "display": "$150M"
+   },
+   {
+    "label": "Ryan Kaji",
+    "sub": "Ryan's World",
+    "value": 100,
+    "display": "$100M"
+   }
+  ],
+  "caption": "Estimates; Forbes puts MrBeast's year at $300M earned."
+ },
+ {
+  "slug": "richest-streamers",
+  "name": "Streamers",
+  "kicker": "Money / Creators",
+  "headline": [
+   "Richest",
+   "streamers 2026"
+  ],
+  "subtitle": [
+   "Platform deals made them.",
+   "Kai Cenat's Amazon deal:",
+   "up to $125 million."
+  ],
+  "footer": "Celebrity Net Worth via GigWise, Nov 2026.",
+  "panelTitle": "Estimated net worth",
+  "panelNote": "Millions of dollars",
+  "bars": [
+   {
+    "label": "Adin Ross",
+    "sub": "Kick; estimates from $24M",
+    "value": 60,
+    "display": "$60M"
+   },
+   {
+    "label": "xQc",
+    "sub": "Kick deal 2023",
+    "value": 50,
+    "display": "$50M"
+   },
+   {
+    "label": "Ninja",
+    "sub": "Mixer deal 2019",
+    "value": 50,
+    "display": "$50M"
+   },
+   {
+    "label": "Kai Cenat",
+    "sub": "before Amazon deal",
+    "value": 45,
+    "display": "$45M"
+   },
+   {
+    "label": "IShowSpeed",
+    "sub": "YouTube",
+    "value": 35,
+    "display": "$35M"
+   },
+   {
+    "label": "Amouranth",
+    "sub": "Twitch and Kick",
+    "value": 35,
+    "display": "$35M"
+   }
+  ],
+  "caption": "Estimates, not audited figures."
  }
 ]
