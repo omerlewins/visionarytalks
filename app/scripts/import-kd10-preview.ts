@@ -438,6 +438,13 @@ const batches = {
       pages.map((file) => markdownArticle(dir + file + ".md", "salary", "Money")),
     );
   },
+  "mlb-owners-2026-12": async () => [
+    await markdownArticle(
+      "growth/articles/2026-12-mlb/mlb-owners.md",
+      "ownership",
+      "Ownership",
+    ),
+  ],
   "nfl-owners-2026-12": async () => [
     await markdownArticle(
       "growth/articles/2026-12-nfl/nfl-owners.md",

@@ -17,6 +17,7 @@ const netWorthCovers = new Set([
   "highest-paying-trade-jobs",
   "best-paying-remote-jobs",
   "nfl-owners",
+  "mlb-owners",
   "hal-steinbrenner-net-worth",
   "albrecht-family",
   "steinbrenner-family",

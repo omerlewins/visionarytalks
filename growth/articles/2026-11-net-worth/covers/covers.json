@@ -2289,5 +2289,54 @@
    }
   ],
   "caption": "22.1% of all US workers teleworked in Oct 2026."
+ },
+ {
+  "slug": "mlb-owners",
+  "name": "MLB owners",
+  "kicker": "Ownership / Sports",
+  "headline": [
+   "Who owns",
+   "every MLB team?"
+  ],
+  "subtitle": [
+   "30 teams, ranked by",
+   "the owner's net worth."
+  ],
+  "footer": "Forbes Mar 2026 team values, Forbes-based net worth.",
+  "panelTitle": "Richest MLB owners, 2026",
+  "panelNote": "Estimated net worth, billions",
+  "bars": [
+   {
+    "label": "Steve Cohen",
+    "sub": "New York Mets",
+    "value": 26.7,
+    "display": "$26.7B"
+   },
+   {
+    "label": "Ricketts family",
+    "sub": "Chicago Cubs",
+    "value": 8.4,
+    "display": "$8.4B"
+   },
+   {
+    "label": "Mark Walter",
+    "sub": "Los Angeles Dodgers",
+    "value": 7.3,
+    "display": "$7.3B"
+   },
+   {
+    "label": "Ilitch family",
+    "sub": "Detroit Tigers",
+    "value": 6.9,
+    "display": "$6.9B"
+   },
+   {
+    "label": "Lerner family",
+    "sub": "Washington Nationals",
+    "value": 5.7,
+    "display": "$5.7B"
+   }
+  ],
+  "caption": "Yankees are the most valuable team at $8.5B (Forbes, Mar 2026)."
  }
 ]
