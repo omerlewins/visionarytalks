@@ -12,6 +12,7 @@ import { NflOwnersMap } from "./NflOwnersMap";
 import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
 import { SteinbrennerFamilyTree } from "./SteinbrennerFamilyTree";
 import { MoneyGraphic } from "./MoneyWorldGraphics";
+import { SportsPayGraphic } from "./SportsPayGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
 import { publicationText } from "@/lib/editorial-punctuation";
 import { ownershipTimelines } from "@/migration/timeline";
@@ -46,6 +47,10 @@ const moneyGraphicsMarker =
   /<div id="vt-mw-(?:scale|history|breakdown|pyramid|us-wealth)"><\/div>/;
 const moneyPageMarkers =
   /<div id="vt-(money-map|mw-(?:scale|history|breakdown|pyramid|us-wealth))"><\/div>/g;
+// The December 2026 sports pay pages place interactive graphics with
+// <div id="vt-sp-KIND"></div> (kinds handled in SportsPayGraphics).
+const sportsPayMarkers =
+  /<div id="vt-sp-((?:wnba|nfl|mlb|mls|leagues)[a-z-]*)"><\/div>/g;
 export function LegacyContent({
   html,
   ownership,
@@ -82,6 +87,26 @@ export function LegacyContent({
             ) : (
               <MoneyGraphic key={i} kind={part.slice(3)} />
             )
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
+  if (/<div id="vt-sp-[a-z-]+"><\/div>/.test(clean)) {
+    // split() with one capture group alternates HTML and marker kinds.
+    const parts = clean.split(sportsPayMarkers);
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            <SportsPayGraphic key={i} kind={part} />
           ) : (
             <div
               key={i}
