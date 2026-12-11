@@ -262,6 +262,7 @@
 .rl-axis span {
   position: absolute;
   transform: translateX(-50%);
+  white-space: nowrap;
 }
 .rl-dots,
 .rl-bars {
@@ -523,6 +524,10 @@
   .rl-dots button {
     grid-template-columns: 22px 110px minmax(0, 1fr) 58px;
     gap: 8px;
+  }
+  .rl-axis span:nth-child(2),
+  .rl-axis span:nth-child(3) {
+    display: none;
   }
   .rl-axis {
     margin-left: 154px;
