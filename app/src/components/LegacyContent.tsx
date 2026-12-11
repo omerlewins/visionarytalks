@@ -13,6 +13,7 @@ import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
 import { SteinbrennerFamilyTree } from "./SteinbrennerFamilyTree";
 import { MoneyGraphic } from "./MoneyWorldGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
+import { RichListEmbed, richListMarker } from "./RichListEmbed";
 import { publicationText } from "@/lib/editorial-punctuation";
 import { ownershipTimelines } from "@/migration/timeline";
 
@@ -120,6 +121,26 @@ export function LegacyContent({
             <div
               key={i}
               dangerouslySetInnerHTML={{ __html: editorialTables(part) }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
+  if (richListMarker.test(clean)) {
+    // split() with one capture group alternates HTML and marker kinds.
+    const parts = clean.split(new RegExp(richListMarker, "g"));
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            <RichListEmbed key={i} kind={part} />
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
             />
           ),
         )}
