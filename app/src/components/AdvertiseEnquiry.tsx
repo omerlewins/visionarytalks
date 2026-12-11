@@ -1,42 +1,87 @@
 "use client";
 
-import { useState } from "react";
-
-const formats = [
-  "Sponsored article",
-  "Section sponsorship",
-  "Display placement",
-  "Data or research partnership",
-  "Not sure yet",
-];
+import { useEffect, useRef, useState } from "react";
+import { ADVERTISE_FORMATS, enquiryMailto } from "@/lib/advertise";
 
 export function AdvertiseEnquiry({ email }: { email: string }) {
   const [name, setName] = useState("");
+  const [visitorEmail, setVisitorEmail] = useState("");
   const [company, setCompany] = useState("");
   const [website, setWebsite] = useState("");
-  const [format, setFormat] = useState(formats[0]);
+  const [format, setFormat] = useState<string>(ADVERTISE_FORMATS[0]);
   const [timing, setTiming] = useState("");
   const [message, setMessage] = useState("");
+  const [fax, setFax] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [status, setStatus] = useState("");
+  const [sent, setSent] = useState(false);
+  const shownAt = useRef(0);
+  useEffect(() => {
+    shownAt.current = Date.now();
+  }, []);
+
+  if (sent)
+    return (
+      <div className="vt-advertise-form vt-advertise-sent" role="status">
+        <strong>Enquiry sent.</strong>
+        <p>{status}</p>
+      </div>
+    );
+
+  const fields = {
+    name,
+    email: visitorEmail,
+    company,
+    website,
+    format: format as (typeof ADVERTISE_FORMATS)[number],
+    timing,
+    message,
+  };
+
   return (
     <form
       className="vt-advertise-form"
       action={`mailto:${email}?subject=Advertising%20enquiry`}
       method="post"
       encType="text/plain"
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
-        const subject = `Advertising enquiry: ${company.trim() || name.trim()}`;
-        const body = [
-          `Name: ${name.trim()}`,
-          `Company or brand: ${company.trim()}`,
-          `Website: ${website.trim() || "Not provided"}`,
-          `Format: ${format}`,
-          `Timing: ${timing.trim() || "Flexible"}`,
-          "",
-          "About the campaign:",
-          message.trim() || "Please send availability and rates.",
-        ].join("\n");
-        window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        if (busy) return;
+        setBusy(true);
+        setStatus("");
+        const openEmailApp = () => {
+          window.location.href = enquiryMailto(email, fields);
+        };
+        try {
+          const r = await fetch("/api/advertise", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              ...fields,
+              website: website.trim(),
+              fax,
+              elapsedMs: Math.max(0, Date.now() - (shownAt.current || Date.now())),
+            }),
+          });
+          const data = (await r.json().catch(() => ({}))) as {
+            message?: string;
+            fallback?: string;
+          };
+          if (r.ok) {
+            setStatus(data.message ?? "Thanks. We’ll reply by email.");
+            setSent(true);
+            return;
+          }
+          setStatus(data.message ?? "Please check the form and try again.");
+          if (data.fallback === "mailto") openEmailApp();
+        } catch {
+          setStatus(
+            "We couldn’t send the form just now, so we’re opening your email app instead.",
+          );
+          openEmailApp();
+        } finally {
+          setBusy(false);
+        }
       }}
     >
       <div className="vt-advertise-form-row">
@@ -52,6 +97,20 @@ export function AdvertiseEnquiry({ email }: { email: string }) {
           />
         </label>
         <label>
+          Your email
+          <input
+            name="email"
+            type="email"
+            required
+            maxLength={254}
+            autoComplete="email"
+            value={visitorEmail}
+            onChange={(e) => setVisitorEmail(e.target.value)}
+          />
+        </label>
+      </div>
+      <div className="vt-advertise-form-row">
+        <label>
           Company or brand
           <input
             name="company"
@@ -62,8 +121,6 @@ export function AdvertiseEnquiry({ email }: { email: string }) {
             onChange={(e) => setCompany(e.target.value)}
           />
         </label>
-      </div>
-      <div className="vt-advertise-form-row">
         <label>
           Website <span>(optional)</span>
           <input
@@ -75,6 +132,8 @@ export function AdvertiseEnquiry({ email }: { email: string }) {
             onChange={(e) => setWebsite(e.target.value)}
           />
         </label>
+      </div>
+      <div className="vt-advertise-form-row">
         <label>
           Format
           <select
@@ -82,22 +141,22 @@ export function AdvertiseEnquiry({ email }: { email: string }) {
             value={format}
             onChange={(e) => setFormat(e.target.value)}
           >
-            {formats.map((f) => (
+            {ADVERTISE_FORMATS.map((f) => (
               <option key={f}>{f}</option>
             ))}
           </select>
         </label>
+        <label>
+          Timing <span>(optional)</span>
+          <input
+            name="timing"
+            maxLength={120}
+            placeholder="For example: a launch in February 2027"
+            value={timing}
+            onChange={(e) => setTiming(e.target.value)}
+          />
+        </label>
       </div>
-      <label>
-        Timing <span>(optional)</span>
-        <input
-          name="timing"
-          maxLength={120}
-          placeholder="For example: a launch in February 2027"
-          value={timing}
-          onChange={(e) => setTiming(e.target.value)}
-        />
-      </label>
       <label>
         About your campaign <span>(optional)</span>
         <textarea
@@ -109,10 +168,28 @@ export function AdvertiseEnquiry({ email }: { email: string }) {
           onChange={(e) => setMessage(e.target.value)}
         />
       </label>
-      <button type="submit">Send your enquiry by email ↗</button>
+      <div className="vt-advertise-trap" aria-hidden="true">
+        <label>
+          Leave this empty
+          <input
+            name="fax"
+            tabIndex={-1}
+            autoComplete="off"
+            value={fax}
+            onChange={(e) => setFax(e.target.value)}
+          />
+        </label>
+      </div>
+      <button type="submit" disabled={busy}>
+        {busy ? "Sending…" : "Send your enquiry ↗"}
+      </button>
+      {status && (
+        <p className="vt-advertise-status" role="alert">
+          {status}
+        </p>
+      )}
       <small>
-        Opens your email app with your enquiry addressed to {email}. Send it
-        there to complete the request.
+        Your enquiry goes to our advertising team at {email}. We reply by email.
       </small>
     </form>
   );
