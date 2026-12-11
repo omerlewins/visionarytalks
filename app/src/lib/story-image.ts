@@ -69,6 +69,10 @@ const netWorthCovers = new Set([
   "who-owns-skims",
   "waymo-stock",
   "who-owns-five-guys",
+  "who-owns-tiktok",
+  "who-owns-spirit-airlines",
+  "richest-youtubers",
+  "richest-streamers",
 ]);
 export function storyFeaturedImage(s: Story) {
   const coverSlug = s.path.replace(/\//g, "");
