@@ -438,6 +438,24 @@ const batches = {
       pages.map((file) => markdownArticle(dir + file + ".md", "salary", "Money")),
     );
   },
+  // December 2026: who owns TikTok and Spirit Airlines, richest YouTubers
+  // and streamers, with interactive graphics (<div id="vt-rg-KIND"></div>).
+  "creators-owners-2026-12": async () => {
+    const dir = "growth/articles/2026-12-creators-owners/";
+    const pages: [string, Input["kind"], string][] = [
+      ["who-owns-tiktok", "ownership", "Ownership"],
+      ["who-owns-spirit-airlines", "ownership", "Ownership"],
+      ["richest-youtubers", "article", "Money"],
+      ["richest-streamers", "article", "Money"],
+    ];
+    return Promise.all(
+      pages
+        .filter(([file]) => !only || only.includes(`/${file}/`))
+        .map(([file, kind, category]) =>
+          markdownArticle(dir + file + ".md", kind, category),
+        ),
+    );
+  },
   "nfl-owners-2026-12": async () => [
     await markdownArticle(
       "growth/articles/2026-12-nfl/nfl-owners.md",

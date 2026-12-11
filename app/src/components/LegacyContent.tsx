@@ -13,6 +13,7 @@ import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
 import { SteinbrennerFamilyTree } from "./SteinbrennerFamilyTree";
 import { MoneyGraphic } from "./MoneyWorldGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
+import { ReportGraphicEmbed, reportGraphicMarker } from "./ReportGraphicsEmbed";
 import { publicationText } from "@/lib/editorial-punctuation";
 import { ownershipTimelines } from "@/migration/timeline";
 
@@ -109,6 +110,26 @@ export function LegacyContent({
         <WithMoneyMap html={editorialTables(tableChart.after)} />
       </div>
     );
+  if (reportGraphicMarker.test(clean)) {
+    // split() with one capture group alternates HTML and marker kinds.
+    const parts = clean.split(new RegExp(reportGraphicMarker, "g"));
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            <ReportGraphicEmbed key={i} kind={part} />
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
   if (atcPayMarker.test(clean)) {
     const parts = clean.split(new RegExp(atcPayMarker, "g"));
     return (
