@@ -189,6 +189,28 @@ export function Footer() {
             ))}
           </nav>
         </div>
+        <div className="footer-contact">
+          <div>
+            <span className="eyebrow">CONTACT US</span>
+            <p>Questions, corrections and research leads.</p>
+            <a href="mailto:daniel@visionarytalks.com">
+              daniel@visionarytalks.com
+            </a>
+            <Link prefetch={false} href="/contact/">
+              Contact page ↗
+            </Link>
+          </div>
+          <div>
+            <span className="eyebrow">ADVERTISE WITH US</span>
+            <p>Sponsorships, display and partnerships.</p>
+            <a href="mailto:office@visionarytalks.com?subject=Advertising%20enquiry">
+              office@visionarytalks.com
+            </a>
+            <Link prefetch={false} href="/advertise/">
+              Media kit ↗
+            </Link>
+          </div>
+        </div>
         <div className="footer-social">
           <div>
             <span className="eyebrow">FOLLOW THE INVESTIGATIONS</span>

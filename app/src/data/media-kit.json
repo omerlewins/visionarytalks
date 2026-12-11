@@ -1,11 +1,39 @@
 {
   "email": "office@visionarytalks.com",
   "updated": "2026-12-11",
-  "audienceStats": [],
+  "audienceStats": [
+    {
+      "value": "100,000s",
+      "label": "Google search impressions every month",
+      "note": "Search Console, December 2026"
+    },
+    {
+      "value": "200+",
+      "label": "Published investigations, profiles and guides"
+    },
+    {
+      "value": "On request",
+      "label": "Full audience figures",
+      "note": "We send detailed numbers with the media kit"
+    }
+  ],
   "facts": [
-    ["COVERAGE", "Ownership, money, careers and leaders"],
-    ["AUDIENCE", "US-led readers arriving from Google search"],
-    ["FORMAT", "Source-linked investigations and interactive data"]
+    [
+      "COVERAGE",
+      "Ownership, money, careers and leaders"
+    ],
+    [
+      "AUDIENCE",
+      "US-led readers arriving from Google search"
+    ],
+    [
+      "FORMAT",
+      "Source-linked investigations and interactive data"
+    ],
+    [
+      "MEDIA KIT",
+      "Full audience figures sent on request"
+    ]
   ],
   "readers": [
     {
@@ -22,10 +50,26 @@
     }
   ],
   "beats": [
-    ["Who owns", "Ownership, investors and control of private and public companies.", "/category/ownership/"],
-    ["Business", "Valuations, revenue and how companies make money.", "/category/business/"],
-    ["Careers", "Employer pay, salary data and the jobs shaping the next economy.", "/category/careers/"],
-    ["Leaders", "Founders, executives and dated, sourced net worth estimates.", "/leaders/"]
+    [
+      "Who owns",
+      "Ownership, investors and control of private and public companies.",
+      "/category/ownership/"
+    ],
+    [
+      "Business",
+      "Valuations, revenue and how companies make money.",
+      "/category/business/"
+    ],
+    [
+      "Careers",
+      "Employer pay, salary data and the jobs shaping the next economy.",
+      "/category/careers/"
+    ],
+    [
+      "Leaders",
+      "Founders, executives and dated, sourced net worth estimates.",
+      "/leaders/"
+    ]
   ],
   "formats": [
     {
@@ -53,9 +97,21 @@
     "We review every campaign for fit with a business and finance audience and may decline any request."
   ],
   "steps": [
-    ["Tell us your goal", "Email the brand, the audience you want to reach, the format and your timing."],
-    ["Get availability and rates", "We reply with suitable placements, current rates and any editorial requirements."],
-    ["Agree the details", "We confirm the content, the price and the terms in writing before anything goes live."],
-    ["Go live, labeled", "Your placement is published with clear disclosure and the agreed links."]
+    [
+      "Tell us your goal",
+      "Email the brand, the audience you want to reach, the format and your timing."
+    ],
+    [
+      "Get availability and rates",
+      "We reply with suitable placements, current rates and any editorial requirements."
+    ],
+    [
+      "Agree the details",
+      "We confirm the content, the price and the terms in writing before anything goes live."
+    ],
+    [
+      "Go live, labeled",
+      "Your placement is published with clear disclosure and the agreed links."
+    ]
   ]
 }

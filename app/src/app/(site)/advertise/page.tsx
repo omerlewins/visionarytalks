@@ -133,8 +133,8 @@ export default function AdvertisePage() {
             for trust.
           </h2>
           <p className="vt-advertise-note">
-            Rates depend on format, placement and timing. Email us for current
-            availability and pricing.
+            Rates depend on format, placement and timing. Email us and we will
+            send the full media kit with audience figures and pricing.
           </p>
         </div>
         <ol className="vt-advertise-formats">
@@ -202,8 +202,8 @@ export default function AdvertisePage() {
             <em>your campaign.</em>
           </h2>
           <p>
-            Email us directly or use the form. We reply with availability, rates
-            and next steps.
+            Email us directly or use the form. We reply with the full media kit,
+            availability and rates.
           </p>
           <a className="vt-advertise-email" href={mailto}>
             {kit.email} ↗
