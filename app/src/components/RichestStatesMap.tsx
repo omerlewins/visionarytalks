@@ -73,7 +73,7 @@ export function RichestStatesMap() {
     setHovered(null);
   };
   const logMin = Math.log10(0.5);
-  const logMax = Math.log10(1000);
+  const logMax = Math.log10(2000);
   const pos = (b: number) => ((Math.log10(b) - logMin) / (logMax - logMin)) * 100;
   const women = rows.filter((r) => r.woman).length;
   const tech = rows.filter((r) => r.industry === "tech").length;

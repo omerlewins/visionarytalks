@@ -74,7 +74,7 @@ Alice Walton has been the richest woman in the world since Forbes first named he
 
 Walmart's share price drives her number. By the Forbes 400 in September 2026 she was at $118 billion, still comfortably ahead. The nearest challenger, Françoise Bettencourt Meyers, was at $103.5 billion on October 23, 2026, according to the [Forbes figure cited on her Wikipedia page](https://en.wikipedia.org/wiki/Fran%C3%A7oise_Bettencourt_Meyers). I could not open a live Forbes or Bloomberg figure for December, so I do not claim a gap for today.
 
-Bettencourt Meyers held the title for most of the decade before Walton. She inherited her family's L'Oréal stake, about 33% of the company, when her mother Liliane Bettencourt died in September 2017, and in December 2023 became the first woman worth more than $100 billion.
+Bettencourt Meyers was the world's richest woman for several years before Walton. She inherited her family's L'Oréal stake, about 33% of the company, when her mother Liliane Bettencourt died in September 2017, and in December 2023 became the first woman worth more than $100 billion.
 
 <div id="vt-rl-women-share"></div>
 
