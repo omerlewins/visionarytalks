@@ -463,6 +463,22 @@ const batches = {
       "Money",
     ),
   ],
+  // December 2026 sports pay series with interactive graphics.
+  "sports-pay-2026-12": async () => {
+    const dir = "growth/articles/2026-12-sports-pay/";
+    const pages = [
+      "wnba-salaries",
+      "nfl-minimum-salary",
+      "nfl-practice-squad-salary",
+      "nfl-kicker-salary",
+      "mlb-minimum-salary",
+      "average-mlb-salary",
+      "mls-salaries",
+    ];
+    return Promise.all(
+      pages.map((file) => markdownArticle(dir + file + ".md", "salary", "Money")),
+    );
+  },
   "nfl-owners-2026-12": async () => [
     await markdownArticle(
       "growth/articles/2026-12-nfl/nfl-owners.md",
