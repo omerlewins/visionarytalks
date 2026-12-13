@@ -370,3 +370,17 @@
     text-decoration: underline;
   }
 }
+.vt-advertise-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.vt-advertise-status {
+  margin: 0;
+  color: var(--ink, #111);
+}
+.vt-advertise-sent p {
+  margin: 6px 0 0;
+}
