@@ -27,6 +27,8 @@ const netWorthCovers = new Set([
   "mls-salaries",
   "military-pay-raise-2027",
   "federal-pay-raise-2027",
+  "nfl-referee-salary",
+  "highest-paid-nfl-coaches",
   "hal-steinbrenner-net-worth",
   "albrecht-family",
   "steinbrenner-family",

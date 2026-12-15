@@ -159,5 +159,37 @@
     { "key": "mlb", "name": "MLB", "min": 780000, "minNote": "League minimum, 2026", "top": 61900000, "topNote": "Juan Soto, 2026 salary (AP)", "cap": 352200000, "capNote": "No cap: highest payroll, Mets, 2026", "path": "/mlb-minimum-salary/" },
     { "key": "mls", "name": "MLS", "min": 88025, "minNote": "Reserve minimum, 2026 ($113,400 senior)", "top": 28333333, "topNote": "Lionel Messi, guaranteed compensation", "cap": 6425000, "capNote": "2026 salary budget (stars sit outside it)", "path": "/mls-salaries/" },
     { "key": "wnba", "name": "WNBA", "min": 270000, "minNote": "Rookie minimum, 2026", "top": 1400000, "topNote": "Supermax: Wilson, Collier, Mitchell", "cap": 7000000, "capNote": "2026 salary cap per team", "path": "/wnba-salaries/" }
-  ]
+  ],
+  "nflCoaches": [
+    ["Andy Reid", "Chiefs", 20000000, 2013, false],
+    ["John Harbaugh", "Giants", 20000000, 2026, true],
+    ["Sean Payton", "Broncos", 20000000, 2023, false],
+    ["Sean McVay", "Rams", 19000000, 2017, false],
+    ["Kyle Shanahan", "49ers", 19000000, 2017, false],
+    ["Jim Harbaugh", "Chargers", 16000000, 2024, false],
+    ["Matt LaFleur", "Packers", 15000000, 2019, false],
+    ["Kevin Stefanski", "Falcons", 15000000, 2026, true],
+    ["Nick Sirianni", "Eagles", 15000000, 2021, false],
+    ["Mike Vrabel", "Patriots", 14000000, 2025, false],
+    ["Ben Johnson", "Bears", 13000000, 2025, false],
+    ["Kevin O'Connell", "Vikings", 13000000, 2022, false],
+    ["Aaron Glenn", "Jets", 12000000, 2025, false],
+    ["Jesse Minter", "Ravens", 12000000, 2026, true],
+    ["Klint Kubiak", "Raiders", 12000000, 2026, true]
+  ],
+  "nflRefs": {
+    "history": [
+      { "key": "2011", "label": "2011", "sub": "Before the 2012 lockout deal", "value": 149000 },
+      { "key": "2013", "label": "2013", "sub": "2012 CBA, second season", "value": 173000 },
+      { "key": "2019", "label": "2019", "sub": "Final season of the 2012 CBA", "value": 205000 },
+      { "key": "2025", "label": "2025", "sub": "PFT: $350,000. ESPN: $385,000", "value": 350000, "high": 385000 }
+    ],
+    "ladder": [
+      { "key": "ref", "label": "Average NFL official", "sub": "2025, lower reported figure", "value": 350000 },
+      { "key": "rookie", "label": "Rookie minimum salary", "sub": "Player, 2026", "value": 885000 },
+      { "key": "vet", "label": "Veteran minimum salary", "sub": "Player with 7+ seasons, 2026", "value": 1300000 },
+      { "key": "coach", "label": "Highest-paid head coach", "sub": "Reid, John Harbaugh, Payton", "value": 20000000 },
+      { "key": "qb", "label": "Highest-paid player", "sub": "Mahomes, contract average", "value": 64000000 }
+    ]
+  }
 }

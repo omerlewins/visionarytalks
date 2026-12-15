@@ -2913,6 +2913,112 @@
   "caption": "Estimates, not audited figures."
  },
  {
+  "slug": "nfl-referee-salary",
+  "name": "NFL referee salary",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "NFL referee",
+   "salary 2026"
+  ],
+  "subtitle": [
+   "2025 average:",
+   "$350K to $385K.",
+   "New deal through 2032."
+  ],
+  "footer": "PFT, ESPN and CBS reporting, 2011-2026.",
+  "panelTitle": "Average official pay",
+  "panelNote": "Reported averages",
+  "bars": [
+   {
+    "label": "2011",
+    "sub": "Before 2012 lockout deal",
+    "value": 149000,
+    "display": "$149K"
+   },
+   {
+    "label": "2013",
+    "sub": "2012 deal",
+    "value": 173000,
+    "display": "$173K"
+   },
+   {
+    "label": "2019",
+    "sub": "End of 2012 deal",
+    "value": 205000,
+    "display": "$205K"
+   },
+   {
+    "label": "2025",
+    "sub": "Pro Football Talk",
+    "value": 350000,
+    "display": "$350K"
+   },
+   {
+    "label": "2025",
+    "sub": "ESPN",
+    "value": 385000,
+    "display": "$385K"
+   }
+  ],
+  "caption": "2026 raises not yet published."
+ },
+ {
+  "slug": "highest-paid-nfl-coaches",
+  "name": "Highest-paid NFL coaches",
+  "kicker": "Pay / Sports",
+  "headline": [
+   "Highest-paid",
+   "NFL coaches 2026"
+  ],
+  "subtitle": [
+   "Three at $20M a year.",
+   "Only 15 of 32",
+   "salaries reported."
+  ],
+  "footer": "Sportico via Front Office Sports, Nov 2026.",
+  "panelTitle": "Reported pay a year",
+  "panelNote": "Head coaches",
+  "bars": [
+   {
+    "label": "Andy Reid",
+    "sub": "Chiefs",
+    "value": 20000000,
+    "display": "$20M"
+   },
+   {
+    "label": "John Harbaugh",
+    "sub": "Giants",
+    "value": 20000000,
+    "display": "$20M"
+   },
+   {
+    "label": "Sean Payton",
+    "sub": "Broncos",
+    "value": 20000000,
+    "display": "$20M"
+   },
+   {
+    "label": "Sean McVay",
+    "sub": "Rams",
+    "value": 19000000,
+    "display": "$19M"
+   },
+   {
+    "label": "Kyle Shanahan",
+    "sub": "49ers",
+    "value": 19000000,
+    "display": "$19M"
+   },
+   {
+    "label": "Jim Harbaugh",
+    "sub": "Chargers",
+    "value": 16000000,
+    "display": "$16M"
+   }
+  ],
+  "caption": "Estimates; teams do not publish coach contracts."
+ },
+ {
   "slug": "military-pay-raise-2027",
   "name": "Military pay raise 2027",
   "kicker": "Pay / Government",
