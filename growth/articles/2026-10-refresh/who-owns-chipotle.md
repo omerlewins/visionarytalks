@@ -1,8 +1,8 @@
 ---
 title: "Who Owns Chipotle? Not McDonald's Since 2006 (Top Shareholders 2026)"
 slug: /who-owns-chipotle/
-metaDescription: "No, McDonald's does not own Chipotle. It sold its last shares in October 2006. Chipotle (NYSE: CMG) is owned by shareholders led by Vanguard and BlackRock, per June 30, 2026 filings."
-shortAnswer: "Chipotle Mexican Grill, Inc. is a public company (NYSE: CMG) owned by its shareholders. Its largest holders are Vanguard and BlackRock, each with about 10% to 11% in June 30, 2026 filings. McDonald's does not own it: it sold its last shares in October 2006. Scott Boatwright is CEO."
+metaDescription: "No, McDonald's does not own Chipotle. It sold its last shares in October 2006. Chipotle (NYSE: CMG) is owned by shareholders led by Vanguard (11.3%) and BlackRock (9.3%), per September 30, 2026 filings."
+shortAnswer: "Chipotle Mexican Grill, Inc. is a public company (NYSE: CMG) owned by its shareholders. Its largest holders are Vanguard, with about 11.3%, and BlackRock, with about 9.3%, in September 30, 2026 filings. McDonald's does not own it: it sold its last shares in October 2006. Scott Boatwright is CEO."
 targetKeyword: does mcdonald's own chipotle
 secondaryKeywords:
   - who owns chipotle
@@ -13,11 +13,47 @@ secondaryKeywords:
   - chipotle largest shareholders
   - what was the 2015 chipotle scandal
 byline: Daniel Mercer
-checked: 2026-10-25
+checked: 2026-12-15
 sources:
-  - title: "Chipotle Mexican Grill, Inc. Form 10-Q for the quarter ended June 30, 2026 (SEC EDGAR)"
-    url: https://www.sec.gov/Archives/edgar/data/1058090/000105809026000066/cmg-20260630.htm
-    date: "2026-07-31"
+  - title: "Chipotle Mexican Grill, Inc. Form 10-Q for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1058090/000105809026000104/cmg-20260930.htm
+    date: "2026-10-29"
+  - title: "Chipotle Mexican Grill, Inc. Form 8-K, third quarter 2026 results (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1058090/000105809026000103/cmg-20261028xex991.htm
+    date: "2026-10-28"
+  - title: "Chipotle Mexican Grill, Inc. Form 8-K, additional $1.3 billion share repurchase authorization (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1058090/000105809026000112/cmg-20261211.htm
+    date: "2026-12-14"
+  - title: "Vanguard Capital Management LLC Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/2100119/000210011926001711/
+    date: "2026-11-13"
+  - title: "Vanguard Portfolio Management LLC Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/2100121/000210012126001150/
+    date: "2026-11-13"
+  - title: "BlackRock, Inc. Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/
+    date: "2026-11-13"
+  - title: "JPMorgan Chase & Co. Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/19617/000001961726000404/
+    date: "2026-11-12"
+  - title: "State Street Corp. Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/93751/000009375126000747/
+    date: "2026-11-12"
+  - title: "FMR LLC Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/315066/000031506626002964/
+    date: "2026-11-10"
+  - title: "Capital International Investors Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1562230/000156223026000136/
+    date: "2026-11-12"
+  - title: "T. Rowe Price Associates Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/80255/000008025526000736/
+    date: "2026-11-16"
+  - title: "Geode Capital Management Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1214717/000121471726000012/
+    date: "2026-11-06"
+  - title: "Capital World Investors Form 13F-HR for the quarter ended September 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1422849/000142284926000169/
+    date: "2026-11-12"
   - title: "Chipotle Mexican Grill, Inc. 2026 Proxy Statement, Schedule 14A (SEC EDGAR)"
     url: https://www.sec.gov/Archives/edgar/data/1058090/000114036126017294/ny20063214x1_def14a.htm
     date: "2026-04-28"
@@ -33,12 +69,6 @@ sources:
   - title: "McDonald's Corporation Form 10-K for 2006 (SEC EDGAR)"
     url: https://www.sec.gov/Archives/edgar/data/63908/000119312507039707/d10k.htm
     date: "2007-02-26"
-  - title: "Chipotle Mexican Grill (CMG) institutional holdings, compiled from Form 13F filings (Nasdaq)"
-    url: https://www.nasdaq.com/market-activity/stocks/cmg/institutional-holdings
-    date: "accessed 2026-10-25"
-  - title: "Norges Bank Form 13F-HR for the quarter ended June 30, 2026 (SEC EDGAR)"
-    url: https://www.sec.gov/Archives/edgar/data/1374170/000137417026000069/
-    date: "2026-08-12"
   - title: "Chipotle Mexican Grill Agrees to Pay $25 Million Fine and Enter a Deferred Prosecution Agreement (US Department of Justice)"
     url: https://www.justice.gov/opa/pr/chipotle-mexican-grill-agrees-pay-25-million-fine-and-enter-deferred-prosecution-agreement
     date: "2020-04-21"
@@ -49,9 +79,9 @@ sources:
 
 # Who Owns Chipotle? Not McDonald's Since 2006 (Top Shareholders 2026)
 
-**By Daniel Mercer | Checked October 25, 2026**
+**By Daniel Mercer | Checked December 15, 2026**
 
-Chipotle Mexican Grill, Inc. is a public company (NYSE: CMG) owned by its shareholders. Its largest holders are Vanguard and BlackRock, each with about 10% to 11% in June 30, 2026 filings. McDonald's does not own it: it sold its last shares in October 2006. Scott Boatwright is CEO.
+Chipotle Mexican Grill, Inc. is a public company (NYSE: CMG) owned by its shareholders. Its largest holders are Vanguard, with about 11.3%, and BlackRock, with about 9.3%, in September 30, 2026 filings. McDonald's does not own it: it sold its last shares in October 2006. Scott Boatwright is CEO.
 
 ## Does McDonald's own Chipotle?
 
@@ -72,24 +102,40 @@ So the answer to "was Chipotle owned by McDonald's?" is yes, from 1998 to 2006. 
 
 ## Who are Chipotle's largest shareholders?
 
-Big index and fund managers. This table uses the institutional holdings compiled from Form 13F filings for June 30, 2026, the latest full quarter. Percentages are my calculation against the 1,265,418,000 shares Chipotle reported outstanding on July 24, 2026.
+Big index and fund managers. I opened the Form 13F filings each of the large holders made for September 30, 2026, the latest full quarter, and added up the Chipotle shares (CUSIP 169656105) in each one. Percentages are my calculation against the 1,264,975,000 shares Chipotle reported outstanding on October 26, 2026, in its third quarter 10-Q.
 
-| Rank | Shareholder | Shares held | Share of Chipotle | As of |
+| Rank | Shareholder | Shares held | Share of Chipotle | Change since June 30 |
 |---|---|---|---|---|
-| 1 | Vanguard (Vanguard Capital Management and Vanguard Portfolio Management) | 144,136,131 | 11.4% | June 30, 2026 |
-| 2 | BlackRock, Inc. | 129,925,735 | 10.3% | June 30, 2026 |
-| 3 | JPMorgan Chase & Co. | 66,168,691 | 5.2% | June 30, 2026 |
-| 4 | State Street Corp. | 55,667,783 | 4.4% | June 30, 2026 |
-| 5 | Capital World Investors | 45,806,251 | 3.6% | June 30, 2026 |
-| 6 | T. Rowe Price Associates | 38,691,847 | 3.1% | June 30, 2026 |
-| 7 | Geode Capital Management | 36,374,611 | 2.9% | June 30, 2026 |
-| 8 | FMR LLC (Fidelity) | 34,290,443 | 2.7% | June 30, 2026 |
-| 9 | Capital International Investors | 30,126,283 | 2.4% | June 30, 2026 |
-| 10 | Norges Bank (Norway's oil fund) | 25,846,578 | 2.0% | June 30, 2026 |
+| 1 | Vanguard (Vanguard Capital Management and Vanguard Portfolio Management) | 143,205,253 | 11.3% | Down 0.6% |
+| 2 | BlackRock, Inc. | 117,265,368 | 9.3% | Down 9.7% |
+| 3 | JPMorgan Chase & Co. | 68,829,244 | 5.4% | Up 4.0% |
+| 4 | State Street Corp. | 55,838,763 | 4.4% | Up 0.3% |
+| 5 | FMR LLC (Fidelity) | 52,059,601 | 4.1% | Up 51.8% |
+| 6 | Capital International Investors | 45,954,672 | 3.6% | Up 52.5% |
+| 7 | T. Rowe Price Associates | 38,766,842 | 3.1% | Up 0.2% |
+| 8 | Geode Capital Management | 36,282,496 | 2.9% | Down 0.3% |
+| 9 | Capital World Investors | 21,144,862 | 1.7% | Down 53.8% |
 
-I checked the Norges Bank line against its own 13F filed August 12, 2026, which lists exactly 25,846,578 Chipotle shares. Vanguard appears as two entities because it split up its reporting in January 2026; Chipotle's proxy statement explains the change.
+The June figures in the last column come from the version of this page I checked on October 25, 2026. Vanguard appears as two entities because it split up its 13F reporting in January 2026; Chipotle's proxy statement explains the change. I did not rebuild the full list below these nine, so the table shows the biggest managers, not a complete register.
 
-Chipotle's own proxy, which counts shares at April 15, 2026, named only two holders above 5%: Vanguard with 11.25% and Capital World Investors with 7.92%, both based on filings for December 31, 2025. Capital World cut its holding by about 43% in the second quarter, which is why it is lower in the June table.
+Two moves stand out. Fidelity bought about 17.8 million shares in the quarter and moved from eighth to fifth. Capital World Investors kept selling: after cutting its stake by about 43% in the second quarter, it cut it again by more than half in the third. Its sister firm Capital International Investors bought about 15.8 million shares in the same quarter, so the Capital Group total fell much less than the Capital World line alone suggests.
+
+Chipotle's own proxy, which counts shares at April 15, 2026, named only two holders above 5%: Vanguard with 11.25% and Capital World Investors with 7.92%, both based on filings for December 31, 2025.
+
+### The quiet owner: Chipotle buying back its own shares
+
+Every remaining shareholder owns a slightly bigger piece of Chipotle each quarter, without buying anything. The company is shrinking its share count:
+
+| Measure | Figure | Source |
+|---|---|---|
+| Shares issued, December 31, 2025 | 1,304,360,000 | Q3 2026 10-Q |
+| Shares issued, September 30, 2026 | 1,264,970,000 | Q3 2026 10-Q |
+| Buybacks, first nine months of 2026 | About $1.44 billion | Q3 2026 10-Q |
+| Average price paid in the third quarter | $34.05 a share | Q3 2026 10-Q |
+| Bought back in 2026 through December 11 | About $2.1 billion | 8-K, December 14, 2026 |
+| New authorization added December 11, 2026 | $1.3 billion (about $2.2 billion now available) | 8-K, December 14, 2026 |
+
+That is about 39.4 million fewer shares in nine months, a 3.0% cut. A holder who did nothing in 2026 saw its stake rise by roughly 3% in relative terms. It is also why Vanguard's percentage held steady at 11.3% even though its share count dipped.
 
 Directors and executive officers as a group owned 0.45% at April 15, 2026. No founder or family controls the company.
 
@@ -99,9 +145,11 @@ The board, elected every year by shareholders. At the June 11, 2026 annual meeti
 
 Scott Boatwright runs the company day to day. He has been CEO since November 2024, after serving as interim CEO from August 2024, when Brian Niccol left for Starbucks. He joined Chipotle in 2017 from Arby's.
 
+In the third quarter of 2026, his first full year in the job, revenue rose 9.6% to $3.3 billion and comparable restaurant sales rose 2.1%, Chipotle reported on October 28, 2026. Operating margin fell to 13.7% from 15.9%.
+
 ## Is Chipotle franchised?
 
-No, not in the US. Chipotle owned and ran 4,186 restaurants on June 30, 2026: 4,074 in the US and 112 abroad. It also had 15 partner-operated restaurants outside the US, run by third parties under license or franchise agreements, according to its second quarter 10-Q. You cannot buy a Chipotle franchise in the US.
+No, not in the US. Chipotle owned and ran 4,267 restaurants on September 30, 2026: 4,146 in the US and 121 abroad. It also had 20 partner-operated restaurants outside the US, in markets including the Middle East, South Korea and Mexico, run by third parties that Chipotle does not control, according to its third quarter 10-Q. You cannot buy a Chipotle franchise in the US.
 
 ## What was the 2015 Chipotle scandal?
 
