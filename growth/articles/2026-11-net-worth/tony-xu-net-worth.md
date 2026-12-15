@@ -1,9 +1,9 @@
 ---
-title: "Tony Xu Net Worth 2026: DoorDash's Founder, His Shares and the Instacart Deal"
-seoTitle: "Tony Xu Net Worth 2026: DoorDash Stake, Pay and Timeline"
+title: "Tony Xu Net Worth 2026: $1.6 Billion, and a $1.9 Billion DoorDash Stake"
+seoTitle: "Tony Xu Net Worth 2026: $1.6 Billion (DoorDash Stake)"
 slug: /tony-xu-net-worth/
-metaDescription: "Forbes put Tony Xu's net worth at $1.6 billion on Nov. 17, 2026. His 11.1 million DoorDash Class B shares were worth about $1.9 billion at the Nov. 13 close, and he directs 54% of the votes with his cofounders."
-shortAnswer: "Forbes estimated Tony Xu's net worth at $1.6 billion on November 17, 2026. DoorDash's 2026 proxy credits him with 11,099,103 Class B shares and 1,583 Class A shares, worth about $1.9 billion at the $171.51 close on November 13, 2026. Each Class B share carries 20 votes, and through a voting agreement with cofounders Andy Fang and Stanley Tang he controls how 54% of DoorDash's votes are cast. Two weeks before these figures, DoorDash agreed to buy Instacart for about $17 billion."
+metaDescription: "Tony Xu's net worth is $1.6 billion, Forbes said on Dec. 15, 2026. His 11.1 million DoorDash Class B shares were worth about $1.9 billion at the Dec. 14 close, and he directs 54% of the votes with his cofounders."
+shortAnswer: "Tony Xu's net worth is $1.6 billion, according to Forbes' real-time estimate on December 15, 2026, unchanged from November 17. DoorDash's 2026 proxy credits him with 11,099,103 Class B shares and 1,583 Class A shares, worth about $1.9 billion at the $172.40 close on December 14, 2026. Each Class B share carries 20 votes, and through a voting agreement with cofounders Andy Fang and Stanley Tang he controls how 54% of DoorDash's votes are cast. On October 29, 2026, DoorDash agreed to buy Instacart for about $17 billion."
 targetKeyword: tony xu net worth
 secondaryKeywords:
   - doordash ceo net worth
@@ -13,11 +13,11 @@ secondaryKeywords:
   - doordash founders
   - doordash instacart deal
 byline: Daniel Mercer
-checked: 2026-11-17
+checked: 2026-12-15
 sources:
   - title: "Tony Xu, Forbes real-time profile"
     url: https://www.forbes.com/profile/tony-xu/
-    date: "2026-11-17"
+    date: "2026-12-15"
   - title: "DoorDash 2026 Proxy Statement, Form DEF 14A (SEC EDGAR)"
     url: https://www.sec.gov/Archives/edgar/data/1792789/000179278926000018/dash-20260420.htm
     date: "2026-04-20"
@@ -39,27 +39,44 @@ sources:
   - title: "What is behind the move in DoorDash stock? (Trefis)"
     url: https://www.trefis.com/stock/dash/articles/622228/what-is-behind-the-move-in-doordash-stock/2026-11-03
     date: "2026-11-03"
+  - title: "DASH price history (Yahoo Finance)"
+    url: https://finance.yahoo.com/quote/DASH/history/
+    date: "2026-12-14"
+  - title: "Tony Xu Form 4 filings (SEC EDGAR)"
+    url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001832617&type=4&dateb=&owner=include&count=40
+    date: "accessed 2026-12-15"
   - title: "Tony Xu (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Tony_Xu
-    date: "accessed 2026-11-17"
+    date: "accessed 2026-12-15"
 ---
 
-# Tony Xu Net Worth 2026: DoorDash's Founder, His Shares and the Instacart Deal
+# Tony Xu Net Worth 2026: $1.6 Billion, and a $1.9 Billion DoorDash Stake
 
-**By Daniel Mercer | Checked November 17, 2026**
+**By Daniel Mercer | Checked December 15, 2026**
 
-Forbes estimated Tony Xu's net worth at $1.6 billion on November 17, 2026. DoorDash's 2026 proxy credits him with 11,099,103 Class B shares and 1,583 Class A shares, worth about $1.9 billion at the $171.51 close on November 13, 2026. Each Class B share carries 20 votes, and through a voting agreement with cofounders Andy Fang and Stanley Tang he controls how 54% of DoorDash's votes are cast. Two weeks before these figures, DoorDash agreed to buy Instacart for about $17 billion.
+Tony Xu's net worth is $1.6 billion, according to Forbes' real-time estimate on December 15, 2026, unchanged from November 17. DoorDash's 2026 proxy credits him with 11,099,103 Class B shares and 1,583 Class A shares, worth about $1.9 billion at the $172.40 close on December 14, 2026. Each Class B share carries 20 votes, and through a voting agreement with cofounders Andy Fang and Stanley Tang he controls how 54% of DoorDash's votes are cast. On October 29, 2026, DoorDash agreed to buy Instacart for about $17 billion.
 
 Xu came to the US from China at age five, and his mother worked as a server in a Chinese restaurant, according to Forbes. Here is what he owns now, how his control works, what he is paid, and how his fortune has tracked DoorDash's stock.
+
+## Tony Xu net worth by date
+
+Two numbers get quoted for Xu, and they measure different things. Forbes publishes a net worth that discounts his stake; my figure is simply his DoorDash shares at the closing price. His last Form 4, filed September 8, 2026, moved 31,428 Class B shares into an indirect holding and did not change his total, and I found none since.
+
+| Date | Forbes net worth | DoorDash price | His shares at that price | Source |
+|---|---|---|---|---|
+| Dec. 2020 | | $102 (IPO) | About $1.13 billion | Our math |
+| Nov. 3, 2025 | | $242.05 | About $2.69 billion | Our math |
+| Nov. 17, 2026 | $1.6 billion | $171.51 (Nov. 13) | About $1.90 billion | Forbes; our math |
+| Dec. 15, 2026 | $1.6 billion (world No. 2,456) | $172.40 (Dec. 14) | About $1.91 billion | Forbes; our math |
 
 ## Tony Xu at a glance
 
 | Item | Figure | Date | Source |
 |---|---|---|---|
-| Net worth | $1.6 billion | Nov. 17, 2026 | Forbes real-time |
-| World rank | No. 2,477 | Nov. 17, 2026 | Forbes |
+| Net worth | $1.6 billion | Dec. 15, 2026 | Forbes real-time |
+| World rank | No. 2,456 | Dec. 15, 2026 | Forbes |
 | DoorDash shares | 11,099,103 Class B + 1,583 Class A | March 1, 2026 | 2026 proxy |
-| Value of those shares | About $1.9 billion | At $171.51, Nov. 13, 2026 | Our math |
+| Value of those shares | About $1.9 billion | At $172.40, Dec. 14, 2026 | Our math |
 | His own voting power | 24.0% | March 1, 2026 | 2026 proxy |
 | Votes he directs with cofounders' shares | 54% | March 31, 2026 | 10-Q |
 | Role | Cofounder, CEO and chair | 2026 | Proxy |
@@ -89,6 +106,7 @@ So Xu owns about 2.5% of DoorDash's shares but controls how more than half of th
 | $146.60 | Low, March 27, 2026 | About $1.63 billion |
 | $179.90 | Close, Nov. 6, 2026 | About $2.00 billion |
 | $171.51 | Close, Nov. 13, 2026 | About $1.90 billion |
+| $172.40 | Close, Dec. 14, 2026 | About $1.91 billion |
 
 Forbes' $1.6 billion is about $300 million below the market value of his Class B stake. Forbes typically discounts large, concentrated stakes and may count a lower share figure; it does not publish its math. Either way, his fortune moves about $11 million for every $1 move in DoorDash's stock.
 
@@ -124,6 +142,7 @@ Because only a quarter of the price is paid in stock, the deal will not dilute X
 | Oct. 29, 2026 | DoorDash agrees to buy Instacart | About $17 billion | DoorDash 8-K |
 | Nov. 13, 2026 | DoorDash closes at $171.51 | Stake about $1.9 billion | YCharts; our math |
 | Nov. 17, 2026 | Forbes estimate | $1.6 billion | Forbes |
+| Dec. 15, 2026 | Forbes estimate, unchanged | $1.6 billion | Forbes |
 
 ## Who is Tony Xu?
 
@@ -135,7 +154,7 @@ At Stanford in 2013, he and classmates Andy Fang, Stanley Tang and Evan Moore bu
 
 ### What is Tony Xu's net worth?
 
-$1.6 billion, according to Forbes on November 17, 2026. His DoorDash Class B shares were worth about $1.9 billion at the November 13 close.
+$1.6 billion, according to Forbes on December 15, 2026. His DoorDash Class B shares were worth about $1.9 billion at the December 14 close.
 
 ### How much of DoorDash does Tony Xu own?
 

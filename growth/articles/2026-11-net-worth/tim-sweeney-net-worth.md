@@ -1,9 +1,9 @@
 ---
-title: "Tim Sweeney Net Worth 2026: Epic Games' Founder, a Shrinking Valuation and 50,000 Acres of Forest"
-seoTitle: "Tim Sweeney Net Worth 2026: Epic Games Stake, Fortnite, Land"
+title: "Tim Sweeney Net Worth 2026: $4.2 Billion, Down From $7.6 Billion as Epic Games Shrank"
+seoTitle: "Tim Sweeney Net Worth 2026: $4.2 Billion (Epic Games Stake)"
 slug: /tim-sweeney-net-worth/
-metaDescription: "Tim Sweeney controls Epic Games, valued at $22.5 billion when Disney invested $1.5 billion in February 2024, down from about $32 billion in 2022. Forbes put him at $7.6 billion in 2022; we estimate $4 billion to $6 billion."
-shortAnswer: "Tim Sweeney's wealth is almost all his stake in Epic Games, which is private and has never disclosed how much of it he owns. Forbes put his net worth at $7.6 billion in May 2022, when Epic was valued at about $32 billion. Disney's $1.5 billion investment in February 2024 valued Epic at $22.5 billion, The Information reported, and Epic laid off more than 1,000 people in March 2026 as Fortnite engagement fell. Scaling Forbes' 2022 figure to the lower valuation gives about $5.4 billion, so a fair range is $4 billion to $6 billion, plus about 50,000 acres of North Carolina forest he has bought for conservation."
+metaDescription: "Forbes puts Tim Sweeney's net worth at $4.2 billion (Dec. 15, 2026), down from $7.6 billion in 2022. Epic Games was valued at $22.5 billion in 2024, down from $32 billion; we estimate $4 billion to $6 billion."
+shortAnswer: "Tim Sweeney's net worth is $4.2 billion, according to Forbes' real-time estimate on December 15, 2026, down from the $7.6 billion Forbes gave him in May 2022, when Epic was valued at about $32 billion. Almost all of it is his stake in Epic Games, which is private and has never disclosed how much of it he owns. Disney's $1.5 billion investment in February 2024 valued Epic at $22.5 billion, The Information reported, and Epic laid off more than 1,000 people in March 2026 as Fortnite engagement fell. Scaling Forbes' 2022 figure to the lower valuation gives about $5.4 billion, so my range is $4 billion to $6 billion, with Forbes now at the bottom of it, plus about 50,000 acres of North Carolina forest he has bought for conservation."
 targetKeyword: tim sweeney net worth
 secondaryKeywords:
   - epic games ceo
@@ -12,14 +12,17 @@ secondaryKeywords:
   - who owns epic games
   - tim sweeney age
 byline: Daniel Mercer
-checked: 2026-11-24
+checked: 2026-12-15
 sources:
+  - title: "Tim Sweeney, Forbes real-time profile"
+    url: https://www.forbes.com/profile/tim-sweeney/
+    date: "2026-12-15"
   - title: "Tim Sweeney (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Tim_Sweeney_(game_developer)
-    date: "accessed 2026-11-24"
+    date: "accessed 2026-12-15"
   - title: "Epic Games (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Epic_Games
-    date: "accessed 2026-11-24"
+    date: "accessed 2026-12-15"
   - title: "Disney to take $1.5 billion stake in Epic Games, work with Fortnite maker on new content (CNBC)"
     url: https://www.cnbc.com/2024/02/07/disney-to-take-1point5-billion-stake-in-epic-games-maker-of-fortnite.html
     date: "2024-02-07"
@@ -28,13 +31,27 @@ sources:
     date: "2024-02-08"
 ---
 
-# Tim Sweeney Net Worth 2026: Epic Games' Founder, a Shrinking Valuation and 50,000 Acres of Forest
+# Tim Sweeney Net Worth 2026: $4.2 Billion, Down From $7.6 Billion as Epic Games Shrank
 
-**By Daniel Mercer | Checked November 24, 2026**
+**By Daniel Mercer | Checked December 15, 2026**
 
-Tim Sweeney's wealth is almost all his stake in Epic Games, which is private and has never disclosed how much of it he owns. Forbes put his net worth at $7.6 billion in May 2022, when Epic was valued at about $32 billion, according to Wikipedia. Disney's $1.5 billion investment in February 2024 valued Epic at $22.5 billion, The Information reported, and Epic laid off more than 1,000 people in March 2026 as Fortnite engagement fell.
+Tim Sweeney's net worth is $4.2 billion, according to Forbes' real-time estimate on December 15, 2026, which ranks him No. 1,002 in the world. That is down from the $7.6 billion Forbes gave him in May 2022, when Epic was valued at about $32 billion, according to Wikipedia. Almost all of it is his stake in Epic Games, which is private and has never disclosed how much of it he owns. Disney's $1.5 billion investment in February 2024 valued Epic at $22.5 billion, The Information reported, and Epic laid off more than 1,000 people in March 2026 as Fortnite engagement fell.
 
-Scaling Forbes' 2022 figure to the lower valuation gives about $5.4 billion, so a fair range is $4 billion to $6 billion. He has also bought about 50,000 acres of North Carolina forest, much of it to protect, and given thousands of acres away.
+Scaling Forbes' 2022 figure to the lower valuation gives about $5.4 billion, so my range is $4 billion to $6 billion, with Forbes' current figure near the bottom. He has also bought about 50,000 acres of North Carolina forest, much of it to protect, and given thousands of acres away.
+
+## Tim Sweeney net worth by date
+
+Every published figure for Sweeney is an estimate, because Epic files no public accounts and he has never disclosed his stake. They line up with Epic's funding rounds.
+
+| Estimate | Who | Date | Epic valuation at the time |
+|---|---|---|---|
+| $9.6 billion | Bloomberg | Undated (as cited by Wikipedia) | |
+| $7.6 billion | Forbes | May 2022 | About $32 billion (Apr. 2022) |
+| About $5.4 billion | Our math: Forbes 2022 scaled to Epic's 2024 value | Feb. 2024 basis | $22.5 billion (Disney investment) |
+| $4.2 billion | Forbes real-time (world No. 1,002) | Dec. 15, 2026 | No new round reported |
+| **$4 billion to $6 billion** | **Visionary Talks** | **Dec. 15, 2026** | |
+
+Forbes' current figure is about 45% below its 2022 number, a bigger cut than the 30% drop from Epic's 2022 valuation to its 2024 one. Forbes does not publish its math, but the extra discount is consistent with the March 2026 layoffs that followed Fortnite's decline.
 
 ## Tim Sweeney at a glance
 
@@ -44,7 +61,8 @@ Scaling Forbes' 2022 figure to the lower valuation gives about $5.4 billion, so 
 | His stake in Epic | Not disclosed | | |
 | Epic's latest reported valuation | $22.5 billion | Feb. 2024 | The Information |
 | Epic's peak valuation | About $32 billion | Apr. 2022 | Wikipedia |
-| Forbes estimate | $7.6 billion | May 2022 | Wikipedia, citing Forbes |
+| Forbes estimate | $4.2 billion | Dec. 15, 2026 | Forbes real-time |
+| Earlier Forbes estimate | $7.6 billion | May 2022 | Wikipedia, citing Forbes |
 | Bloomberg estimate | $9.6 billion | Undated | Wikipedia, citing Bloomberg |
 | Tencent's stake | About 40% | 2012 | Wikipedia |
 | Land bought in North Carolina | About 50,000 acres | Nov. 2025 | Wikipedia |
@@ -88,7 +106,7 @@ Land under conservation easements is worth less on paper, and he has given much 
 No filing shows it. What the public record supports:
 
 1. **A controlling stake in Epic Games**, size undisclosed. Each 10% of Epic was worth about $2.25 billion at the $22.5 billion valuation set in February 2024.
-2. **Forbes' last widely cited figure**, $7.6 billion in May 2022, when Epic was valued at about $32 billion. Scaled to $22.5 billion, it becomes about $5.4 billion.
+2. **Forbes' figures**: $7.6 billion in May 2022, when Epic was valued at about $32 billion, and $4.2 billion on December 15, 2026. Scaling the 2022 figure to Epic's $22.5 billion valuation gives about $5.4 billion.
 3. **About 50,000 acres of North Carolina land**, much of it protected or promised to conservation groups.
 4. **Pay from Epic**, which is not public.
 
@@ -112,6 +130,7 @@ A fair range is $4 billion to $6 billion. The top end assumes Epic is still wort
 | Dec. 2023 | Jury rules for Epic against Google | | Wikipedia |
 | Feb. 2024 | Disney invests $1.5 billion | $22.5 billion valuation | CNBC; The Information |
 | Mar. 2026 | More than 1,000 layoffs; Google settlement | Over $500 million in savings | Wikipedia |
+| Dec. 15, 2026 | Forbes real-time estimate | $4.2 billion | Forbes |
 
 ## Who is Tim Sweeney?
 
@@ -123,7 +142,7 @@ He wrote the Unreal Engine, which became one of the most widely used game engine
 
 ### What is Tim Sweeney's net worth?
 
-About $4 billion to $6 billion by our estimate. Forbes put him at $7.6 billion in May 2022, but Epic's valuation has fallen from about $32 billion then to $22.5 billion in February 2024.
+$4.2 billion, according to Forbes on December 15, 2026; my own range is $4 billion to $6 billion. Forbes put him at $7.6 billion in May 2022, but Epic's valuation has fallen from about $32 billion then to $22.5 billion in February 2024.
 
 ### How much of Epic Games does Tim Sweeney own?
 
