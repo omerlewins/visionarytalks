@@ -111,6 +111,8 @@ Every salary figure on this page comes from the minimum salary table in Article 
 - [NFL practice squad salary](/nfl-practice-squad-salary/)
 - [NFL kicker salary](/nfl-kicker-salary/)
 - [NFL owners ranked by net worth](/nfl-owners/)
+- [Highest-paid NFL coaches](/highest-paid-nfl-coaches/)
+- [NFL referee salary](/nfl-referee-salary/)
 - [MLB minimum salary](/mlb-minimum-salary/)
 - [WNBA salaries](/wnba-salaries/)
 

@@ -7,7 +7,8 @@ import "@/styles/sports-pay-graphics.css";
 // Interactive graphics for the December 2026 sports pay pages
 // (/wnba-salaries/, /nfl-minimum-salary/, /nfl-practice-squad-salary/,
 // /nfl-kicker-salary/, /mlb-minimum-salary/, /average-mlb-salary/,
-// /mls-salaries/). Article HTML places each with <div id="vt-sp-KIND"></div>;
+// /mls-salaries/, and from Dec 15 /nfl-referee-salary/ and
+// /highest-paid-nfl-coaches/). Article HTML places each with <div id="vt-sp-KIND"></div>;
 // the marker pattern lives in LegacyContent, a server component (a value
 // exported from this client module would reach it only as a reference).
 // Every figure is in sports-pay.json with its source named on the page.
@@ -638,6 +639,106 @@ function Kickers() {
   );
 }
 
+/* NFL: the 15 head coaches with a reported salary */
+function Coaches() {
+  const [show, setShow] = useState<"all" | "new">("all");
+  const cs = data.nflCoaches as [string, string, number, number, boolean][];
+  const rows = cs.filter((c) => show === "all" || c[4]);
+  return (
+    <Frame
+      id="nfl-coaches"
+      eyebrow="HEAD COACHES"
+      title="The highest-paid NFL head coaches in 2026"
+      intro="Reported total pay a year. Teams do not publish coaching contracts, so only 15 of the 32 coaches have a reported figure. Gold bars are coaches hired in the January 2026 cycle."
+      source="Source: Sportico figures as published by Front Office Sports, updated November 3, 2026. John Harbaugh's deal: ESPN, January 2026."
+    >
+      <Toggle
+        label="Show"
+        value={show}
+        options={[
+          ["all", "All 15"],
+          ["new", "Hired in 2026"],
+        ]}
+        onChange={setShow}
+      />
+      <Bars
+        max={20000000}
+        rows={rows.map(([name, team, pay, since, isNew]) => ({
+          key: name,
+          label: name,
+          sub: `${team}, since ${since}`,
+          value: pay,
+          display: short(pay),
+          color: isNew ? ACCENT : leagueColor.nfl,
+        }))}
+      />
+    </Frame>
+  );
+}
+
+/* NFL officials: pay over time, and against players and coaches */
+function Refs({ start = "history" }: { start?: "history" | "ladder" }) {
+  const [view, setView] = useState<"history" | "ladder">(start);
+  const r = data.nflRefs;
+  return (
+    <Frame
+      id={`nfl-refs-${start}`}
+      eyebrow={view === "history" ? "OFFICIALS' PAY" : "PAY LADDER"}
+      title={
+        view === "history"
+          ? "Average NFL official pay, 2011 to 2025"
+          : "An NFL official vs the players and coaches on the field"
+      }
+      intro={
+        view === "history"
+          ? "Average pay for the league's game officials. The 2025 bar shows the lower reported figure; the lighter bar behind it is ESPN's higher one. The 2026 deal's raises have not been published."
+          : "Same scale for everyone. The average official earns less than half of a rookie's minimum salary."
+      }
+      source={
+        view === "history"
+          ? "Sources: ESPN reporting on the 2012 agreement and CBS News (2011, 2013, 2019); Pro Football Talk, March 28, 2026, and ESPN, March 30, 2026 (2025)."
+          : "Sources: Pro Football Talk (officials, 2025); NFL CBA Article 26 (minimums); Sportico via Front Office Sports (coaches); Over the Cap (Mahomes)."
+      }
+    >
+      <Toggle
+        label="View"
+        value={view}
+        options={[
+          ["history", "Over time"],
+          ["ladder", "Vs players and coaches"],
+        ]}
+        onChange={setView}
+      />
+      {view === "history" ? (
+        <Bars
+          max={400000}
+          rows={r.history.map((h) => ({
+            key: h.key,
+            label: h.label,
+            sub: h.sub,
+            value: h.value,
+            ghost: "high" in h ? h.high : undefined,
+            ghostLabel: "high" in h ? `ESPN: ${usd(h.high as number)}` : undefined,
+            display: "high" in h ? `${short(h.value)}-${short(h.high as number)}` : short(h.value),
+            color: leagueColor.nfl,
+          }))}
+        />
+      ) : (
+        <Bars
+          rows={r.ladder.map((l) => ({
+            key: l.key,
+            label: l.label,
+            sub: l.sub,
+            value: l.value,
+            display: short(l.value),
+            color: l.key === "ref" ? ACCENT : leagueColor.nfl,
+          }))}
+        />
+      )}
+    </Frame>
+  );
+}
+
 /* MLB: minimum and average salary since 1967 */
 function MlbHistory({ focus }: { focus: "min" | "avg" }) {
   const m = data.mlb;
@@ -811,6 +912,12 @@ export function SportsPayGraphic({ kind }: { kind: string }) {
       return <PracticeSquad />;
     case "nfl-kickers":
       return <Kickers />;
+    case "nfl-coaches":
+      return <Coaches />;
+    case "nfl-refs":
+      return <Refs />;
+    case "nfl-ladder":
+      return <Refs start="ladder" />;
     case "mlb-min":
       return <MlbHistory focus="min" />;
     case "mlb-avg":

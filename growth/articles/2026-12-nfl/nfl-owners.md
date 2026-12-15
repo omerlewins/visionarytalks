@@ -215,6 +215,8 @@ In late November 2026, after Aaron Rodgers asked for his release and was waived,
 
 **Who owns the Seahawks now?** The Khosla family. Neeru Khosla is the controlling owner after the family's $9.612 billion purchase from Paul Allen's estate was approved in August 2026.
 
+**How much do NFL owners pay their head coaches?** Up to about $20 million a year. Andy Reid (Chiefs), John Harbaugh (Giants) and Sean Payton (Broncos) are the highest-paid, per Sportico; see the [highest-paid NFL coaches](/highest-paid-nfl-coaches/). Game officials are paid by the league office rather than by individual teams: about $350,000 to $385,000 on average in 2025, see [NFL referee salary](/nfl-referee-salary/).
+
 **Can you buy stock in an NFL team?** No. Apart from symbolic Packers shares, NFL teams are private, and the league bars publicly traded ownership.
 
 ## How I checked this
@@ -223,6 +225,8 @@ I took team values, revenue and operating income from Forbes' 2026 NFL valuation
 
 ## Related reading
 
+- [Highest-paid NFL coaches in 2026](/highest-paid-nfl-coaches/)
+- [NFL referee salary in 2026](/nfl-referee-salary/)
 - [Who owns the Dallas Cowboys?](/who-owns-the-dallas-cowboys/)
 - [Who owns the Chicago Bears?](/who-owns-the-chicago-bears/)
 - [Who owns the Knicks?](/who-owns-the-knicks/)

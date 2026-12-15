@@ -497,6 +497,38 @@ const batches = {
         ),
     );
   },
+  // December 2026 NFL pay: referee salary and highest-paid coaches pages,
+  // with links added to /nfl-owners/ and /nfl-minimum-salary/, which keep
+  // their original job keys and go first so a key mismatch stops the batch
+  // before anything is written.
+  "nfl-pay-2026-12": async () => [
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-12-nfl/nfl-owners.md",
+        "ownership",
+        "Ownership",
+      )),
+      jobBatch: "nfl-owners-2026-12",
+    },
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-12-sports-pay/nfl-minimum-salary.md",
+        "salary",
+        "Money",
+      )),
+      jobBatch: "sports-pay-2026-12",
+    },
+    await markdownArticle(
+      "growth/articles/2026-12-nfl-pay/nfl-referee-salary.md",
+      "salary",
+      "Money",
+    ),
+    await markdownArticle(
+      "growth/articles/2026-12-nfl-pay/highest-paid-nfl-coaches.md",
+      "salary",
+      "Money",
+    ),
+  ],
   "nfl-owners-2026-12": async () => [
     await markdownArticle(
       "growth/articles/2026-12-nfl/nfl-owners.md",

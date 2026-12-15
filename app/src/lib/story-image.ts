@@ -25,6 +25,8 @@ const netWorthCovers = new Set([
   "mlb-minimum-salary",
   "average-mlb-salary",
   "mls-salaries",
+  "nfl-referee-salary",
+  "highest-paid-nfl-coaches",
   "hal-steinbrenner-net-worth",
   "albrecht-family",
   "steinbrenner-family",
