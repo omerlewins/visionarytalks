@@ -24,7 +24,7 @@ const leagueColor: Record<string, string> = {
 const ACCENT = "#f2b544";
 const MUTED_BAR = "#5d6b82";
 
-const usd = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
+export const usd = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 const short = (n: number) =>
   n >= 1e9
     ? `$${+(n / 1e9).toFixed(2)}B`
@@ -49,7 +49,7 @@ function useWidth(initial = 720) {
   return { ref, width };
 }
 
-function Frame({
+export function Frame({
   id,
   eyebrow,
   title,
@@ -79,7 +79,7 @@ function Frame({
   );
 }
 
-function Toggle<T extends string>({
+export function Toggle<T extends string>({
   label,
   value,
   options,
@@ -119,7 +119,7 @@ type Row = {
 };
 
 // Horizontal bars: value labels in text ink, color carries identity only.
-function Bars({
+export function Bars({
   rows,
   max,
   marker,

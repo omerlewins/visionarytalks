@@ -1,9 +1,9 @@
 ---
-title: "Sanjay Mehrotra Net Worth 2026: Micron's AI Memory Boom Made Its CEO a Paper Billionaire, Briefly"
-seoTitle: "Sanjay Mehrotra Net Worth 2026: Micron CEO Stock and Pay"
+title: "Sanjay Mehrotra Net Worth 2026: About $1 Billion From Micron's AI Memory Boom"
+seoTitle: "Sanjay Mehrotra Net Worth 2026: $1.0 Billion to $1.3 Billion"
 slug: /sanjay-mehrotra-net-worth/
-metaDescription: "Sanjay Mehrotra's Micron shares and earned units were worth about $879 million on Nov. 23, 2026, down from about $1.2 billion in October. He sold about $182 million of Micron stock in 2026."
-shortAnswer: "Sanjay Mehrotra's visible wealth is about $1.2 billion. His October 15, 2026 Form 4 shows 962,221 Micron shares, held directly and in family trusts, plus 279,401 performance units already earned but not yet vested. At the $707.70 close on November 23, 2026 they were worth about $879 million, down from about $1.23 billion at the $989.04 price on October 13. He has also sold about $306 million of Micron stock (gross) since 2022, $182 million of it in 2026."
+metaDescription: "Sanjay Mehrotra is worth $1.0 billion to $1.3 billion by our count. His Micron shares and earned units were worth about $918 million on Dec. 14, 2026, and Micron paid him $39.7 million for fiscal 2026."
+shortAnswer: "Sanjay Mehrotra's net worth is about $1.0 billion to $1.3 billion. His October 15, 2026 Form 4 shows 962,221 Micron shares, held directly and in family trusts, plus 279,401 performance units already earned but not yet vested. At the $739.65 close on December 14, 2026 they were worth about $918 million, down from about $1.23 billion at the $989.04 price on October 13. He has also sold about $306 million of Micron stock (gross) since 2022, $182 million of it in 2026, and Micron's fiscal 2026 proxy shows total pay of $39.7 million."
 targetKeyword: sanjay mehrotra net worth
 secondaryKeywords:
   - sanjay mehrotra salary
@@ -12,8 +12,11 @@ secondaryKeywords:
   - sanjay mehrotra sandisk
   - micron ceo
 byline: Daniel Mercer
-checked: 2026-11-24
+checked: 2026-12-15
 sources:
+  - title: "Micron 2026 Proxy Statement, Form DEF 14A (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm
+    date: "2026-11-24"
   - title: "Micron 2025 Proxy Statement, Form DEF 14A (SEC EDGAR)"
     url: https://www.sec.gov/Archives/edgar/data/723125/000072312525000038/mu-20251125.htm
     date: "2025-11-25"
@@ -25,16 +28,28 @@ sources:
     date: "2019-2026"
   - title: "MU price history (Yahoo Finance)"
     url: https://finance.yahoo.com/quote/MU/history/
-    date: "2026-11-23"
+    date: "2026-12-14"
 ---
 
-# Sanjay Mehrotra Net Worth 2026: Micron's AI Memory Boom Made Its CEO a Paper Billionaire, Briefly
+# Sanjay Mehrotra Net Worth 2026: About $1 Billion From Micron's AI Memory Boom
 
-**By Daniel Mercer | Checked November 24, 2026**
+**By Daniel Mercer | Checked December 15, 2026**
 
-Sanjay Mehrotra's visible wealth is about $1.2 billion. His October 15, 2026 Form 4 shows 962,221 Micron shares, held directly and in family trusts, plus 279,401 performance units already earned but not yet vested. At the $707.70 close on November 23, 2026 they were worth about $879 million, down from about $1.23 billion at the $989.04 price on October 13. He has also sold about $306 million of Micron stock (gross) since 2022.
+Sanjay Mehrotra's net worth is about $1.0 billion to $1.3 billion. His October 15, 2026 Form 4 shows 962,221 Micron shares, held directly and in family trusts, plus 279,401 performance units already earned but not yet vested. At the $739.65 close on December 14, 2026 they were worth about $918 million, down from about $1.23 billion at the $989.04 price on October 13. He has also sold about $306 million of Micron stock (gross) since 2022.
 
-Micron's shares rose from about $236 in late November 2025 to a high above $1,250 in 2026, on demand for the memory used in AI data centers, including the HBM3E chips his performance goals were tied to. That turned the engineer who co-founded SanDisk in 1988 into one of the richest hired CEOs in tech, and the slide since October has taken a third of it away.
+Micron's shares rose from about $236 in late November 2025 to a high above $1,250 in 2026, on demand for the memory used in AI data centers, including the HBM3E chips his performance goals were tied to. That turned the engineer who co-founded SanDisk in 1988 into one of the richest hired CEOs in tech, and the slide since October has taken about a quarter of it away.
+
+## Sanjay Mehrotra net worth by date
+
+Forbes does not list Mehrotra, so these are my own marks: his Micron shares plus the performance units Micron has certified as earned, at each day's closing price. Micron's November 24, 2026 proxy confirms the 962,221 shares as of October 30, and I found no Form 4 from him after October 15.
+
+| Date | Micron price | Shares and earned units | Source |
+|---|---|---|---|
+| Oct. 13, 2026 | $989.04 | About $1.23 billion | Form 4; our math |
+| Nov. 23, 2026 | $707.70 | About $879 million | Form 4; our math |
+| Dec. 14, 2026 | $739.65 | About $918 million | Form 4, 2026 proxy; our math |
+
+Add about $306 million of stock he has sold since 2022, before tax, and his SanDisk-era wealth, and $1.0 billion to $1.3 billion is a fair range.
 
 ## Sanjay Mehrotra at a glance
 
@@ -42,13 +57,13 @@ Micron's shares rose from about $236 in late November 2025 to a high above $1,25
 |---|---|---|---|
 | Micron shares | 962,221 (355,146 direct, 607,075 in family trusts) | Oct. 13, 2026 | Form 4 |
 | Earned, unvested performance units | 279,401 | Certified Oct. 13, 2026 | Form 4 |
-| Value of both | About $879 million | At $707.70, Nov. 23, 2026 | Our math |
+| Value of both | About $918 million | At $739.65, Dec. 14, 2026 | Our math |
 | Value at the October 13 price | About $1.23 billion | At $989.04 | Our math |
 | Stock sold since 2022 | About $306 million gross | Jan. 2022 to Aug. 2026 | Form 4s, our sum |
-| Fiscal 2025 pay | $30,940,146 | Year to Aug. 28, 2025 | 2025 proxy |
-| Stock vested in fiscal 2025 | 613,046 shares, worth $97.8 million | Fiscal 2025 | 2025 proxy |
-| CEO pay ratio | 529 to 1 | Fiscal 2025 | 2025 proxy |
-| Age | 66 | November 2025 | 2025 proxy |
+| Fiscal 2026 pay | $39,723,944 | Year to Sept. 3, 2026 | 2026 proxy |
+| Stock vested in fiscal 2026 | 321,824 shares, worth $248.8 million | Fiscal 2026 | 2026 proxy |
+| CEO pay ratio | 377 to 1 (median: $105,482) | Fiscal 2026 | 2026 proxy |
+| Age | 68 | November 2026 | 2026 proxy |
 
 ## The October 2026 payout
 
@@ -63,13 +78,14 @@ He also received a new restricted stock award of 21,233 shares that day.
 
 | Fiscal year | Salary | Stock awards | Cash incentive | Other | Total |
 |---|---|---|---|---|---|
+| 2026 | $1,477,885 | $30,000,144 | $6,380,000 | $1,865,915 | $39,723,944 |
 | 2025 | $1,446,185 | $25,360,029 | $3,894,990 | $238,942 | $30,940,146 |
 | 2024 | $1,416,909 | $23,749,623 | $4,847,433 | $46,161 | $30,060,126 |
 | 2023 | $1,255,476 | $23,750,005 | $0 | $271,472 | $25,276,953 |
 
-Source: Summary Compensation Table, Micron 2025 proxy. Micron's fiscal 2026 proxy was not yet filed on November 24, 2026.
+Source: Summary Compensation Table, Micron 2026 and 2025 proxies. The jump in "Other" for fiscal 2026 includes home security and an antitrust filing fee Micron paid for him: his Micron holdings grew large enough to require a Hart-Scott-Rodino filing, the proxy says.
 
-The table shows grant-date values. Because Micron's stock soared after the grants and the units paid out above target, what he actually received was far larger: stock that vested in fiscal 2025 alone was worth $97.8 million, and the October 2026 release about $233 million.
+The table shows grant-date values. Because Micron's stock soared after the grants and the units paid out above target, what he actually received was far larger: stock that vested in fiscal 2025 was worth $97.8 million, and in fiscal 2026, including the October 2026 release, $248.8 million, according to the 2026 proxy.
 
 ## Micron stock sales
 
@@ -90,8 +106,8 @@ He also moves shares into grantor retained annuity trusts for himself and his fa
 
 Forbes does not list him. What the filings support:
 
-1. **About $681 million** in Micron shares held directly and in family trusts on November 23, 2026.
-2. **About $198 million** of earned performance units that have not vested.
+1. **About $712 million** in Micron shares held directly and in family trusts on December 14, 2026.
+2. **About $207 million** of earned performance units that have not vested.
 3. **About $306 million** of Micron stock sold since 2022, before tax.
 4. **His SanDisk stake**, built over 28 years until Western Digital bought SanDisk in 2016. Its size is not in any filing we found.
 
@@ -114,6 +130,8 @@ A fair range is $1.0 billion to $1.3 billion. Micron's stock is the swing factor
 | Oct. 13, 2026 | 2023 units pay out at the 200% cap | 235,666 shares, about $233 million | Form 4 |
 | Oct. 13, 2026 | Shares and earned units worth about $1.23 billion | At $989.04 | Our math |
 | Nov. 23, 2026 | Worth about $879 million after Micron's slide | At $707.70 | Our math |
+| Nov. 24, 2026 | Proxy shows fiscal 2026 pay of $39.7 million | $39.7 million | 2026 proxy |
+| Dec. 14, 2026 | Shares and earned units worth about $918 million | At $739.65 | Our math |
 
 ## Who is Sanjay Mehrotra?
 
@@ -125,11 +143,15 @@ Micron hired him as CEO in May 2017 and made him chairman in January 2025. He re
 
 ### What is Sanjay Mehrotra's net worth?
 
-About $1.0 billion to $1.3 billion by our count. His Micron shares and earned units were worth about $879 million on November 23, 2026, and he has sold about $306 million of stock since 2022.
+About $1.0 billion to $1.3 billion by our count. His Micron shares and earned units were worth about $918 million on December 14, 2026, and he has sold about $306 million of stock since 2022.
+
+### Is Sanjay Mehrotra a billionaire?
+
+Around the line. His Micron shares and earned units alone were worth about $1.23 billion in mid-October 2026 and about $918 million on December 14, 2026; with the stock he has sold since 2022 he is close to $1 billion or a little above.
 
 ### How much does the Micron CEO make?
 
-$30.9 million in fiscal 2025 by the proxy's grant-date measure, including a $1.45 million salary. The stock he actually received was worth far more because Micron's shares soared.
+$39.7 million in fiscal 2026 by the proxy's grant-date measure, including a $1.48 million salary and a $6.38 million cash incentive. The stock that actually vested for him that year was worth $248.8 million because Micron's shares soared.
 
 ### Did Sanjay Mehrotra sell Micron stock?
 
@@ -137,4 +159,4 @@ Yes. He sold 200,000 shares between May and August 2026 for about $182 million, 
 
 ### How old is Sanjay Mehrotra?
 
-He was 66 in November 2025, according to Micron's proxy.
+68, according to Micron's November 2026 proxy.

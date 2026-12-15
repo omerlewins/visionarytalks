@@ -25,6 +25,8 @@ const netWorthCovers = new Set([
   "mlb-minimum-salary",
   "average-mlb-salary",
   "mls-salaries",
+  "military-pay-raise-2027",
+  "federal-pay-raise-2027",
   "nfl-referee-salary",
   "highest-paid-nfl-coaches",
   "hal-steinbrenner-net-worth",

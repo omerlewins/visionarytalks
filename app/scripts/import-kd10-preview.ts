@@ -383,6 +383,36 @@ const batches = {
       "Leaders",
     ),
   ],
+  // December 2026: striking-distance net worth pages (Google positions 9 to
+  // 12) re-checked with December filings and prices, plus the Lakers page,
+  // which now links to Bob Iger's. Each page keeps its original job key, so
+  // it is updated in place; Iger goes first so a key mismatch stops the
+  // batch before anything else is written.
+  "networth-2026-12b": async () => {
+    const dir = "growth/articles/2026-11-net-worth/";
+    const pages: [string, string][] = [
+      [dir + "bob-iger-net-worth.md", "networth-2026-11b"],
+      ["growth/articles/2026-11-plan/who-owns-the-lakers.md", "plan-2026-11"],
+      [dir + "tim-sweeney-net-worth.md", "networth-2026-11c"],
+      [dir + "brian-moynihan-net-worth.md", "networth-2026-11c"],
+      [dir + "sanjay-mehrotra-net-worth.md", "networth-2026-11c"],
+      [dir + "tony-xu-net-worth.md", "networth-2026-11"],
+      [dir + "david-velez-net-worth.md", "networth-2026-11"],
+    ];
+    return Promise.all(
+      pages.map(async ([file, jobBatch]) =>
+        file.includes("who-owns-")
+          ? {
+              ...(await markdownArticle(file, "ownership", "Ownership")),
+              jobBatch,
+            }
+          : {
+              ...(await markdownArticle(file, "article", "Leaders")),
+              jobBatch,
+            },
+      ),
+    );
+  },
   // December 2026: internal links to the Steinbrenner and Albrecht family
   // pages from the pages Google shows for "steinbrenner family" and
   // "albrecht family". Each page keeps its original job key.
@@ -464,6 +494,16 @@ const batches = {
     ),
   ],
   // December 2026 sports pay series with interactive graphics.
+  // December 2026: 2027 military and federal pay raise pages with
+  // calculators (<div id="vt-payraise-KIND"></div>).
+  "pay-raise-2026-12": async () => {
+    const dir = "growth/articles/2026-12-pay-raise/";
+    return Promise.all(
+      ["military-pay-raise-2027", "federal-pay-raise-2027"]
+        .filter((file) => !only || only.includes(`/${file}/`))
+        .map((file) => markdownArticle(dir + file + ".md", "salary", "Money")),
+    );
+  },
   "sports-pay-2026-12": async () => {
     const dir = "growth/articles/2026-12-sports-pay/";
     const pages = [
