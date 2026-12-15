@@ -254,14 +254,14 @@ export function OwnershipInvestigation({ file: p }: { file: OwnershipFile }) {
             <EditorialChart
               scale={scale}
               title={`${p.company}: dated funding valuations`}
-              subtitle={`${currency === "EUR" ? "EUR" : "USD"} billions · priced rounds only`}
+              subtitle={`${currency ?? "USD"} billions · priced rounds only`}
               series={[
                 {
                   name: "Round valuation",
                   points: priced.map((r) => ({
                     label: r.date,
                     value: r.value,
-                    display: `${r.currency === "EUR" ? "€" : "$"}${r.value}B`,
+                    display: `${r.currency === "EUR" ? "€" : r.currency === "CAD" ? "C$" : "$"}${r.value}B`,
                   })),
                 },
               ]}
