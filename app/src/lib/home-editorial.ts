@@ -172,7 +172,7 @@ export function homepageFigures(
     if (round)
       result.push({
         name: file.content.company,
-        figure: `${round.currency === "EUR" ? "€" : "$"}${round.value}B`,
+        figure: `${round.currency === "EUR" ? "€" : round.currency === "CAD" ? "C$" : "$"}${round.value}B`,
         date: round.date,
         measure: "financing valuation",
         path: file.path,

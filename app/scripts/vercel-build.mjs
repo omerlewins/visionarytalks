@@ -5,7 +5,8 @@
 // Production build imports approved articles only when PRODUCTION_CMS_IMPORT
 // names a known batch, and only after the build succeeds;
 // PRODUCTION_LEADER_REFRESH=<slug> likewise rewrites one approved leader
-// profile story. PRODUCTION_UNPUBLISH=<path> sets one approved story back
+// profile story, and PRODUCTION_OWNERSHIP_REFRESH=<slug> one approved
+// ownership investigation. PRODUCTION_UNPUBLISH=<path> sets one approved story back
 // to draft. Every other build only builds.
 import { execSync } from "node:child_process";
 const run = (command, env = {}) =>
@@ -33,10 +34,15 @@ if (
     .split(",")
     .filter(Boolean))
     run("npx tsx scripts/refresh-leader-story.ts --apply --slug " + slug);
+  // PREVIEW_OWNERSHIP_REFRESH may name several ownership slugs.
+  for (const slug of (process.env.PREVIEW_OWNERSHIP_REFRESH || "")
+    .split(",")
+    .filter(Boolean))
+    run("npx tsx scripts/refresh-ownership-story.ts --apply --slug " + slug);
 }
 run("npm run build");
 // PRODUCTION_CMS_IMPORT may name several allowlisted batches, comma-separated.
-const approvedProductionBatches = ["kd10-2026-10", "nuuly-2026-10", "refresh-2026-10", "plan-2026-11", "networth-2026-11", "networth-2026-11b", "pr-leaders-2026-11", "networth-2026-11c", "private-2026-11", "nfl-owners-2026-12", "networth-2026-12", "albrecht-2026-12", "refresh-2026-12", "steinbrenner-2026-12", "family-links-2026-12", "pay-2026-12", "refresh-2026-12-owners", "mlb-owners-2026-12", "rich-lists-2026-12", "sports-pay-2026-12", "creators-owners-2026-12", "pay-raise-2026-12"];
+const approvedProductionBatches = ["kd10-2026-10", "nuuly-2026-10", "refresh-2026-10", "plan-2026-11", "networth-2026-11", "networth-2026-11b", "pr-leaders-2026-11", "networth-2026-11c", "private-2026-11", "nfl-owners-2026-12", "networth-2026-12", "albrecht-2026-12", "refresh-2026-12", "steinbrenner-2026-12", "family-links-2026-12", "pay-2026-12", "refresh-2026-12-owners", "mlb-owners-2026-12", "rich-lists-2026-12", "sports-pay-2026-12", "creators-owners-2026-12", "refresh-2026-12-decliners", "pay-raise-2026-12"];
 for (const productionBatch of (process.env.PRODUCTION_CMS_IMPORT || "")
   .split(",")
   .filter((b) => approvedProductionBatches.includes(b)))
@@ -69,6 +75,18 @@ if (
     .split(",")
     .filter((s) => approvedLeaderRefresh.includes(s)))
     run("npx tsx scripts/refresh-leader-story.ts --apply --slug " + slug);
+// Approved ownership investigation refreshes; PRODUCTION_OWNERSHIP_REFRESH
+// may list several.
+const approvedOwnershipRefresh = ["cohere"];
+if (
+  process.env.VERCEL_ENV === "production" &&
+  process.env.APP_ENV === "production" &&
+  process.env.NEON_PROJECT_ID === "rough-wave-60456912"
+)
+  for (const slug of (process.env.PRODUCTION_OWNERSHIP_REFRESH || "")
+    .split(",")
+    .filter((s) => approvedOwnershipRefresh.includes(s)))
+    run("npx tsx scripts/refresh-ownership-story.ts --apply --slug " + slug);
 if (
   ["/small-business-marketing-strategies/"].includes(process.env.PRODUCTION_UNPUBLISH) &&
   process.env.VERCEL_ENV === "production" &&
