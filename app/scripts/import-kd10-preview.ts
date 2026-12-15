@@ -494,6 +494,16 @@ const batches = {
     ),
   ],
   // December 2026 sports pay series with interactive graphics.
+  // December 2026: 2027 military and federal pay raise pages with
+  // calculators (<div id="vt-payraise-KIND"></div>).
+  "pay-raise-2026-12": async () => {
+    const dir = "growth/articles/2026-12-pay-raise/";
+    return Promise.all(
+      ["military-pay-raise-2027", "federal-pay-raise-2027"]
+        .filter((file) => !only || only.includes(`/${file}/`))
+        .map((file) => markdownArticle(dir + file + ".md", "salary", "Money")),
+    );
+  },
   "sports-pay-2026-12": async () => {
     const dir = "growth/articles/2026-12-sports-pay/";
     const pages = [
