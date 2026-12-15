@@ -69,7 +69,7 @@ export const ownershipFileSchema = z.object({
       event: z.string(),
       amount: z.string(),
       valuation: z.string(),
-      currency: z.enum(["USD", "EUR"]),
+      currency: z.enum(["USD", "EUR", "CAD"]),
       value: z.number().positive().nullable(),
       priced: z.boolean(),
       basis: z.enum(["disclosed", "reported"]),
