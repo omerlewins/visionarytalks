@@ -553,6 +553,33 @@ const batches = {
       ),
     );
   },
+  // December 15 2026: pages that lost clicks in the Dec 15 audit. Chipotle
+  // and Krispy Kreme keep their refresh-2026-10 key; the WordPress-era
+  // Cursor salary story is rewritten in place. Chipotle goes first so a key
+  // mismatch stops the batch before anything is written.
+  "refresh-2026-12-decliners": async () => [
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-10-refresh/who-owns-chipotle.md",
+        "ownership",
+        "Ownership",
+      )),
+      jobBatch: "refresh-2026-10",
+    },
+    {
+      ...(await markdownArticle(
+        "growth/articles/2026-10-refresh/who-owns-krispy-kreme.md",
+        "ownership",
+        "Ownership",
+      )),
+      jobBatch: "refresh-2026-10",
+    },
+    await markdownArticle(
+      "growth/articles/2026-12-refresh-decliners/cursor-salary.md",
+      "salary",
+      "Money",
+    ),
+  ],
   "refresh-2026-10": async () => {
     const dir = "growth/articles/2026-10-refresh/";
     return Promise.all(

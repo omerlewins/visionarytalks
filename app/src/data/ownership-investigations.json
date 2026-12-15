@@ -659,6 +659,36 @@
       "accessed": "2026-10-12",
       "type": "primary",
       "evidence": "Founder announcement names Jonathan Chadwick, Pat Grady, Gretchen Howard, Christopher Payne and Patrick Hsu as joining the first board. No voting percentages or public offering schedule disclosed."
+    },
+    "cohere-series-e": {
+      "id": "cohere-series-e",
+      "title": "Cohere announces initial close of Series E targeting up to CAD $7 billion",
+      "url": "https://www.newswire.ca/news-releases/cohere-announces-series-e-fundraise-targeting-cad-7-billion-to-meet-surging-global-demand-for-secure-sovereign-ai-811489745.html",
+      "publisher": "Cohere via Canada Newswire",
+      "date": "2026-10-29",
+      "accessed": "2026-12-15",
+      "evidence": "Initial close of a Series E targeting up to CAD $7B at a CAD $35.7B valuation; Schwarz Group lead; Bell Ventures, Bullhound Capital and the Government of Canada new; Inovia, NVIDIA and Prosperity7 returning; amount at initial close not stated; ARR up 165% year over year at end of Q3 2026; 300 customers; describes the Aleph Alpha combination in the past tense.",
+      "type": "primary"
+    },
+    "canada-pm-cohere": {
+      "id": "canada-pm-cohere",
+      "title": "Prime Minister Carney announces landmark investment in Cohere",
+      "url": "https://www.pm.gc.ca/en/news/speeches/2026/10/29/prime-minister-carney-announces-landmark-investment-cohere-scale-secure",
+      "publisher": "www.pm.gc.ca",
+      "date": "2026-10-29",
+      "accessed": "2026-12-15",
+      "evidence": "Government plans to invest up to $1.6B on a commercial basis alongside NVIDIA, Bell and Schwarz Group; Canadians will own a stake; incorporation and headquarters stay in Canada; at least $1.7B of new Canadian compute by 2030. Stake size not stated.",
+      "type": "primary"
+    },
+    "cohere-canada-commitment": {
+      "id": "cohere-canada-commitment",
+      "title": "Cohere advances C$4 billion commitment to Canada",
+      "url": "https://cohere.com/blog/cohere-canada-commitment",
+      "publisher": "cohere.com",
+      "date": "2026-10-30",
+      "accessed": "2026-12-15",
+      "evidence": "More than C$4B in R&D and AI infrastructure in Canada between 2024 and 2031; more than 1,500 added Canada-based roles by 2031.",
+      "type": "primary"
     }
   },
   "files": [
@@ -2337,8 +2367,8 @@
     },
     {
       "version": "ownership-v1",
-      "checked": "2026-10-12",
-      "updated": "2026-10-12",
+      "checked": "2026-12-15",
+      "updated": "2026-12-15",
       "published": null,
       "status": "review",
       "slug": "cohere",
@@ -2352,61 +2382,78 @@
         "Nick Frosst",
         "Ivan Zhang"
       ],
-      "title": "Who owns Cohere? A pending merger is not a completed cap table",
-      "dek": "The Aleph Alpha agreement, dated investor records and Canada’s compute funding create three different ownership questions.",
-      "answer": "Cohere is owned by private shareholders, including founders and institutional and strategic investors. Cohere Inc. named Radical Ventures and Inovia as leads in its August 2025 financing. As of October 12, 2026, its announced Aleph Alpha combination remains subject to approval in the reviewed agreement; post-merger stakes are not disclosed.",
+      "title": "Who owns Cohere? Schwarz, Canada and a C$35.7 billion Series E",
+      "dek": "An October 2026 Series E made the Government of Canada a shareholder and put Lidl owner Schwarz Group at the head of the round. The Aleph Alpha deal still has no completion notice.",
+      "answer": "Cohere is owned by private shareholders: its founders, venture investors and strategic backers. Its Series E, which had an initial close on October 29, 2026 at a C$35.7 billion valuation, is led by Schwarz Group and adds the Government of Canada as a shareholder. Individual stakes, and the Aleph Alpha exchange terms, are not disclosed.",
       "seo": {
-        "title": "Who Owns Cohere? Aleph Alpha Merger & IPO (2026)",
-        "description": "Cohere is private. I read its pending Aleph Alpha agreement and separate the reported $20B combination from shareholder percentages and state funding."
+        "title": "Who Owns Cohere? Schwarz, Canada & C$35.7B Series E (2026)",
+        "description": "Cohere is private. Its October 2026 Series E, led by Schwarz Group at C$35.7B, made Canada a shareholder. Who owns what, and what is still undisclosed."
       },
       "card": {
-        "owner": "Private shareholders; merger pending",
-        "figure": "≈$7B",
-        "label": "Last standalone financing benchmark",
-        "alt": "Cohere is privately owned; its $6.8 billion standalone financing precedes the pending Aleph Alpha combination."
+        "owner": "Private shareholders; Canada joins",
+        "figure": "C$35.7B",
+        "label": "Series E valuation, initial close",
+        "alt": "Cohere is privately owned; its October 2026 Series E initial close valued it at C$35.7 billion, led by Schwarz Group."
       },
       "takeaways": [
-        "August 2025: a $500M round priced standalone Cohere at $6.8B.",
-        "September 16, 2026: the definitive combination agreement still required regulatory approval.",
-        "Around $20B is a reported combined-company value, not a disclosed completed standalone round.",
-        "March 2025: Canada finalized support of up to C$240M for a C$725M compute project."
+        "October 29, 2026: Series E initial close targeting up to C$7B at a C$35.7B valuation, led by Schwarz Group.",
+        "The Government of Canada plans to invest up to $1.6B for an undisclosed equity stake, on conditions that keep Cohere Canadian.",
+        "The amount actually raised at the initial close and every investor's percentage are undisclosed.",
+        "The Aleph Alpha combination signed on September 16, 2026; I found no completion notice by December 15, 2026."
       ],
       "changed": [
-        "I read the [September definitive-agreement announcement](source:cohere-merger) alongside the [April planned-partnership release](source:cohere-april). They describe successive milestones. The later announcement still makes completion conditional, rather than declaring the merger closed.",
-        "[Reuters’ September account](source:cohere-report) dates the approximately $20B combined value to the earlier plan and says updated financial terms were not disclosed. I preserve that qualification. A combined business benchmark should not replace the last priced standalone round without explanation."
+        "Cohere's [Series E release](source:cohere-series-e) of October 29, 2026 announced an initial close of a round targeting up to C$7 billion at a C$35.7 billion valuation. Schwarz Group leads. Bell Ventures, Bullhound Capital and the Government of Canada are new investors; Inovia Capital, NVIDIA and Prosperity7 Ventures returned. The release does not say how much was committed at the initial close.",
+        "The same day, the [Prime Minister's announcement](source:canada-pm-cohere) said Ottawa plans to invest up to $1.6 billion on a commercial basis, so that Canadians “will own a stake.” Cohere's incorporation and headquarters stay in Canada, and it commits to at least $1.7 billion of new Canadian computing infrastructure by 2030. A day later Cohere set out a [broader Canadian commitment](source:cohere-canada-commitment) of more than C$4 billion in research and infrastructure from 2024 to 2031.",
+        "The Aleph Alpha combination is the open question. The [September definitive agreement](source:cohere-merger) made completion subject to regulatory approval. The Series E release now refers to the combination in the past tense, but I found no completion or closing notice from Cohere by December 15, 2026, so I still treat post-merger ownership as unconfirmed."
       ],
       "ownership": [
-        "The last reviewed standalone investor release names Radical and Inovia as leads and identifies institutional and strategic participants. It does not disclose the complete current shareholder register or each fund’s economic and voting interest.",
-        "The future cap table raises another set of questions: exchange ratio, capital contributed, classes issued, participating holders and control rights. A dual-headquarters plan cannot answer those questions. Geographic presence and a sovereignty strategy are not percentages of equity."
+        "Cohere does not publish a cap table. The Series E release names its lead and participants, and the 2025 releases named Radical Ventures and Inovia as leads with AMD Ventures, NVIDIA, PSP Investments, Salesforce Ventures and HOOPP among participants. None of these releases gives a percentage for any holder, including the founders.",
+        "Two new holders matter most. Schwarz Group, the German owner of Lidl and Kaufland, leads the Series E and was already a major backer of Aleph Alpha. The Government of Canada becomes a direct equity holder for the first time; its earlier support was project funding, not shares. Neither stake size has been published."
       ],
       "holders": [
         {
-          "holder": "Founders and other existing private holders",
-          "type": "Private shareholders",
+          "holder": "Aidan Gomez, Nick Frosst, Ivan Zhang and other existing holders",
+          "type": "Founders and earlier private shareholders",
           "sourceId": "cohere-round",
           "date": "2025-08-14",
           "stake": "Not disclosed",
           "votes": "Not disclosed"
         },
         {
-          "holder": "Radical Ventures; Inovia Capital",
-          "type": "Standalone financing co-leads",
-          "sourceId": "cohere-round",
-          "date": "2025-08-14",
+          "holder": "Schwarz Group companies",
+          "type": "Series E lead investor",
+          "sourceId": "cohere-series-e",
+          "date": "2026-10-29",
           "stake": "Not disclosed",
           "votes": "Not disclosed"
         },
         {
-          "holder": "AMD Ventures; Nvidia; PSP Investments; Salesforce Ventures",
-          "type": "Named returning investors",
-          "sourceId": "cohere-round",
-          "date": "2025-08-14",
+          "holder": "Government of Canada",
+          "type": "New Series E equity investor, up to $1.6B planned",
+          "sourceId": "canada-pm-cohere",
+          "date": "2026-10-29",
+          "stake": "Not disclosed",
+          "votes": "Not disclosed; conditions keep incorporation and headquarters in Canada"
+        },
+        {
+          "holder": "Bell Ventures; Bullhound Capital",
+          "type": "New Series E investors",
+          "sourceId": "cohere-series-e",
+          "date": "2026-10-29",
           "stake": "Not disclosed",
           "votes": "Not disclosed"
         },
         {
-          "holder": "HOOPP",
-          "type": "Named new investor",
+          "holder": "Inovia Capital; NVIDIA; Prosperity7 Ventures",
+          "type": "Returning Series E investors",
+          "sourceId": "cohere-series-e",
+          "date": "2026-10-29",
+          "stake": "Not disclosed",
+          "votes": "Not disclosed"
+        },
+        {
+          "holder": "Radical Ventures; AMD Ventures; PSP Investments; Salesforce Ventures; HOOPP",
+          "type": "2025 financing lead and participants",
           "sourceId": "cohere-round",
           "date": "2025-08-14",
           "stake": "Not disclosed",
@@ -2416,7 +2463,7 @@
           "holder": "Aleph Alpha shareholders",
           "type": "Prospective combined-company holders",
           "sourceId": "cohere-merger",
-          "date": "2026-09-16; subject to close",
+          "date": "2026-09-16; completion notice not found",
           "stake": "Exchange allocation not disclosed",
           "votes": "Post-close rights not disclosed"
         }
@@ -2424,29 +2471,27 @@
       "extras": [
         {
           "id": "government-funding",
-          "heading": "Does Canadian compute funding make Cohere government-owned?",
+          "heading": "Does the Government of Canada own part of Cohere?",
           "paragraphs": [
-            "The [Canadian government release](source:cohere-canada) identifies project support and Cohere Inc. It does not disclose a share percentage acquired by the government. I do not convert a public funding commitment into state equity ownership.",
-            "The ceiling of support and the total project budget also have different meanings. Their ratio describes public support relative to a stated project size, not the percentage of the corporate share capital owned by Canada.",
-            "For the same reason, infrastructure anchored by a company does not necessarily sit entirely within that company’s corporate ownership. Ownership of project assets, provision of compute capacity and ownership of the AI developer require separate records."
+            "Yes, or it is about to. The [Prime Minister's announcement](source:canada-pm-cohere) describes an investment of up to $1.6 billion “on a commercial basis,” made so that Canadians will own a stake, and Cohere's [Series E release](source:cohere-series-e) calls it an equity investment. That is a change in kind. The March 2025 [compute support](source:cohere-canada) of up to C$240 million funded a project and gave the government no shares.",
+            "What the announcements do not say is how big the stake is. “Up to” $1.6 billion is a ceiling, and neither release gives the amount committed at the initial close or how the money is staged. Dividing $1.6 billion by the C$35.7 billion valuation would give a percentage, but it would mix a ceiling with a headline figure and ignore any new shares issued to other investors, so I do not publish one.",
+            "The conditions are public. Cohere's incorporation and headquarters stay in Canada, and it commits to at least $1.7 billion of new computing infrastructure in Canada by 2030. Those conditions give Ottawa influence over where Cohere lives, which matters for any future sale, but they are contract terms, not a voting majority."
           ]
         },
         {
           "id": "merger-test",
-          "heading": "The merger needs an exchange ratio, not a borrowed $20 billion stake map",
+          "heading": "Has the Aleph Alpha merger closed?",
           "paragraphs": [
-            "The [September 2025 second-close announcement](source:cohere-extension) updates the earlier $6.8B financing benchmark to approximately $7B. It adds $100M to the $500M first close and identifies additional participants including BDC and Nexxus. I count this as two closes of one financing round, rather than two unrelated rounds that could inflate the funding history.",
-            "The proposed combination changes the question from who owns standalone Cohere to who will own the resulting group. An exchange ratio would tell us how old shares map into new shares. New money could change that split again. Neither a combined headline valuation nor a prospective investor’s cheque supplies the final allocation without the transaction’s share counts and classes.",
-            "This is why the reported approximately $20B combined figure stays outside the standalone chart. It concerns a larger corporate perimeter and proposed terms. Comparing it directly with the $7B financing value would imply that the original Cohere shares experienced that entire increase, even though an additional business and possible new capital are involved.",
-            "The government funding follows a separate trail. The [Canadian investment announcement](source:cohere-canada) describes support for a larger project. A funding commitment is not automatically an ordinary-equity subscription. I would need the executed instrument and ownership disclosures before assigning the Canadian government a shareholding percentage or adding its support to a venture-capital round.",
-            "I will update the ownership answer when approval and closing are confirmed. The post-closing release should identify the resulting legal structure, effective leadership appointments and any disclosed holdings. Until then, a proposed executive title stays conditional and the reader gets the current private ownership answer alongside a clearly labelled account of the pending transaction."
+            "Not on any record I could find. The [September 16, 2026 agreement](source:cohere-merger) was definitive but subject to regulatory approval, and its leadership appointments become effective only on completion. Cohere's newsroom through December 7, 2026 contains no completion notice.",
+            "The October [Series E release](source:cohere-series-e) complicates this. It opens by referring to the business combination of Cohere and Aleph Alpha as something that has already happened. A press release is not a closing notice, so I keep the merger as signed but unconfirmed until Cohere or a regulator says it completed.",
+            "Either way the C$35.7 billion figure needs care. If the combination counts, the valuation covers a bigger company than the 2025 rounds did. Comparing C$35.7 billion with the approximately US$7 billion of September 2025 overstates how much the original Cohere shares gained, because the perimeter and the currency both changed."
           ]
         }
       ],
       "founderStory": [
         "The [current company team page](source:cohere-about) identifies Aidan Gomez as cofounder and CEO, alongside cofounders Nick Frosst and Ivan Zhang. Those biographies establish who built the business, while the merger agreement supplies the conditional future management structure. Neither discloses each founder’s shareholding.",
         "Aidan Gomez is identified as cofounder and CEO in the company agreement. Nick Frosst and Ivan Zhang are part of the founding-team research, but direct contemporary biographies and individual holdings need confirmation before personal wealth profiles are linked.",
-        "The post-merger leadership plan is explicit about timing. Ilhan Scheer and Samuel Weinbach are named for future roles contingent on completion. I keep those conditional titles separate from the person currently running Cohere, rather than reporting proposed appointments as already effective."
+        "The post-merger leadership plan is explicit about timing. Ilhan Scheer and Samuel Weinbach are named for future roles contingent on completion. Without a completion notice, I keep those titles conditional rather than reporting them as already effective."
       ],
       "rounds": [
         {
@@ -2477,21 +2522,33 @@
           "date": "2026-09-16",
           "event": "Definitive agreement",
           "amount": "Updated financial terms not disclosed",
-          "valuation": "Not a new priced standalone round",
+          "valuation": "Not a new priced round",
           "value": null,
           "priced": false,
           "currency": "USD",
           "lead": "Cohere; Aleph Alpha",
           "sourceId": "cohere-merger",
           "basis": "disclosed"
+        },
+        {
+          "date": "2026-10-29",
+          "event": "Series E initial close",
+          "amount": "Targeting up to C$7B; amount at initial close not disclosed",
+          "valuation": "C$35.7B",
+          "value": null,
+          "priced": true,
+          "currency": "CAD",
+          "lead": "Schwarz Group",
+          "sourceId": "cohere-series-e",
+          "basis": "disclosed"
         }
       ],
       "funding": [
-        "The standalone funding value belongs to Cohere before the proposed combination. A larger combined entity has a different perimeter. Comparing the two as though the second were an appreciation of precisely the same business would overstate what the numbers establish.",
-        "The government support is in Canadian dollars; standalone financing is expressed in US dollars. I retain the currencies instead of combining nominal amounts into a single capital-raised total. Project support, equity and a merger exchange should retain distinct labels.",
-        "To calculate a founder’s interest after completion, I would need the actual exchange mechanics and any new issuance. Neither the reported combined value nor the headline public-support amount supplies those inputs. Until the terms are available, blank percentages are more informative than estimates with unsupported precision."
+        "The Series E is the first Cohere round priced in Canadian dollars in this file. C$35.7 billion is not the same number as a US-dollar valuation, and I do not convert it at a single day's exchange rate to put it on a chart beside the US$7 billion of 2025.",
+        "Initial close and final close are also different. Cohere says the round targets up to C$7 billion, which is a ceiling. Until a final close is announced, the money raised is unknown, and so is the number of new shares that dilute existing holders.",
+        "The government money follows the same logic. Up to $1.6 billion is a maximum commitment, staged over time. I keep it in the holders table as a named investor without a percentage, and separate from the 2025 project support, which was never equity."
       ],
-      "chartRead": "I consolidate the August and September 2025 closes into one approximately $7B financing observation. The proposed combined-company figure has a different perimeter and is not a second comparable standalone point.",
+      "chartRead": "I do not chart Cohere's valuation. The 2025 benchmark is in US dollars, the 2026 Series E is in Canadian dollars at an initial close, and the 2026 company may include Aleph Alpha. Three different measures do not make one line.",
       "timeline": [
         {
           "date": "2019",
@@ -2503,7 +2560,7 @@
         {
           "date": "2025-03-20",
           "event": "Compute support finalized",
-          "ownerAfter": "No equity ownership percentage established by support release",
+          "ownerAfter": "No government equity from this support",
           "money": "Up to C$240M for C$725M project",
           "sourceId": "cohere-canada"
         },
@@ -2518,7 +2575,7 @@
           "date": "2025-09-24",
           "event": "2025 financing: final disclosed second close",
           "ownerAfter": "Private shareholders; allocations undisclosed",
-          "money": "$500M first close + $100M second close; Approximately $7B",
+          "money": "$500M first close + $100M second close; approximately $7B",
           "sourceId": "cohere-extension"
         },
         {
@@ -2529,13 +2586,6 @@
           "sourceId": "cohere-april"
         },
         {
-          "date": "2026-04-24",
-          "event": "Planned combination",
-          "ownerAfter": "Instrument or proposal; no new ownership allocation established",
-          "money": "Exchange and capital terms incomplete; Around $20B combined, reported",
-          "sourceId": "cohere-report"
-        },
-        {
           "date": "2026-09-16",
           "event": "Definitive agreement signed",
           "ownerAfter": "Completion subject to approvals",
@@ -2543,30 +2593,46 @@
           "sourceId": "cohere-merger"
         },
         {
-          "date": "2026-10-12",
+          "date": "2026-10-29",
+          "event": "Series E initial close; Canada joins",
+          "ownerAfter": "Schwarz Group leads; Government of Canada a new equity holder",
+          "money": "Up to C$7B targeted at C$35.7B; Canada up to $1.6B",
+          "sourceId": "cohere-series-e"
+        },
+        {
+          "date": "2026-10-30",
+          "event": "Canadian commitment published",
+          "ownerAfter": "No ownership change",
+          "money": "More than C$4B in Canada, 2024 to 2031",
+          "sourceId": "cohere-canada-commitment"
+        },
+        {
+          "date": "2026-12-15",
           "event": "Research check",
-          "ownerAfter": "Private company; reviewed agreement remains conditional",
-          "money": "Post-merger allocation not established here",
-          "sourceId": "cohere-merger"
+          "ownerAfter": "Private company; Aleph Alpha completion notice not found",
+          "money": "Series E final close not announced",
+          "sourceId": "cohere-series-e"
         }
       ],
       "finding": {
-        "heading": "The new leadership roles become effective on close",
+        "heading": "Canada went from funding a project to owning shares",
         "sourceIds": [
-          "cohere-merger"
+          "canada-pm-cohere",
+          "cohere-series-e",
+          "cohere-canada"
         ],
         "paragraphs": [
-          "I checked the appointment language as a second test of transaction status. The company ties the proposed operating and research leadership roles to completion. That confirms the difference between signing a definitive agreement and running an already merged entity.",
-          "My read: a current ownership table should not silently import future management, geographic or investor arrangements. A proposed structure can be described, but its effective date and remaining approvals belong beside it.",
-          "The useful next record is a completion notice and the final exchange terms. Without them, an ownership article should explain the conditional chain rather than issue a confident percentage for the combined company."
+          "I read the three government records side by side. The [March 2025 release](source:cohere-canada) supports a compute project and gives the government no shares. The [October 2026 announcement](source:canada-pm-cohere) is an investment made so Canadians own a stake, and Cohere's [Series E release](source:cohere-series-e) calls it equity.",
+          "My read: that is the most important ownership change in Cohere's history that has actually happened. A state shareholder with conditions on incorporation and headquarters is a new kind of owner, and the conditions limit how Cohere could be sold abroad even though Ottawa does not control the board.",
+          "What is still missing is the size of the stake and the share class. The useful next records are a final-close announcement and any federal disclosure of the shares bought through the investment."
         ]
       },
       "leadership": [
         {
           "person": "Aidan Gomez",
           "role": "Cofounder and CEO",
-          "since": "Confirmed September 2026",
-          "sourceId": "cohere-merger"
+          "since": "Confirmed October 2026",
+          "sourceId": "cohere-series-e"
         },
         {
           "person": "Ilhan Scheer",
@@ -2582,22 +2648,22 @@
         }
       ],
       "stock": [
-        "No public Cohere ticker or verified IPO date is established in this review. The merger is a corporate combination, not automatically a listing. A private company can expand through acquisitions or combinations while its shares remain private.",
+        "No public Cohere ticker exists. The Series E is a private round, and the Government of Canada's stake is a private holding, not a listing. A C$35.7 billion private valuation does not mean an IPO is scheduled.",
         "The industrial-investor comparison is [Mistral AI’s ownership file](/who-owns-mistral-ai/), where a dated disclosed stake requires a later-round refresh. Infrastructure readers can also compare [Crusoe’s financing history](/who-owns-crusoe/). The [AI companies index](/ai-companies/) helps keep a company value distinct from an infrastructure project or operating metric.",
         "The buyer’s disclosure in [who owns Groq](/who-owns-groq/) illustrates why deal size alone cannot establish corporate ownership. [Who owns Anthropic](/who-owns-anthropic-claude/) supplies another AI ownership comparison, where strategic relationships also need to be distinguished from shares and control."
       ],
       "faq": [
         {
           "question": "Who owns Cohere?",
-          "answer": "Cohere is a private company with founders and institutional and strategic investors. The last verified standalone financing identifies leads and participants, not full current percentages. The proposed Aleph Alpha combination introduces future ownership questions that require final exchange and completion records."
+          "answer": "Cohere is a private company owned by its founders, venture investors and strategic backers. Its October 2026 Series E is led by Schwarz Group and adds Bell Ventures, Bullhound Capital and the Government of Canada. No investor's percentage has been published, and the Aleph Alpha exchange terms are still undisclosed."
         },
         {
           "question": "Has Cohere acquired Aleph Alpha?",
-          "answer": "The reviewed September agreement is definitive but remains subject to regulatory approval. Signing and closing are different events. Proposed leadership appointments are also tied to close, so this article does not report the final combined ownership allocation as already effective."
+          "answer": "Cohere signed a definitive agreement on September 16, 2026, subject to regulatory approval. Its October Series E release mentions the combination in the past tense, but I found no completion notice by December 15, 2026. Until one appears, I treat the merger as signed and the combined ownership as unconfirmed."
         },
         {
           "question": "Does Canada own Cohere?",
-          "answer": "Canada’s project-support announcement does not disclose a government share percentage. Financial support for domestic compute capacity should not be converted into a corporate equity stake. It establishes an institutional funding relationship with a defined project, not a published complete state ownership claim."
+          "answer": "Canada owns part of Cohere, not all of it. On October 29, 2026 the government said it plans to invest up to $1.6 billion so Canadians own a stake, alongside Schwarz Group, NVIDIA and Bell. The size of the stake was not published, and the 2025 compute support was not equity."
         },
         {
           "question": "Does Cohere trade on the TSX?",
@@ -2605,7 +2671,7 @@
         },
         {
           "question": "Who is the CEO of Cohere?",
-          "answer": "Aidan Gomez is identified as cofounder and CEO in Cohere’s definitive-agreement announcement. Proposed leadership positions tied to the Aleph Alpha combination become effective on completion. I keep that condition visible, rather than describing the companies as already merged or assigning the future executives current roles in a completed group."
+          "answer": "Aidan Gomez, a cofounder, is CEO and is quoted as CEO in Cohere's October 2026 Series E release. Proposed leadership positions tied to the Aleph Alpha combination become effective only on completion, so I keep those future executives separate from the people who run Cohere today."
         },
         {
           "question": "What does Cohere sell?",
@@ -2613,11 +2679,11 @@
         }
       ],
       "watching": [
-        "Later 2026: check the expected completion against an actual approval and closing notice; the company’s expectation is not a guarantee.",
-        "On completion: refresh owners, exchange terms, executive titles and legal entities together.",
-        "Next funding disclosure: classify government project support separately from corporate equity and retain currencies."
+        "Series E final close: the amount raised and whether new investors join beyond the initial close.",
+        "Aleph Alpha: a completion notice, the exchange terms and whether the proposed executives take office.",
+        "Government stake: any federal disclosure of the shares bought and the staging of the up to $1.6 billion."
       ],
-      "methodology": "I compared two company combination announcements, standalone funding, the Canadian government record and Reuters’ dated account. Our [research method](/about/#research-method) distinguishes signing, closing, project support and equity. I did not obtain the merger exchange schedule, confidential cap tables or a government equity agreement.",
+      "methodology": "I compared Cohere's Series E release, the Prime Minister's announcement, Cohere's Canadian commitment, the 2025 funding releases, the 2025 compute support record and the 2026 merger announcements. Our [research method](/about/#research-method) separates signing, closing, project support and equity. I did not obtain a cap table, the Series E share terms, the merger exchange schedule or the government investment agreement.",
       "sourceIds": [
         "cohere-merger",
         "cohere-april",
@@ -2625,7 +2691,10 @@
         "cohere-canada",
         "cohere-report",
         "cohere-extension",
-        "cohere-about"
+        "cohere-about",
+        "cohere-series-e",
+        "canada-pm-cohere",
+        "cohere-canada-commitment"
       ],
       "gaps": []
     },
