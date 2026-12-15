@@ -2911,5 +2911,103 @@
    }
   ],
   "caption": "Estimates, not audited figures."
+ },
+ {
+  "slug": "military-pay-raise-2027",
+  "name": "Military pay raise 2027",
+  "kicker": "Pay / Government",
+  "headline": [
+   "Military pay",
+   "raise 2027"
+  ],
+  "subtitle": [
+   "7% for E-1 to E-5,",
+   "6% to O-3, 5% above."
+  ],
+  "panelTitle": "January 1, 2027 raise by grade",
+  "panelNote": "President's alternative pay plan",
+  "bars": [
+   {
+    "label": "E-1 to E-5",
+    "sub": "junior enlisted",
+    "value": 7,
+    "display": "7.0%"
+   },
+   {
+    "label": "E-6 to O-3",
+    "sub": "incl. warrant officers",
+    "value": 6,
+    "display": "6.0%"
+   },
+   {
+    "label": "O-4 and above",
+    "sub": "",
+    "value": 5,
+    "display": "5.0%"
+   },
+   {
+    "label": "USPHS, NOAA",
+    "sub": "ECI default",
+    "value": 3.6,
+    "display": "3.6%"
+   },
+   {
+    "label": "GS civilians",
+    "sub": "pay freeze",
+    "value": 0.15,
+    "display": "0%"
+   }
+  ],
+  "caption": "The compromise NDAA would cap E-1 to E-5 at 6%.",
+  "footer": "House Document 119-189; H.R. 11244 sec. 601."
+ },
+ {
+  "slug": "federal-pay-raise-2027",
+  "name": "Federal pay raise 2027",
+  "kicker": "Pay / Government",
+  "headline": [
+   "Federal pay",
+   "raise 2027"
+  ],
+  "subtitle": [
+   "A freeze for GS staff,",
+   "3.8% for law enforcement."
+  ],
+  "panelTitle": "GS-12 step 1, 2027 (= 2026)",
+  "panelNote": "Base plus locality pay",
+  "bars": [
+   {
+    "label": "San Francisco",
+    "sub": "+46.34%",
+    "value": 111896,
+    "display": "$111,896"
+   },
+   {
+    "label": "New York",
+    "sub": "+37.95%",
+    "value": 105481,
+    "display": "$105,481"
+   },
+   {
+    "label": "Washington, DC",
+    "sub": "+33.94%",
+    "value": 102415,
+    "display": "$102,415"
+   },
+   {
+    "label": "Atlanta",
+    "sub": "+23.79%",
+    "value": 94654,
+    "display": "$94,654"
+   },
+   {
+    "label": "Rest of U.S.",
+    "sub": "+17.06%",
+    "value": 89508,
+    "display": "$89,508"
+   }
+  ],
+  "caption": "Formula raise replaced: 3.1% base plus locality.",
+  "footer": "House Document 119-189; OPM 2026 tables."
  }
 ]

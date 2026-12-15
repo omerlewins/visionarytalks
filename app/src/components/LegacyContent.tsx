@@ -14,6 +14,7 @@ import { AlbrechtFamilyTree } from "./AlbrechtFamilyTree";
 import { SteinbrennerFamilyTree } from "./SteinbrennerFamilyTree";
 import { MoneyGraphic } from "./MoneyWorldGraphics";
 import { SportsPayGraphic } from "./SportsPayGraphics";
+import { PayRaiseGraphic } from "./PayRaiseGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
 import { RichListEmbed, richListMarker } from "./RichListEmbed";
 import { ReportGraphicEmbed, reportGraphicMarker } from "./ReportGraphicsEmbed";
@@ -56,6 +57,10 @@ const moneyPageMarkers =
 // <div id="vt-sp-KIND"></div> (kinds handled in SportsPayGraphics).
 const sportsPayMarkers =
   /<div id="vt-sp-((?:wnba|nfl|mlb|mls|leagues)[a-z-]*)"><\/div>/g;
+// The 2027 military and federal pay raise pages place graphics with
+// <div id="vt-payraise-KIND"></div> (kinds handled in PayRaiseGraphics).
+const payRaiseMarkers =
+  /<div id="vt-payraise-((?:mil|gs|history)-[a-z-]+)"><\/div>/g;
 export function LegacyContent({
   html,
   ownership,
@@ -112,6 +117,25 @@ export function LegacyContent({
         {parts.map((part, i) =>
           i % 2 ? (
             <SportsPayGraphic key={i} kind={part} />
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
+  if (/<div id="vt-payraise-(?:mil|gs|history)-[a-z-]+"><\/div>/.test(clean)) {
+    const parts = clean.split(payRaiseMarkers);
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            <PayRaiseGraphic key={i} kind={part} />
           ) : (
             <div
               key={i}
