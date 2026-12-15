@@ -1,9 +1,9 @@
 ---
-title: "Brian Moynihan Net Worth 2026: Bank of America's CEO Gave Away 921,600 Shares and Sold None"
-seoTitle: "Brian Moynihan Net Worth 2026: BofA CEO Pay, Stock, Gifts"
+title: "Brian Moynihan Net Worth 2026: About $200 Million, and He Gave Away 921,600 Shares Instead of Selling"
+seoTitle: "Brian Moynihan Net Worth 2026: $200 Million to $300 Million"
 slug: /brian-moynihan-net-worth/
-metaDescription: "Brian Moynihan holds 2.76 million Bank of America shares and 1.72 million unvested units, worth about $216 million on Nov. 23, 2026. He was paid $33.7 million for 2025 and has sold no stock since 2019."
-shortAnswer: "Brian Moynihan's visible wealth is about $216 million in Bank of America stock: 2,764,660 shares after a November 17, 2026 Form 4 and about 1.72 million unvested stock units, at the $48.14 close on November 23, 2026. He has not sold a Bank of America share on the open market in any Form 4 since 2019, but he gave away 921,600 shares over that time. Bank of America paid him $33.7 million for 2025, 272 times its median employee."
+metaDescription: "Brian Moynihan is worth $200 million to $300 million by our count. His 2.76 million Bank of America shares and 1.72 million unvested units were worth about $199 million on Dec. 14, 2026. He has sold no stock since 2019."
+shortAnswer: "Brian Moynihan's net worth is about $200 million to $300 million. His visible wealth is about $199 million in Bank of America stock: 2,764,660 shares after a November 17, 2026 Form 4 and about 1.72 million unvested stock units, at the $44.26 close on December 14, 2026, down from about $216 million on November 23. He has not sold a Bank of America share on the open market in any Form 4 since 2019, but he gave away 921,600 shares over that time. Bank of America paid him $33.7 million for 2025, 272 times its median employee."
 targetKeyword: brian moynihan net worth
 secondaryKeywords:
   - brian moynihan salary
@@ -12,7 +12,7 @@ secondaryKeywords:
   - bank of america ceo
   - brian moynihan stock
 byline: Daniel Mercer
-checked: 2026-11-24
+checked: 2026-12-15
 sources:
   - title: "Bank of America 2026 Proxy Statement, Form DEF 14A (SEC EDGAR)"
     url: https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm
@@ -25,28 +25,39 @@ sources:
     date: "2019-2026"
   - title: "Brian Moynihan (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Brian_Moynihan
-    date: "accessed 2026-11-24"
+    date: "accessed 2026-12-15"
   - title: "BAC price history (Yahoo Finance)"
     url: https://finance.yahoo.com/quote/BAC/history/
-    date: "2026-11-23"
+    date: "2026-12-14"
 ---
 
-# Brian Moynihan Net Worth 2026: Bank of America's CEO Gave Away 921,600 Shares and Sold None
+# Brian Moynihan Net Worth 2026: About $200 Million, and He Gave Away 921,600 Shares Instead of Selling
 
-**By Daniel Mercer | Checked November 24, 2026**
+**By Daniel Mercer | Checked December 15, 2026**
 
-Brian Moynihan's visible wealth is about $216 million in Bank of America stock: 2,764,660 shares after a November 17, 2026 Form 4 and about 1.72 million unvested stock units, at the $48.14 close on November 23, 2026. He has not sold a Bank of America share on the open market in any Form 4 since 2019, but he gave away 921,600 shares over that time.
+Brian Moynihan's net worth is about $200 million to $300 million. His visible wealth is about $199 million in Bank of America stock: 2,764,660 shares after a November 17, 2026 Form 4 and about 1.72 million unvested stock units, at the $44.26 close on December 14, 2026, down from about $216 million on November 23. He has not sold a Bank of America share on the open market in any Form 4 since 2019, but he gave away 921,600 shares over that time.
 
 Moynihan has run Bank of America since 2010. Bank of America paid him $33.7 million for 2025, 272 times the $123,990 its median employee earned.
+
+## Brian Moynihan net worth by date
+
+No publisher I trust tracks Moynihan, so these are my own marks from his filings: the shares he owns plus his unvested stock units, valued at Bank of America's closing price. I found no new Form 4 between November 17 and December 15, 2026, so the change is all share price.
+
+| Date | Bank of America price | Shares and units value | Source |
+|---|---|---|---|
+| Nov. 23, 2026 | $48.14 | About $216 million | Form 4, proxy; our math |
+| Dec. 14, 2026 | $44.26 | About $199 million | Form 4, proxy; our math |
+
+With pay, pension and the cash he has been paid over 16 years as CEO added, I put his net worth at $200 million to $300 million.
 
 ## Brian Moynihan at a glance
 
 | Item | Figure | Date | Source |
 |---|---|---|---|
 | Bank of America shares | 2,764,660 (2,661,012 direct, 100,000 in trust, 3,648 in 401(k)) | Nov. 15, 2026 | Form 4 |
-| Value of those shares | About $133.1 million | At $48.14, Nov. 23, 2026 | Our math |
-| Unvested stock units | 1,724,434 (about $83.0 million) | Feb. 2026 | 2026 proxy |
-| Total in Bank of America stock | About $216 million | At $48.14 | Our math |
+| Value of those shares | About $122.4 million | At $44.26, Dec. 14, 2026 | Our math |
+| Unvested stock units | 1,724,434 (about $76.3 million) | Feb. 2026 | 2026 proxy |
+| Total in Bank of America stock | About $199 million | At $44.26 | Our math |
 | 2025 pay | $33,711,521 | Year to Dec. 31, 2025 | 2026 proxy |
 | CEO pay ratio | 272 to 1 (median: $123,990) | 2025 | 2026 proxy |
 | Shares given away since 2019 | 921,600 | 2019 to Nov. 2026 | Form 4s, our sum |
@@ -82,14 +93,14 @@ The cash-settled units pay out in cash every month at the share price of the day
 | 2026 (to Nov. 3) | 138,600 |
 | **Total** | **921,600** |
 
-Our sum of every gift Moynihan reported on Form 4 since 2019. The filings do not name the recipients. At today's price those shares would be worth about $44 million. His most recent gifts, 38,600 shares, were on November 3, 2026.
+Our sum of every gift Moynihan reported on Form 4 since 2019. The filings do not name the recipients. At the December 14, 2026 price those shares would be worth about $41 million. His most recent gifts, 38,600 shares, were on November 3, 2026.
 
 ## So what is Brian Moynihan's net worth?
 
 No reliable published estimate exists. What the filings support:
 
-1. **About $133 million** of Bank of America shares he owns.
-2. **About $83 million** of unvested stock units, some tied to performance.
+1. **About $122 million** of Bank of America shares he owns.
+2. **About $76 million** of unvested stock units, some tied to performance.
 3. **The cash part of his pay**, including the monthly cash-settled units, over 16 years as CEO.
 4. **A Bank of America pension and deferred pay**, whose earnings added $973,000 to his 2025 pay.
 
@@ -111,6 +122,7 @@ A fair range is $200 million to $300 million. He has never cashed out a large bl
 | 2025 | Pay of $33.7 million | $33,711,521 | 2026 proxy |
 | Nov. 3, 2026 | Gives away 38,600 more shares | | Form 4 |
 | Nov. 23, 2026 | Shares and units worth about $216 million | At $48.14 | Our math |
+| Dec. 14, 2026 | Shares and units worth about $199 million | At $44.26 | Our math |
 
 ## Who is Brian Moynihan?
 
@@ -122,7 +134,11 @@ He moved into banking at Fleet Boston in 1993 and came to Bank of America throug
 
 ### What is Brian Moynihan's net worth?
 
-About $200 million to $300 million by our count. His Bank of America shares and unvested units were worth about $216 million on November 23, 2026.
+About $200 million to $300 million by our count. His Bank of America shares and unvested units were worth about $199 million on December 14, 2026.
+
+### Is Brian Moynihan a billionaire?
+
+No. Everything in his filings adds up to about $200 million in Bank of America stock and units, and no published estimate puts him near $1 billion.
 
 ### How much does the Bank of America CEO make?
 
