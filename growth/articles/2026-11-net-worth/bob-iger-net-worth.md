@@ -1,26 +1,34 @@
 ---
-title: "Bob Iger Net Worth 2026: Disney Pay, a $39.5 Million Stock Sale and the Lakers"
-seoTitle: "Bob Iger Net Worth 2026: Disney Pay, Stock, Lakers Deal"
+title: "Bob Iger Net Worth 2026: $700 Million to $1 Billion, and $97 Million Still Tied to Disney"
+seoTitle: "Bob Iger Net Worth 2026: $700 Million to $1 Billion"
 slug: /bob-iger-net-worth/
-metaDescription: "Forbes put Bob Iger above $700 million in 2024. Disney paid him $118.5 million over fiscal 2023 to 2025, he sold $39.5 million of Disney stock on Nov. 18, 2026, and he is buying the Lakers with Josh Kushner."
-shortAnswer: "Bob Iger's net worth is above $700 million, the Forbes estimate cited since 2024, and the public record since then points up, not down. Disney paid him $118.5 million in fiscal 2023 to 2025, and on November 18, 2026 he exercised options and sold 321,694 Disney shares for about $39.5 million. He still holds about 232,663 Disney shares, worth about $28 million at the $120.27 close on November 23, 2026, plus options worth roughly $27 million more. He is also buying the Los Angeles Lakers with Josh Kushner at a $12.5 billion valuation, a deal still awaiting NBA approval; his personal share has not been disclosed."
+metaDescription: "Bob Iger is worth $700 million to $1 billion by our estimate. Forbes said over $700 million in 2024. His Disney shares and options were worth about $97 million on Dec. 14, 2026, and his Lakers deal awaits an NBA vote."
+shortAnswer: "Bob Iger's net worth is about $700 million to $1 billion. Forbes put him above $700 million in 2024, and since then Disney has paid him $118.5 million for fiscal 2023 to 2025. On December 15, 2026, 150,935 performance shares converted into Disney stock, worth about $20 million, which gives him about 383,600 Disney shares plus 1.66 million in-the-money options: together about $97 million at the $132.21 close on December 14, 2026. He leaves Disney's board on December 31 and is buying the Lakers with Josh Kushner at a $12.5 billion valuation, a deal still waiting for the NBA board's vote."
 targetKeyword: bob iger net worth
 secondaryKeywords:
+  - bob iger net worth 2026
   - bob iger salary
+  - how much of disney does bob iger own
   - bob iger lakers
   - bob iger age
-  - willow bay net worth
+  - willow bay
   - who replaced bob iger
-  - disney ceo
+  - disney ceo salary
 byline: Daniel Mercer
-checked: 2026-11-24
+checked: 2026-12-15
 sources:
-  - title: "The Walt Disney Company 2026 Proxy Statement, Form DEF 14A (SEC EDGAR)"
-    url: https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm
-    date: "2026-01-22"
+  - title: "Robert A. Iger Form 4, performance units certified Nov. 30, 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1744489/000162828026076798/wk-form4_1796247186.xml
+    date: "2026-12-02"
   - title: "Robert A. Iger Form 4, transactions of Nov. 18, 2026 (SEC EDGAR)"
     url: https://www.sec.gov/Archives/edgar/data/1744489/000162828026075328/xslF345X06/wk-form4_1795214601.xml
     date: "2026-11-20"
+  - title: "The Walt Disney Company 2026 Proxy Statement, Form DEF 14A (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm
+    date: "2026-01-22"
+  - title: "The Walt Disney Company Form 10-K for fiscal 2026 (SEC EDGAR)"
+    url: https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm
+    date: "2026-11-17"
   - title: "Disney Form 8-K: CEO succession and pay terms (SEC EDGAR)"
     url: https://www.sec.gov/Archives/edgar/data/1744489/000174448926000022/dis-20260202.htm
     date: "2026-02-02"
@@ -30,44 +38,85 @@ sources:
   - title: "Bob Iger, Joshua Kushner buy Los Angeles Lakers at a $12.5 billion valuation (CNBC)"
     url: https://www.cnbc.com/2026/08/12/bob-iger-joshua-kushner-buy-los-angeles-lakers-from-mark-walter.html
     date: "2026-08-12"
-  - title: "The Lakers have been sold for a record $12.5 billion. What happens now? (USA Today via Yahoo Sports)"
-    url: https://sports.yahoo.com/articles/lakers-sold-record-12-5-100855729.html
-    date: "2026-08-13"
-  - title: "Josh Kushner and Bob Iger expected to attend Lakers game (HoopsHype via Yahoo Sports)"
-    url: https://sports.yahoo.com/articles/josh-kushner-bob-iger-expected-031855323.html
-    date: "2026-11-24"
+  - title: "Lakers Deal Set for Green Light (Front Office Sports)"
+    url: https://frontofficesports.com/newsletter/lakers-deal-set-for-green-light/
+    date: "2026-12-09"
+  - title: "NBA board vote on $12.5 billion Lakers sale expected before end of 2026 (Ministry of Sport)"
+    url: https://ministryofsport.com/nba-board-vote-on-12-5-billion-lakers-sale-to-josh-kushner-and-bob-iger-expected-before-end-of-2026/
+    date: "2026-12-11"
   - title: "Bob Iger rejoins Thrive Capital as advisor after Disney exit (TechCrunch)"
     url: https://techcrunch.com/2026/04/23/bob-iger-rejoins-thrive-capital-as-advisor-after-disney-exit
     date: "2026-04-23"
+  - title: "How Much Is Bob Iger Worth? (GOBankingRates via Yahoo Finance)"
+    url: https://finance.yahoo.com/news/much-bob-iger-worth-172149633.html
+    date: "2022-11-22"
+  - title: "Bob Iger Net Worth: How Much Money the Former Disney CEO Has (HollywoodLife)"
+    url: https://hollywoodlife.com/feature/bob-iger-net-worth-5555244/
+    date: "2026-08-12"
+  - title: "Dean Willow Bay (USC Annenberg)"
+    url: https://annenberg.usc.edu/about/dean-willow-bay
+    date: "accessed 2026-12-15"
   - title: "Bob Iger (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Bob_Iger
-    date: "accessed 2026-11-24"
+    date: "accessed 2026-12-15"
   - title: "DIS price history (Yahoo Finance)"
     url: https://finance.yahoo.com/quote/DIS/history/
-    date: "2026-11-23"
+    date: "2026-12-14"
 ---
 
-# Bob Iger Net Worth 2026: Disney Pay, a $39.5 Million Stock Sale and the Lakers
+# Bob Iger Net Worth 2026: $700 Million to $1 Billion, and $97 Million Still Tied to Disney
 
-**By Daniel Mercer | Checked November 24, 2026**
+**By Daniel Mercer | Checked December 15, 2026**
 
-Bob Iger's net worth is above $700 million, the Forbes estimate cited since 2024, and the public record since then points up, not down. Disney paid him $118.5 million in fiscal 2023 to 2025, and on November 18, 2026 he exercised options and sold 321,694 Disney shares for about $39.5 million. He still holds about 232,663 Disney shares, worth about $28 million at the $120.27 close on November 23, 2026, plus options worth roughly $27 million more.
+Bob Iger's net worth is about $700 million to $1 billion. Forbes put him above $700 million in 2024, and since then Disney has paid him $118.5 million for fiscal 2023 to 2025. On December 15, 2026, 150,935 performance shares converted into Disney stock, worth about $20 million, which gives him about 383,600 Disney shares plus 1.66 million in-the-money options: together about $97 million at the $132.21 close on December 14, 2026.
 
-The next big number is the Lakers. Iger and Thrive Capital founder Josh Kushner agreed in August 2026 to buy the team from Mark Walter at a record $12.5 billion valuation. The NBA still has to approve the deal, and neither buyer has said how the ownership splits, so no honest net worth figure can include a Lakers stake yet. (Who controls the team today is covered in [who owns the Lakers](/who-owns-the-lakers/).)
+That Disney stake is the part I can count from filings. The rest of his fortune sits in cash, homes and private investments built over 15 years as Disney's CEO, which no filing totals up. The next big change is the Lakers: Iger and Josh Kushner agreed in August 2026 to buy the team at a $12.5 billion valuation, and the NBA board still has to vote. (Who controls the team today is covered in [who owns the Lakers](/who-owns-the-lakers/).)
+
+## Bob Iger net worth estimates, by date
+
+Published figures for Iger range from $350 million to more than $700 million. Insider-tracking sites show far less, around $30 million, because they count only the Disney shares he holds in his own name.
+
+| Estimate | Who | Date | What it counts |
+|---|---|---|---|
+| $690 million | Forbes | 2019 | Whole fortune (as cited by GOBankingRates) |
+| $350 million | Celebrity Net Worth | Nov. 2022 | Whole fortune (as cited by GOBankingRates) |
+| Over $700 million | Forbes | 2024 | Whole fortune (as cited by Wikipedia) |
+| $600 million | Celebrity Net Worth | Aug. 2026 | Whole fortune (as cited by HollywoodLife) |
+| **$700 million to $1 billion** | **Visionary Talks** | **Dec. 15, 2026** | **Forbes 2024 base, plus pay and stock value since** |
+
+I use Forbes' 2024 figure as the base because it is the most recent estimate from a publisher that builds its numbers from holdings. The $118.5 million he earned in fiscal 2023 to 2025 was paid largely in stock and options, and much of it vested after Forbes measured him, which is why I put the top of the range near $1 billion rather than at $700 million.
 
 ## Bob Iger at a glance
 
 | Item | Figure | Date | Source |
 |---|---|---|---|
-| Net worth estimate | Over $700 million | 2024 | Forbes, via Wikipedia |
+| Net worth, our estimate | $700 million to $1 billion | Dec. 15, 2026 | Our math |
+| Disney shares | About 383,600, before any shares withheld for tax | Dec. 15, 2026 | Form 4s |
+| Value of Disney shares and options | About $97 million | At $132.21, Dec. 14, 2026 | Our math |
 | Disney pay, fiscal 2025 | $45,842,574 | Year to Sept. 27, 2025 | 2026 proxy |
 | Disney pay, fiscal 2023 to 2025 | $118.5 million | Three fiscal years | 2026 proxy |
 | Latest stock sale | 321,694 shares at $122.82, about $39.5 million gross | Nov. 18, 2026 | Form 4 |
-| Disney shares left after the sale | About 232,663 | Nov. 18, 2026 | Form 4 |
-| Value of those shares | About $28.0 million | At $120.27, Nov. 23, 2026 | Our math |
-| Lakers deal | Buying with Josh Kushner at a $12.5 billion valuation; awaiting NBA approval | Agreed Aug. 12, 2026 | CNBC; Yahoo Sports |
-| Disney role now | Senior advisor and director until Dec. 31, 2026 | 2026 | Disney 8-K |
+| Lakers deal | Buying with Josh Kushner at a $12.5 billion valuation; NBA board vote pending | Agreed Aug. 12, 2026 | CNBC; Front Office Sports |
+| Disney role now | Director until Dec. 31, 2026 | 2026 | Disney 8-K |
 | Age | 75 (born Feb. 10, 1951) | 2026 | Wikipedia |
+
+## How much of Disney does Bob Iger own?
+
+About 0.02% of the shares, and roughly $97 million of value once his options are counted. Here is how I got there.
+
+His November 20, 2026 Form 4 left him with about 232,663 Disney shares after the stock sale below. Then a Form 4 filed December 2, 2026 showed that Disney's board had certified the performance targets on units he was granted in fiscal 2024: 150,935 units, including dividend equivalents, which convert one for one into Disney shares on December 15, 2026. Some of those shares are normally withheld to cover tax, and that will show up in a later filing, so the share count below is the maximum.
+
+| Holding | Count | Value at $132.21 (Dec. 14, 2026) |
+|---|---|---|
+| Disney shares held before December | About 232,663 | About $30.8 million |
+| Performance units converting Dec. 15, 2026 | 150,935 | About $20.0 million |
+| In-the-money options granted 2017 to 2024 (strike $92.04 to $112.40) | About 1.66 million | About $46.6 million of spread, before tax |
+| Options granted 2019 to 2021 (strike $148.04 to $173.40) | About 481,000 | $0 at today's price |
+| **Total** | | **About $97 million** |
+
+Disney had 1,708,029,668 shares outstanding on November 11, 2026, according to its fiscal 2026 10-K, so 383,600 shares is about 0.022% of the company.
+
+Option values are my math from the outstanding awards table in the 2026 proxy: the gap between $132.21 and each strike price, whether vested or not. They leave out the December 2025 option grant, whose terms were not in that table. The same stake was worth about $55 million on November 23, 2026; Disney's share price rose about 10% in three weeks and the performance units landed, which is why the number jumped.
 
 ## What Disney paid Bob Iger
 
@@ -81,7 +130,7 @@ Iger's last three full years as CEO were his best paid of this second stint. Mos
 
 Source: Summary Compensation Table, Disney 2026 proxy. Totals include other compensation such as security and aircraft costs ($2.59 million in fiscal 2025).
 
-In fiscal 2025 the median Disney employee, a full-time hourly parks worker, earned $56,932. Iger made 805 times that, the proxy says.
+In fiscal 2025 the median Disney employee, a full-time hourly parks worker, earned $56,932. Iger made 805 times that, the proxy says. His successor, Josh D'Amaro, was given a package worth about $45 million, Fortune reported. (Our [Josh D'Amaro net worth](/josh-damaro-net-worth/) profile covers the new CEO's pay.)
 
 These figures cover only 2023 to 2025. Iger ran Disney from 2005 to 2020 as well, and in those years he was regularly among the best-paid CEOs in the United States, which is where most of the fortune Forbes measures came from.
 
@@ -98,36 +147,31 @@ On November 18, 2026, Iger exercised an option granted in December 2016 to buy 3
 
 The headline $39.5 million is a gross number. Because he had to pay the $105.21 exercise price, his actual gain before tax was about $5.7 million.
 
-## What Bob Iger still owns at Disney
-
-Disney's 2026 proxy lists Iger with 253,862 shares plus 2,088,863 shares he could acquire through options within 60 days of January 15, 2026. Since then he has been granted 411,133 more options (December 2025) and used up the 2016 option above.
-
-| Holding | Count | Value at $120.27 (Nov. 23, 2026) |
-|---|---|---|
-| Disney shares | About 232,663 | About $28.0 million |
-| In-the-money options granted 2017 to 2024 (strike $92.04 to $112.40) | About 1.66 million | About $27 million of spread, before tax |
-| Options granted 2019 to 2021 (strike $148.04 to $173.40) | About 481,000 | $0 at today's price |
-
-Option values are our math from the outstanding awards table in the 2026 proxy: the gap between $120.27 and each strike price, whether vested or not. They leave out the December 2025 grant and unvested performance units, whose value depends on future targets.
-
 ## So what is Bob Iger's net worth?
 
-There is no recent filing-based total, and Forbes does not publish him on its billionaires lists. What the record supports:
+There is no filing-based total, and Forbes does not list him among billionaires. What the record supports:
 
 1. **Over $700 million**, the Forbes figure from 2024, built on decades of Disney pay and stock sales.
-2. **About $55 million** of Disney stock and option value left on November 23, 2026 (shares plus option spread).
+2. **About $97 million** of Disney stock and option value on December 14, 2026.
 3. **About $118.5 million** of pay for fiscal 2023 to 2025, much of it after the 2024 Forbes estimate.
 4. **Private assets with no public price**: his Angel City FC stake with his wife Willow Bay (bought in 2024 in a deal CNBC reported at $250 million), homes, and his advisory role at Thrive Capital.
 
-A reasonable reading is $700 million to $1 billion, with the Lakers deal as the swing factor. If Iger takes a large share of a $12.5 billion franchise, he will need to put up hundreds of millions of dollars, which would mostly move money from cash and stock into the team rather than add to his wealth.
+A reasonable reading is $700 million to $1 billion. He is not a billionaire on any published estimate, and the Lakers deal does not change that by itself: buying into a $12.5 billion team would mostly move his money from cash and stock into the franchise rather than add to it.
 
-## The Lakers deal
+## The Lakers deal: where it stands in December 2026
 
-CNBC reported on August 12, 2026 that Walter had sold his majority stake to Kushner and Iger at a $12.5 billion valuation. Walter had bought control from the Buss family less than a year earlier at $10 billion. Iger and Kushner called themselves future "stewards" of the franchise in a joint statement.
+CNBC reported on August 12, 2026 that Mark Walter had sold his majority stake to Kushner and Iger at a $12.5 billion valuation, less than a year after Walter bought control from the Buss family at $10 billion.
 
-As of November 24, 2026, the deal still needed review and approval by the NBA, according to HoopsHype, which said both men were expected at the Lakers' November 23 game against Utah. Approval takes at least 23 of the 30 team owners. USA Today's August report said the process could run into 2027.
+As of December 15, 2026 the NBA board of governors had not voted. Front Office Sports reported on December 9 that the vote is the last step and will not happen at the board's December 16 meeting, which is about expansion to Las Vegas and Seattle, but could come at a separate virtual meeting before year end. The same report said:
 
-Iger knows Kushner well. He was a venture partner at Thrive in 2022, before Disney's board brought him back as CEO, and he rejoined Thrive as an advisor in April 2026, a month after handing Disney to Josh D'Amaro, TechCrunch reported.
+- The deal is oversubscribed, and minority stakes were first offered at $250 million to $300 million each.
+- Kushner's firm Thrive Eternal will invest alongside him, and Kushner would be governor, which requires at least a 15% stake.
+- Iger and Jeanie Buss would be alternate governors, under a deal ESPN reported the Buss family was nearing.
+- Four sources said the money is in place, after Bloomberg reported that the buyers might need $2 billion more if the Buss family sells its 17.8% stake.
+
+No filing or report gives Iger's personal share. If he matched the smallest minority tickets, that alone would be $250 million or more, a large part of his net worth, which is why I treat the deal as a change in what he owns rather than a gain.
+
+Iger knows Kushner well. He was a venture partner at Thrive in 2022, before Disney's board brought him back as CEO, and he rejoined Thrive as an advisor in April 2026, a month after handing Disney to D'Amaro, TechCrunch reported.
 
 ## Bob Iger career timeline
 
@@ -140,6 +184,7 @@ Iger knows Kushner well. He was a venture partner at Thrive in 2022, before Disn
 | 2000 | Named president of Disney | | Wikipedia |
 | 2005 | Becomes Disney CEO on October 1 | | Wikipedia |
 | 2006 to 2019 | Buys Pixar, Marvel, Lucasfilm and 21st Century Fox | | Wikipedia |
+| 2019 | Forbes puts his net worth at $690 million | $690 million | GOBankingRates |
 | Feb. 2020 | Hands the CEO job to Bob Chapek; stays executive chairman to Dec. 31, 2021 | | Wikipedia |
 | 2022 | Venture partner at Thrive Capital | | TechCrunch |
 | Nov. 20, 2022 | Returns as Disney CEO after the board removes Chapek | | Wikipedia |
@@ -150,32 +195,46 @@ Iger knows Kushner well. He was a venture partner at Thrive in 2022, before Disn
 | Apr. 2026 | Rejoins Thrive Capital as an advisor | | TechCrunch |
 | Aug. 12, 2026 | Agrees with Josh Kushner to buy the Lakers | $12.5 billion valuation | CNBC |
 | Nov. 18, 2026 | Exercises and sells 321,694 Disney shares | About $39.5 million gross | Form 4 |
+| Dec. 15, 2026 | 150,935 performance units convert into Disney shares | About $20 million | Form 4 |
+| Dec. 31, 2026 | Leaves Disney's board | | Disney 8-K |
 
 ## Who is Bob Iger?
 
 Robert Alan Iger was born in New York City on February 10, 1951. He started at ABC in 1974 and rose to run the network, then stayed on when Disney bought ABC's parent in 1996. Disney made him president in 2000 and CEO in 2005.
 
-His first run as CEO is remembered for four acquisitions that reshaped Hollywood: Pixar, Marvel, Lucasfilm and most of 21st Century Fox. He retired in 2020, came back in November 2022 after his successor Bob Chapek was ousted, and handed over to Josh D'Amaro, the former parks chief, on March 18, 2026. (Our [Josh D'Amaro net worth](/josh-damaro-net-worth/) profile covers the new CEO's pay.)
+His first run as CEO is remembered for four acquisitions that reshaped Hollywood: Pixar, Marvel, Lucasfilm and most of 21st Century Fox. He retired in 2020, came back in November 2022 after his successor Bob Chapek was ousted, and handed over to Josh D'Amaro, the former parks chief, on March 18, 2026.
 
-Iger has been married to journalist Willow Bay since 1995. He has four children.
+Iger has been married to Willow Bay since 1995. He has four children.
 
 ## Frequently asked questions
 
-### What is Bob Iger's net worth?
+### What is Bob Iger's net worth in 2026?
 
-Above $700 million, according to Forbes in 2024. He has since earned $118.5 million in Disney pay for fiscal 2023 to 2025 and still holds about $55 million of Disney stock and option value.
+About $700 million to $1 billion by our estimate. Forbes put him above $700 million in 2024; Celebrity Net Worth says $600 million. His Disney shares and options alone were worth about $97 million on December 14, 2026.
 
-### What was Bob Iger's salary at Disney?
+### Is Bob Iger a billionaire?
 
-His base salary was $1 million a year in fiscal 2024 and 2025. His total pay, including stock, options and bonus, was $45.8 million in fiscal 2025.
+No published estimate puts him at $1 billion or more. Forbes does not include him on its billionaires list.
+
+### How much of Disney does Bob Iger own?
+
+About 383,600 shares after December 15, 2026, roughly 0.02% of Disney's 1.71 billion shares, plus about 1.66 million in-the-money options. Together they were worth about $97 million at the December 14 close.
+
+### How much does the Disney CEO make per year?
+
+Iger's total pay was $45.8 million in fiscal 2025, including a $1 million salary, $35 million of stock and options and a $7.25 million bonus. His successor Josh D'Amaro was given a package worth about $45 million, Fortune reported.
+
+### What does Bob Iger's wife do?
+
+Willow Bay, a former ABC and CNN journalist, has been dean of the USC Annenberg School for Communication and Journalism since 2017, according to USC.
+
+### Does Bob Iger own the Lakers?
+
+Not yet. He and Josh Kushner agreed in August 2026 to buy the team at a $12.5 billion valuation, but the NBA board had not voted as of December 15, 2026. Mark Walter remains the controlling owner until it does.
 
 ### Who replaced Bob Iger as Disney CEO?
 
 Josh D'Amaro, previously chairman of Disney Experiences, became CEO on March 18, 2026.
-
-### Does Bob Iger own the Lakers?
-
-Not yet. He and Josh Kushner agreed in August 2026 to buy the team at a $12.5 billion valuation, but the NBA had not approved the sale as of November 24, 2026. Mark Walter remains the controlling owner until it does.
 
 ### How old is Bob Iger?
 

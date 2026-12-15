@@ -3,7 +3,7 @@ title: "Who Owns the Lakers? Mark Walter, a Pending $12.5 Billion Sale and the B
 seoTitle: "Who Owns the Lakers? Walter, Iger and Kushner, Buss (2026)"
 slug: /who-owns-the-lakers/
 metaDescription: "Mark Walter is the Lakers' majority owner since October 2025, but he agreed in August 2026 to sell to Bob Iger and Josh Kushner for $12.5 billion, pending NBA approval. Where the Buss family and Jeanie Buss stand."
-shortAnswer: "Mark Walter, the Guggenheim Partners and TWG Global chief who also controls the Dodgers, is the Lakers' majority owner. He bought control from the Buss family at a $10 billion valuation, approved by the NBA on October 30, 2025. In August 2026 he agreed to sell to Bob Iger and Josh Kushner for a reported $12.5 billion, a deal that still needed NBA approval as of October 25, 2026. Jeanie Buss remains governor, and the Buss family trust holds about 17.8%."
+shortAnswer: "Mark Walter, the Guggenheim Partners and TWG Global chief who also controls the Dodgers, is the Lakers' majority owner. He bought control from the Buss family at a $10 billion valuation, approved by the NBA on October 30, 2025. In August 2026 he agreed to sell to Bob Iger and Josh Kushner for a reported $12.5 billion, a deal still waiting for the NBA board of governors' vote as of December 15, 2026. Jeanie Buss remains governor, and the Buss family trust holds about 17.8%."
 targetKeyword: who owns the lakers
 secondaryKeywords:
   - lakers owner
@@ -13,7 +13,7 @@ secondaryKeywords:
   - mark walter lakers
   - bob iger josh kushner lakers
 byline: Daniel Mercer
-checked: 2026-10-25
+checked: 2026-12-15
 sources:
   - title: "NBA Board of Governors approves sale of majority interest in Lakers to Mark Walter (NBA.com)"
     url: https://www.nba.com/news/nba-approves-sale-majority-interest-lakers-mark-walter
@@ -48,6 +48,12 @@ sources:
   - title: "It looks like it may be a while before the Lakers' sale gets approved (Lakers Nation)"
     url: https://lakersnation.com/lakers-sale-not-expected-to-be-voted-on-at-upcoming-nba-board-of-governors-meetings/
     date: "2026-09-14"
+  - title: "Lakers Deal Set for Green Light (Front Office Sports)"
+    url: https://frontofficesports.com/newsletter/lakers-deal-set-for-green-light/
+    date: "2026-12-09"
+  - title: "NBA board vote on $12.5 billion Lakers sale expected before end of 2026 (Ministry of Sport)"
+    url: https://ministryofsport.com/nba-board-vote-on-12-5-billion-lakers-sale-to-josh-kushner-and-bob-iger-expected-before-end-of-2026/
+    date: "2026-12-11"
   - title: "Los Angeles Lakers: Ownership history (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Los_Angeles_Lakers#Ownership_history
     date: "accessed 2026-10-25"
@@ -60,7 +66,7 @@ sources:
 
 **By Daniel Mercer | Checked October 25, 2026**
 
-Mark Walter, the Guggenheim Partners and TWG Global chief who also controls the Dodgers, is the Lakers' majority owner. He bought control from the Buss family at a $10 billion valuation, approved by the NBA on October 30, 2025. In August 2026 he agreed to sell to Bob Iger and Josh Kushner for a reported $12.5 billion, a deal that still needed NBA approval as of October 25, 2026. Jeanie Buss remains governor, and the Buss family trust holds about 17.8%.
+Mark Walter, the Guggenheim Partners and TWG Global chief who also controls the Dodgers, is the Lakers' majority owner. He bought control from the Buss family at a $10 billion valuation, approved by the NBA on October 30, 2025. In August 2026 he agreed to sell to Bob Iger and Josh Kushner for a reported $12.5 billion, a deal still waiting for the NBA board of governors' vote as of December 15, 2026. Jeanie Buss remains governor, and the Buss family trust holds about 17.8%.
 
 So the honest answer has two parts: Walter owns the Lakers today, and Iger and Kushner are lined up to own them next. The Buss family, which ran the team from 1979, is split over whether to sell its last shares.
 
@@ -80,10 +86,12 @@ Walter's exact percentage has not been published. If the Buss shares are added t
 
 On August 12, 2026, Iger and Kushner confirmed they had agreed to buy the Lakers from Walter. NBC News and ESPN put the price at $12.5 billion, a record for an American sports team. In a joint statement they said they were "deeply honored for the opportunity to become stewards of the Los Angeles Lakers." Walter said owning the team "has been one of the great honors of my life."
 
-- **Bob Iger** stepped down as Disney CEO in March 2026 and rejoined Thrive Capital, ABC News reported.
+- **Bob Iger** stepped down as Disney CEO in March 2026 and rejoined Thrive Capital, ABC News reported. He leaves Disney's board on December 31, 2026; what he is worth going into the deal is in our [Bob Iger net worth](/bob-iger-net-worth/) investigation.
 - **Josh Kushner** founded Thrive Capital and co-founded Oscar Health. He holds a small stake in the Miami Heat that he would have to give up.
 
-The sale needs a yes vote from at least 23 of the 30 NBA teams. Sources told Sports Business Journal it would not be voted on at the September 2026 Board of Governors meeting, Lakers Nation reported on September 14. I found no approval as of October 25, 2026, so Walter is still the owner of record.
+The sale needs a yes vote from at least 23 of the 30 NBA teams. Sources told Sports Business Journal it would not be voted on at the September 2026 Board of Governors meeting, Lakers Nation reported on September 14. I found no approval as of December 15, 2026, so Walter is still the owner of record.
+
+Front Office Sports reported on December 9, 2026 that the board vote is the last step. It will not happen at the board's December 16 meeting, which is about expansion to Las Vegas and Seattle, but could come at a separate virtual meeting before the end of the year. The same report said the deal is oversubscribed, that minority stakes were first offered at $250 million to $300 million each, and that four sources said the money is in place after Bloomberg reported the buyers might need $2 billion more to buy out the Buss family. Kushner's firm Thrive Eternal will invest alongside him. Neither buyer has disclosed how the ownership splits between them.
 
 Walter sold after less than a year in control. In the same August 12, 2026 report, NBC News noted multiple reports that federal prosecutors in Manhattan and the SEC were investigating Walter and Guggenheim Partners. NBC did not connect the investigations to the sale, and neither the buyers nor Walter did either.
 
@@ -92,7 +100,7 @@ Walter sold after less than a year in control. In the same August 12, 2026 repor
 She owns part of them and still runs them as governor, but control passed to Walter in October 2025. What happens next is in dispute.
 
 - On August 17, 2026, the Buss family said it would sell its remaining shares to Iger and Kushner under a tag-along right in the Walter deal. Four of Jerry Buss's six children had to agree, and TheWrap reported the trust got those votes.
-- Jeanie Buss is contesting it. Her lawyer wrote that "No sale of the JAB Trust's 17.8% ownership interest" can go ahead without approval by the co-trustees, NBC News reported. A court hearing is scheduled for December 2026.
+- Jeanie Buss is contesting it. Her lawyer wrote that "No sale of the JAB Trust's 17.8% ownership interest" can go ahead without approval by the co-trustees, NBC News reported. A California hearing on the dispute is set for January 29, 2027, Front Office Sports reported, while ESPN reported the family was nearing a deal under which Jeanie Buss would sell, buy back a minority stake and stay on as an alternate governor.
 - If the family shares are sold, she would lose the governor role, because the NBA requires a governor to hold at least 15% of the team.
 
 ## Every controlling owner of the Lakers
@@ -124,7 +132,7 @@ She owns part of them and still runs them as governor, but control passed to Wal
 | 2013 | Jerry Buss dies; Jeanie Buss becomes controlling owner and governor | - | The New York Times, 2013 |
 | 2021 | Anschutz sells his roughly 27% stake to Mark Walter and Todd Boehly | About $5 billion team value | Los Angeles Times, June 26, 2021 |
 | 2025 | Buss family sells control to Walter; NBA approves on October 30 | $10 billion team value | NBA.com, October 30, 2025 |
-| 2026 | Walter agrees on August 12 to sell to Iger and Kushner; NBA approval pending as of October 25 | $12.5 billion, reported | NBC News, August 12, 2026 |
+| 2026 | Walter agrees on August 12 to sell to Iger and Kushner; NBA board vote pending as of December 15 | $12.5 billion, reported | NBC News, August 12, 2026 |
 
 From Cooke's $5.175 million in 1965 to Walter's $10 billion in 2025, the team's value rose about 1,900-fold in 60 years. The Iger and Kushner price would add another 25% in about 10 months.
 
