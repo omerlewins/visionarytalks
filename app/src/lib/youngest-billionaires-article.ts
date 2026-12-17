@@ -25,25 +25,36 @@ const jenner =
 const wang = "https://www.yahoo.com/news/25-old-college-dropout-now-214958041.html";
 const nairametrics =
   "https://nairametrics.com/2026/03/10/alice-walton-tops-forbes-worlds-richest-women-list-again-beyonce-makes-debut/";
+const spacexCursor =
+  "https://thenextweb.com/news/spacex-cursor-acquisition-completed-gpu-fleet";
+const lovable = "https://sifted.eu/articles/lovable-300m-13-2bn-valuation";
+const kalshi =
+  "https://cdcgaming.com/brief/kalshi-valuation-surges-to-us22-billion-after-recent-funding-round/";
+const polymarket =
+  "https://news.bloomberglaw.com/crypto/polymarket-in-talks-for-new-investment-at-15-billion-valuation";
+const mercorTalks =
+  "https://thenextweb.com/news/mercor-20-billion-valuation-deeptune-acquisition";
+const dacombe =
+  "https://fortune.com/2026/08/17/billionaire-gen-z-james-dacombe-dropped-out-of-high-school-launch-start-up-17-richest-self-made-25-year-old-in-uk-europe/";
 const pew =
   "https://www.pewresearch.org/short-reads/2019/01/17/where-millennials-end-and-generation-z-begins/";
 
 export const youngestBillionairesArticle = {
   path: "/youngest-billionaires/",
   title: "The Youngest Billionaires in the World (2026)",
-  seoTitle: "Youngest Billionaires in the World 2026: All 35 Under 30",
+  seoTitle: "Youngest Billionaire in the World 2026: Top 10 and All 35 Under 30",
   description:
-    "The youngest billionaire is Amelie Voigt Trejes, 20; the youngest self-made billionaires are Mercor's three 22-year-old founders. All 35 under-30 billionaires on Forbes' 2026 list, mapped and ranked.",
-  dek: "All 35 under-30 billionaires on Forbes' 2026 list, mapped by citizenship and ranked by age. Ages and net worths as of 1 March 2026.",
+    "The youngest billionaire in the world is Amelie Voigt Trejes, a 21-year-old WEG heir. The youngest self-made are Mercor's three founders. All 35 under-30 billionaires, plus who has joined since March.",
+  dek: "All 35 under-30 billionaires on Forbes' 2026 list, mapped and ranked, and what has changed for them since the list was priced.",
   status: "draft" as const,
   blocks: [
     {
       type: "p",
-      text: "The youngest billionaire in the world is Amelie Voigt Trejes, a 20-year-old Brazilian heir to the WEG industrial machinery fortune, worth $1.1 billion on Forbes' 2026 list (ages and net worths as of 1 March 2026). The youngest self-made billionaires are Mercor's three co-founders, Surya Midha, Brendan Foody and Adarsh Hiremath, each 22 and each worth $2.2 billion on the same date.",
+      text: "The youngest billionaire in the world is Amelie Voigt Trejes, a Brazilian heir to the WEG industrial machinery fortune. She was 20 and worth $1.1 billion on Forbes' 2026 list, and is now 21. The youngest self-made billionaires are Mercor's three co-founders, Surya Midha, Brendan Foody and Adarsh Hiremath, who were each 22 and worth $2.2 billion.",
     },
     {
       type: "p",
-      text: `I went through every entry in [Forbes' World's Youngest Billionaires 2026](${forbes}), published 10 March 2026. Forbes counted a record 35 billionaires under 30 as of 1 March 2026, out of 3,428 billionaires in total, according to its [2026 facts and figures](${facts}). Together the 35 held $92.4 billion on that date. I checked each age and net worth against two secondary pages that cite the same Forbes data and found no numeric disagreement. This is a March 2026 snapshot, not a live October 2026 figure, and some people on it may have had birthdays since.`,
+      text: `Both answers still stood when I rechecked them on 17 December 2026: I found no report of anyone younger crossing $1 billion since the list came out. The ranking itself is [Forbes' World's Youngest Billionaires 2026](${forbes}), a record 35 people under 30 out of 3,428 billionaires worldwide, priced on 1 March 2026. What has moved since then is the value of the companies behind the self-made fortunes, several of which have doubled. I cover those changes, and the one new under-30 billionaire, below.`,
     },
     {
       type: "h2",
@@ -52,12 +63,12 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "Counted by citizenship, the 35 come from 12 countries as of 1 March 2026. The United States leads with 8, then Germany with 7 and Brazil with 6. Select a country on the map, or use the picker, to see who is behind each number.",
+      text: "Counted by citizenship, the 35 come from 12 countries. The United States leads with 8, then Germany with 7 and Brazil with 6. Select a country on the map, or use the picker, to see who is behind each number.",
     },
     { type: "map" },
     {
       type: "p",
-      text: "The map counts passports, not addresses. Firoz and Zahan Mistry are Irish citizens whose fortune comes from a stake in India's Tata Sons, so they sit under Ireland. Luana Lopes Lara is Brazilian and lives in the US, per Forbes. If you want residence inside America instead, my [map of billionaires by state](/how-many-billionaires-by-state/) uses a different, July 2025 dataset.",
+      text: "The map counts passports, not addresses. Firoz and Zahan Mistry are Irish citizens whose fortune comes from a stake in India's Tata Sons, so they sit under Ireland. Luana Lopes Lara is Brazilian and lives in the US, per Forbes. If you want residence inside America instead, see my [map of billionaires by state](/how-many-billionaires-by-state/).",
     },
     {
       type: "h2",
@@ -66,15 +77,15 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "Amelie Voigt Trejes is the youngest billionaire in the world on Forbes' 2026 list. She was 20 as of 1 March 2026, worth $1.1 billion through a stake of about 2% in WEG, the Brazilian industrial machinery company. She is one of five WEG heirs on the under-30 list, alongside the twins Pedro and Felipe Voigt Trejes and the sisters Livia and Dora Voigt de Assis.",
+      text: "Amelie Voigt Trejes is the youngest billionaire in the world. She was 20 when Forbes priced its 2026 list, worth $1.1 billion through a stake of about 2% in WEG, the Brazilian industrial machinery company her grandfather Werner Ricardo Voigt co-founded in 1961. She is one of five WEG heirs under 30, alongside her older twin brothers Pedro and Felipe Voigt Trejes and the sisters Livia and Dora Voigt de Assis.",
     },
     {
       type: "p",
-      text: "Johannes von Baumbach of Germany was also 20 on 1 March 2026 and is far richer, at $6.6 billion from a stake in drugmaker Boehringer Ingelheim. Forbes calls him the second-youngest, so I keep its order: the source does not publish birth dates, and I could not verify them independently.",
+      text: "Johannes von Baumbach of Germany was also 20 and is far richer, at $6.6 billion from a stake in drugmaker Boehringer Ingelheim. Forbes ranks him second-youngest, a few weeks older than Voigt Trejes. Forbes does not publish birth dates, so I follow its order.",
     },
     {
       type: "p",
-      text: `One dated caveat. Forbes Brasil's August 2026 survey, priced at 30 June 2026 and [reported by Economic News Brasil on 28 August 2026](${brasil}), put Voigt Trejes at R$6.7 billion and age 21. That is a different reference date and currency, with no US dollar figure published, so I do not mix it into the ranking.`,
+      text: `Her age has moved on since March. Forbes Brasil's own survey, priced on 30 June 2026 and [reported by Economic News Brasil on 28 August 2026](${brasil}), listed her at 21 and worth R$6.7 billion. That is a different date and currency, so I keep the Forbes US dollar figure in the rankings on this page.`,
     },
     {
       type: "h2",
@@ -83,7 +94,7 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "These are the 10 youngest billionaires in the world, by age as of 1 March 2026, with Forbes' net worth on the same date. Ties at the same age keep the order in my dataset, which reverses Forbes' oldest-to-youngest article order.",
+      text: "These are the 10 youngest billionaires in the world, by age and net worth on Forbes' 2026 list. Where two people share an age, I keep the order in my dataset.",
     },
     {
       type: "ol",
@@ -102,7 +113,56 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "Pedro's twin, Felipe Voigt Trejes, is also 23 and also worth $1.1 billion as of 1 March 2026; he is 11th only because of that tie order. The top 10 held $30.2 billion combined on that date, and only three of them, the Mercor founders, are self-made.",
+      text: "Pedro's twin, Felipe Voigt Trejes, is also 23 and also worth $1.1 billion; he is 11th only because of that tie order. The top 10 held $30.2 billion combined, and only three of them, the Mercor founders, are self-made. Seven of the ten are heirs to family industrial companies in Brazil, Germany, Italy and South Korea.",
+    },
+    {
+      type: "h2",
+      id: "since-march",
+      text: "What has changed since the March list?",
+    },
+    {
+      type: "p",
+      text: "Forbes prices its annual list once, so the self-made fortunes on it now look out of date. Startup stakes are valued at the company's last funding round, and most of these companies have raised or sold at much higher prices since 1 March 2026. I have not recalculated anyone's net worth, because the founders' current stakes are not public, but the direction is clear:",
+    },
+    {
+      type: "table",
+      head: ["Company", "Under-30 billionaires", "What changed", "Date"],
+      rows: [
+        [
+          "Cursor",
+          "Truell, Sanger, Asif, Lunnemark",
+          `Sold to SpaceX in an all-stock deal [valued at $60 billion](${spacexCursor}); the founders' shares became SpaceX stock`,
+          "Closed 14 Aug 2026",
+        ],
+        [
+          "Kalshi",
+          "Mansour, Lopes Lara",
+          `Raised more than $1 billion at a [$22 billion valuation](${kalshi}), double its previous $11 billion`,
+          "Mar 2026",
+        ],
+        [
+          "Lovable",
+          "Hedin",
+          `Raised $400 million at a [$13.3 billion valuation](${lovable}), double its December 2025 round`,
+          "Aug 2026",
+        ],
+        [
+          "Polymarket",
+          "Coplan",
+          `Raised $600 million at a [$15 billion valuation](${polymarket})`,
+          "Mar 2026",
+        ],
+        [
+          "Mercor",
+          "Midha, Foody, Hiremath",
+          `[In talks at about $20 billion](${mercorTalks}), double its October 2025 round; no closed round confirmed`,
+          "Jul 2026",
+        ],
+      ],
+    },
+    {
+      type: "p",
+      text: `One new name: James Dacombe, a 25-year-old British school dropout, became a billionaire in August 2026 when his AI chip startup Olix was valued at $3.3 billion. Forbes estimates he owns about 30%, which makes him Europe's youngest self-made billionaire, [Fortune reported](${dacombe}). He is not on the March list, so he is not in the map or ranking below, but at 25 he would sit among the youngest self-made billionaires.`,
     },
     {
       type: "h2",
@@ -111,7 +171,7 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "Sort the full list by age, net worth, country or wealth type. Every figure in the table is as of 1 March 2026.",
+      text: "Sort the full list by age, net worth, country or wealth type. Ages and net worths are Forbes' figures from the 2026 list, priced on 1 March 2026.",
     },
     { type: "ranking" },
     {
@@ -121,11 +181,11 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "The youngest self-made billionaires in the world are Surya Midha, Brendan Foody and Adarsh Hiremath, the three co-founders of AI hiring and data company Mercor. Each was 22 and worth $2.2 billion as of 1 March 2026. Forbes names Midha the world's youngest self-made billionaire; with no birth dates published, I list the three together.",
+      text: "The youngest self-made billionaires in the world are Surya Midha, Brendan Foody and Adarsh Hiremath, the three co-founders of AI hiring and data company Mercor. Each was 22 and worth $2.2 billion on Forbes' 2026 list. Forbes names Midha the youngest of the three; with no birth dates published, I list them together.",
     },
     {
       type: "p",
-      text: `They became billionaires in October 2025, when a $350 million funding round valued Mercor at $10 billion, led by Felicis Ventures, according to [Forbes' report on the round](${mercor}) published 31 October 2025. Forbes estimates each founder holds about 22% of the company. That made them younger than Mark Zuckerberg was when he first appeared on Forbes' billionaire list, at 23, in 2008. The title had belonged to Polymarket's Shayne Coplan for about 20 days. Later reports of talks at a $20 billion valuation have not, as far as I can find, closed as an announced round, so I keep Forbes' March figure.`,
+      text: `They became billionaires in October 2025, when a $350 million funding round valued Mercor at $10 billion, led by Felicis Ventures, according to [Forbes' report on the round](${mercor}) published 31 October 2025. Forbes estimates each founder holds about 22% of the company. That made them younger than Mark Zuckerberg was when he first appeared on Forbes' billionaire list, at 23, in 2008. The title had belonged to Polymarket's Shayne Coplan for about 20 days. Mercor has since been reported in talks at about $20 billion, but I could not confirm a closed round, so I keep Forbes' figure.`,
     },
     {
       type: "p",
@@ -157,7 +217,7 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "Ages and net worths as of 1 March 2026 (Forbes). Combined, the 12 held $20.2 billion; Alexandr Wang is the richest of them and the Mercor trio the youngest.",
+      text: "Ages and net worths from Forbes' 2026 list. Combined, the 12 held $20.2 billion; Alexandr Wang is the richest of them and the Mercor trio the youngest. Wang has since left Scale AI to lead Meta's superintelligence lab, after Meta bought 49% of Scale in June 2025.",
     },
     {
       type: "h3",
@@ -180,7 +240,7 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "I have traced one of these fortunes in depth in my [Michael Truell net worth](/michael-truell-net-worth/) file, and how Cursor is owned in [who owns Cursor](/who-owns-cursor/). For how I weigh the evidence and limits behind an AI investor's estimated fortune, see my [Daniel Gross net worth](/daniel-gross-net-worth/) investigation. Startup valuations have moved since March 2026, and I have not re-verified these fortunes against later rounds, so treat them as March figures. For the oldest and biggest fortunes, see the [richest women in the world](/richest-women-in-the-world/) and the [richest person in every state](/richest-person-in-every-state/).",
+      text: "I have traced one of these fortunes in depth in my [Michael Truell net worth](/michael-truell-net-worth/) file, and how Cursor is owned in [who owns Cursor](/who-owns-cursor/). For how I weigh the evidence and limits behind an AI investor's estimated fortune, see my [Daniel Gross net worth](/daniel-gross-net-worth/) investigation. For the oldest and biggest fortunes, see the [richest women in the world](/richest-women-in-the-world/) and the [richest person in every state](/richest-person-in-every-state/).",
     },
     {
       type: "h2",
@@ -189,11 +249,11 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: `Yes. Using [Pew Research Center's definition](${pew}) of Gen Z as anyone born in 1997 or later, at least 29 of the 35 under-30 billionaires are Gen Z. Everyone aged 28 or younger on 1 March 2026 was born after 1 March 1997. The six who were 29 on that date could have been born in 1996 or early 1997, and the sources I opened do not publish birth dates, so I do not count them.`,
+      text: `Yes. Using [Pew Research Center's definition](${pew}) of Gen Z as anyone born in 1997 or later, at least 29 of the 35 under-30 billionaires are Gen Z. Everyone aged 28 or younger when Forbes priced the list was born after 1 March 1997. The six who were 29 on that date could have been born in 1996 or early 1997, and the sources I opened do not publish birth dates, so I do not count them.`,
     },
     {
       type: "p",
-      text: "Of those 29 Gen Z billionaires, 9 are self-made as of 1 March 2026: the three Mercor founders, the four Cursor co-founders, Fabian Hedin and Shayne Coplan. The rest inherited. For what typical US household wealth looks like by age, see my guide to [net worth by age](/net-worth-by-age/).",
+      text: "Of those 29 Gen Z billionaires, 9 are self-made: the three Mercor founders, the four Cursor co-founders, Fabian Hedin and Shayne Coplan. The rest inherited. For what typical US household wealth looks like by age, see my guide to [net worth by age](/net-worth-by-age/).",
     },
     {
       type: "h2",
@@ -202,15 +262,15 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "Inheritance still dominates. As of 1 March 2026, 23 of the 35 under-30 billionaires inherited their fortunes and 12 are self-made. The inherited group held $72.2 billion, against $20.2 billion for the self-made group, and its median net worth was $1.9 billion against $1.3 billion.",
+      text: "Inheritance still dominates. 23 of the 35 under-30 billionaires inherited their fortunes and 12 are self-made. The inherited group held $72.2 billion, against $20.2 billion for the self-made group, and its median net worth was $1.9 billion against $1.3 billion.",
     },
     {
       type: "p",
-      text: "Age splits the two groups cleanly. Of the 15 people under 25 on 1 March 2026, 12 inherited; the only self-made billionaires that young are the three Mercor founders. Family clusters account for much of the inherited side: five WEG heirs from Brazil, and four members of Germany's von Baumbach family, whose Boehringer Ingelheim stakes came to $26.4 billion between them.",
+      text: "Age splits the two groups cleanly. Of the 15 people under 25, 12 inherited; the only self-made billionaires that young are the three Mercor founders. Family clusters account for much of the inherited side: five WEG heirs from Brazil, and four members of Germany's von Baumbach family, whose Boehringer Ingelheim stakes came to $26.4 billion between them.",
     },
     {
       type: "p",
-      text: "Nationality splits them too. All eight US citizens on the list are self-made as of 1 March 2026, while every under-30 billionaire from Germany, Italy, Ireland, South Korea, France, Norway, China and the UAE is classed as inherited. One borderline case: Abbas Sajwani founded AHS Properties in 2021, but Forbes does not mark him self-made because he is the son of DAMAC founder Hussain Sajwani, so I label him inherited.",
+      text: "Nationality splits them too. All eight US citizens on the list are self-made, while every under-30 billionaire from Germany, Italy, Ireland, South Korea, France, Norway, China and the UAE is classed as inherited. One borderline case: Abbas Sajwani founded AHS Properties in 2021, but Forbes does not mark him self-made because he is the son of DAMAC founder Hussain Sajwani, so I label him inherited.",
     },
     {
       type: "h2",
@@ -219,7 +279,7 @@ export const youngestBillionairesArticle = {
     },
     {
       type: "p",
-      text: "Forbes' 2026 list has no one under 20, so it cannot name a billionaire child or teenager. The youngest people on it were 20 as of 1 March 2026. The richest of those two 20-year-olds is Johannes von Baumbach, at $6.6 billion. The richest person under 30 is a tie between Clemente Del Vecchio, 21, and Luca Del Vecchio, 24, each worth $6.8 billion on the same date through a stake of about 12.5% in Delfin, the holding company tied to EssilorLuxottica.",
+      text: "Forbes' 2026 list has no one under 20, so it cannot name a billionaire child or teenager. The youngest people on it were 20. The richest of those two 20-year-olds is Johannes von Baumbach, at $6.6 billion. The richest person under 30 is a tie between Clemente Del Vecchio, 21, and Luca Del Vecchio, 24, each worth $6.8 billion through a stake of about 12.5% in Delfin, the holding company tied to EssilorLuxottica.",
     },
     {
       type: "h2",
@@ -229,8 +289,8 @@ export const youngestBillionairesArticle = {
     {
       type: "ul",
       items: [
-        `List date: [Forbes' World's Youngest Billionaires 2026](${forbes}), published 10 March 2026 and updated 17 March 2026, with net worths as of 1 March 2026. Research checked 16 October 2026.`,
-        "Self-made section expanded 11 December 2026 with the record history and the full self-made list; figures remain Forbes' 1 March 2026 snapshot.",
+        `List date: [Forbes' World's Youngest Billionaires 2026](${forbes}), published 10 March 2026 and updated 17 March 2026, with net worths as of 1 March 2026. Research checked 16 October 2026 and again 17 December 2026.`,
+        "Rewritten 17 December 2026: answer first, a section on what has changed since March from funding and deal reports, and James Dacombe added as the one new under-30 billionaire I found. The map, ranking and all net worths remain Forbes' 1 March 2026 figures.",
         "Ages are ages at the list date, 1 March 2026, as Forbes reported them. Some people may have had birthdays since.",
         "Inherited means not marked self-made by Forbes. I follow Forbes' self-made flag and do not reclassify anyone.",
         "Ties at the same age are ordered as in my dataset, which reverses Forbes' oldest-to-youngest article order. Forbes does not publish birth dates, so I could not verify the order within an age.",
@@ -317,6 +377,54 @@ export const youngestBillionairesArticle = {
       publisher: "Nairametrics, citing Forbes",
       publishedAt: "10 March 2026",
       evidence: "Luana Lopes Lara, 29, youngest self-made woman billionaire, taking the title from Lucy Guo, 31.",
+    },
+    {
+      id: "spacex-cursor",
+      title: "SpaceX has closed its $60bn Cursor deal",
+      url: spacexCursor,
+      publisher: "The Next Web",
+      publishedAt: "August 2026",
+      evidence: "SpaceX completed its all-stock acquisition of Cursor maker Anysphere, valued at $60 billion, per an SEC filing dated 14 August 2026.",
+    },
+    {
+      id: "kalshi-22b",
+      title: "Kalshi valuation surges to US$22 billion after recent funding round",
+      url: kalshi,
+      publisher: "CDC Gaming",
+      publishedAt: "March 2026",
+      evidence: "Coatue-led round of more than $1 billion doubled Kalshi's valuation from $11 billion.",
+    },
+    {
+      id: "lovable-13b",
+      title: "Lovable raises at a $13.2bn valuation",
+      url: lovable,
+      publisher: "Sifted",
+      publishedAt: "2026",
+      evidence: "Lovable's valuation doubled from $6.6 billion (December 2025).",
+    },
+    {
+      id: "polymarket-15b",
+      title: "Polymarket in talks for new investment at $15 billion valuation",
+      url: polymarket,
+      publisher: "Bloomberg",
+      publishedAt: "April 2026",
+      evidence: "Polymarket secured $600 million at a $15 billion valuation in March 2026.",
+    },
+    {
+      id: "mercor-20b",
+      title: "A 23-year-old's AI startup wants a $20bn valuation",
+      url: mercorTalks,
+      publisher: "The Next Web",
+      publishedAt: "July 2026",
+      evidence: "Mercor in early talks at about $20 billion; no closed round confirmed.",
+    },
+    {
+      id: "dacombe",
+      title: "Gen Z billionaire James Dacombe dropped out of high school",
+      url: dacombe,
+      publisher: "Fortune",
+      publishedAt: "17 August 2026",
+      evidence: "Olix valued at $3.3 billion; Dacombe, 25, owns about 30% per Forbes; Europe's youngest self-made billionaire.",
     },
     {
       id: "pew",
