@@ -77,7 +77,7 @@ if (
     run("npx tsx scripts/refresh-leader-story.ts --apply --slug " + slug);
 // Approved ownership investigation refreshes; PRODUCTION_OWNERSHIP_REFRESH
 // may list several.
-const approvedOwnershipRefresh = ["cohere"];
+const approvedOwnershipRefresh = ["cohere", "canva"];
 if (
   process.env.VERCEL_ENV === "production" &&
   process.env.APP_ENV === "production" &&
