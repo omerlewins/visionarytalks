@@ -1,5 +1,5 @@
 ---
-title: "How Many Billionaires Live in Each State? California Leads With 255, but Texas Now Holds More Billionaire Wealth"
+title: "Billionaires by State: California Has 255, but Texas Now Holds More Billionaire Wealth"
 slug: /how-many-billionaires-by-state/
 seoTitle: "Billionaires by State 2026: Which State Has the Most?"
 metaDescription: "California has the most billionaires, 255 in Forbes' October 2026 count, ahead of New York (153), Florida (138) and Texas (88). Texas billionaires are now worth more. All 50 states inside."
@@ -37,7 +37,7 @@ sources:
     date: "accessed 2026-10-11"
 ---
 
-# How Many Billionaires Live in Each State? California Leads With 255, but Texas Now Holds More Billionaire Wealth
+# Billionaires by State: California Has 255, but Texas Now Holds More Billionaire Wealth
 
 **By Daniel Mercer | Checked December 17, 2026**
 
