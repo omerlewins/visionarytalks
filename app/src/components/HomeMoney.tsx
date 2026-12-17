@@ -229,13 +229,13 @@ export function HomeMoney({
           <article className="money-age">
             <EditorialChart
               title="Median net worth by age"
-              subtitle="US households · 2022 dollars"
+              subtitle="US households · 2025 dollars"
               series={[
                 { name: "Median net worth", points: reference.age.values },
               ]}
               source={
                 <p>
-                  Federal Reserve, SCF 2022. Exact values retained from the{" "}
+                  Federal Reserve, SCF 2025. Exact values retained from the{" "}
                   <a href={reference.age.article}>
                     published net worth by age table
                   </a>

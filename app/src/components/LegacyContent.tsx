@@ -15,6 +15,7 @@ import { SteinbrennerFamilyTree } from "./SteinbrennerFamilyTree";
 import { MoneyGraphic } from "./MoneyWorldGraphics";
 import { SportsPayGraphic } from "./SportsPayGraphics";
 import { PayRaiseGraphic } from "./PayRaiseGraphics";
+import { NetWorthByAgeGraphic } from "./NetWorthByAgeGraphics";
 import { AtcPayEmbed, atcPayMarker } from "./AtcPayEmbed";
 import { RichListEmbed, richListMarker } from "./RichListEmbed";
 import { ReportGraphicEmbed, reportGraphicMarker } from "./ReportGraphicsEmbed";
@@ -61,6 +62,9 @@ const sportsPayMarkers =
 // <div id="vt-payraise-KIND"></div> (kinds handled in PayRaiseGraphics).
 const payRaiseMarkers =
   /<div id="vt-payraise-((?:mil|gs|history)-[a-z-]+)"><\/div>/g;
+// /net-worth-by-age/ places its calculator and graphics with
+// <div id="vt-nwa-KIND"></div> (kinds handled in NetWorthByAgeGraphics).
+const netWorthAgeMarkers = /<div id="vt-nwa-(calculator|change|top)"><\/div>/g;
 export function LegacyContent({
   html,
   ownership,
@@ -117,6 +121,25 @@ export function LegacyContent({
         {parts.map((part, i) =>
           i % 2 ? (
             <SportsPayGraphic key={i} kind={part} />
+          ) : (
+            <div
+              key={i}
+              dangerouslySetInnerHTML={{
+                __html: i === 0 ? opening(part) : editorialTables(part),
+              }}
+            />
+          ),
+        )}
+      </div>
+    );
+  }
+  if (/<div id="vt-nwa-(?:calculator|change|top)"><\/div>/.test(clean)) {
+    const parts = clean.split(netWorthAgeMarkers);
+    return (
+      <div className="legacy-content">
+        {parts.map((part, i) =>
+          i % 2 ? (
+            <NetWorthByAgeGraphic key={i} kind={part} />
           ) : (
             <div
               key={i}
