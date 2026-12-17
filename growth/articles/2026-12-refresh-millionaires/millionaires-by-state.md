@@ -65,7 +65,7 @@ California, by a wide margin. Windfall, a wealth-data company that models the ne
 | 9 | Georgia | 690,000 | 18.5% |
 | 10 | Virginia | 680,000 | 21.0% |
 
-New Jersey and Texas are tied because Windfall publishes its counts rounded to the nearest 10,000. I list New Jersey first only because its unrounded share is far higher; the source does not say which is larger.
+New Jersey and Texas are tied because Windfall publishes its counts rounded to the nearest 10,000. I list New Jersey first only for its far higher share; the source does not say which count is larger.
 
 <h2 id="two-numbers">Why do you see two different numbers for California?</h2>
 
