@@ -9,16 +9,16 @@
     "source": "https://www.federalreserve.gov/publications/files/scf23.pdf"
   },
   "age": {
-    "period": "2022",
-    "source": "https://www.federalreserve.gov/publications/files/scf23.pdf",
+    "period": "2025",
+    "source": "https://www.federalreserve.gov/publications/files/scf26.pdf",
     "article": "/net-worth-by-age/",
     "values": [
-      { "label": "Under 35", "value": 39000, "display": "$39,000" },
-      { "label": "35-44", "value": 135600, "display": "$135,600" },
-      { "label": "45-54", "value": 247200, "display": "$247,200" },
-      { "label": "55-64", "value": 364500, "display": "$364,500" },
-      { "label": "65-74", "value": 409900, "display": "$409,900" },
-      { "label": "75+", "value": 335600, "display": "$335,600" }
+      { "label": "Under 35", "value": 33000, "display": "$33,000" },
+      { "label": "35-44", "value": 155600, "display": "$155,600" },
+      { "label": "45-54", "value": 253700, "display": "$253,700" },
+      { "label": "55-64", "value": 411900, "display": "$411,900" },
+      { "label": "65-74", "value": 431300, "display": "$431,300" },
+      { "label": "75+", "value": 504900, "display": "$504,900" }
     ]
   }
 }

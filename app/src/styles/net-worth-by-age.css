@@ -1,0 +1,70 @@
+/* /net-worth-by-age/ calculator: inputs, result and percentile strip, on the
+   shared .sp dark panel (sports-pay-graphics.css). */
+.nwa-form { display: grid; grid-template-columns: 140px 1fr; gap: 14px; margin-bottom: 14px; }
+.nwa-form label,
+.nwa-sum label { display: flex; flex-direction: column; gap: 6px; margin: 0; }
+.nwa-form label > span,
+.nwa-sum label > span {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sp-muted);
+}
+.nwa-sum label > span { text-transform: none; letter-spacing: 0; font-size: 12.5px; }
+.nwa-form small { font-size: 12px; color: var(--sp-muted); }
+.sp .nwa-form input,
+.sp .nwa-sum input {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--sp-panel);
+  border: 1px solid var(--sp-line);
+  border-radius: 4px;
+  padding: 10px 12px;
+  color: #fff;
+  font: 700 20px/1.2 Georgia, "Times New Roman", serif;
+}
+.sp .nwa-sum input { font-size: 15px; padding: 7px 10px; }
+.sp .nwa-form input:focus-visible,
+.sp .nwa-sum input:focus-visible,
+.nwa-sum summary:focus-visible { outline: 2px solid var(--sp-gold); outline-offset: 2px; }
+.nwa-sum { margin: 0 0 16px; border: 1px solid var(--sp-line); border-radius: 4px; padding: 10px 14px; background: rgba(255, 255, 255, 0.02); }
+.nwa-sum summary { cursor: pointer; font-weight: 700; color: #fff; }
+.nwa-sum-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+.nwa-sum fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.nwa-sum legend { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sp-gold); font-weight: 700; margin-bottom: 8px; }
+.nwa-sum-total { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 14px 0 0; }
+.nwa-sum-total b { font: 700 20px/1 Georgia, serif; color: #fff; }
+.nwa-sum-total .sp-more { margin: 0; }
+.nwa-sum-total .sp-more:disabled { opacity: 0.45; cursor: default; }
+
+.nwa-result { margin-top: 6px; }
+.nwa-msg { color: var(--sp-muted); }
+.nwa-headline { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center; margin: 0 0 8px; }
+.nwa-headline strong { font: 700 clamp(40px, 7vw, 60px) / 1 Georgia, serif; color: var(--sp-gold); white-space: nowrap; }
+.nwa-headline span { font-size: 15.5px; color: var(--sp-text); max-width: 420px; }
+
+.nwa-strip { padding: 34px 8px 44px; }
+.nwa-strip-track { position: relative; height: 12px; border-radius: 6px; background: rgba(255, 255, 255, 0.1); }
+.nwa-strip-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px 0 0 6px; background: linear-gradient(90deg, rgba(51, 140, 237, 0.35), #338ced); transition: width 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.nwa-tick { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 1px solid rgba(255, 255, 255, 0.45); }
+.nwa-tick small,
+.nwa-tick b { position: absolute; left: 0; transform: translateX(-50%); white-space: nowrap; font-size: 11px; }
+.nwa-tick small { top: 22px; color: var(--sp-muted); }
+.nwa-tick b { top: 36px; color: #fff; font-weight: 700; }
+.nwa-you { position: absolute; top: -8px; bottom: -8px; width: 0; border-left: 3px solid #fff; transition: left 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.nwa-you em { position: absolute; bottom: 24px; left: 0; transform: translateX(-50%); white-space: nowrap; font-style: normal; font-weight: 700; font-size: 12px; color: var(--sp-bg); background: #fff; padding: 3px 7px; border-radius: 3px; }
+
+@media (max-width: 560px) {
+  .nwa-form { grid-template-columns: 1fr; gap: 12px; }
+  .sp .nwa-form label:first-child input { max-width: 140px; }
+  .nwa-sum-grid { grid-template-columns: 1fr; }
+  .nwa-headline { grid-template-columns: 1fr; }
+  .nwa-tick:nth-child(2) small, .nwa-tick:nth-child(2) b,
+  .nwa-tick:nth-child(5) small, .nwa-tick:nth-child(5) b { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nwa-strip-fill, .nwa-you { transition: none; }
+}
+@media (forced-colors: active) {
+  .nwa-strip-fill, .nwa-you { forced-color-adjust: none; border-color: CanvasText; }
+}
