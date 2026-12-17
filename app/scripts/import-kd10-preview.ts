@@ -663,6 +663,22 @@ const batches = {
       "Money",
     ),
   ],
+  // December 17 2026, batch 2: WordPress-era brand ownership pages that lost
+  // clicks after the December 2026 spam update, rewritten in place.
+  "refresh-2026-12-lost-b": async () => {
+    const dir = "growth/articles/2026-12-refresh-lost/";
+    return Promise.all(
+      [
+        "who-owns-barstool-sports",
+        "who-owns-canada-dry",
+        "who-owns-panera-bread",
+        "who-owns-buffalo-wild-wings",
+        "who-owns-arbys",
+      ].map((file) =>
+        markdownArticle(dir + file + ".md", "ownership", "Ownership"),
+      ),
+    );
+  },
   "refresh-2026-12-millionaires": async () => [
     await markdownArticle(
       "growth/articles/2026-12-refresh-millionaires/millionaires-by-state.md",
