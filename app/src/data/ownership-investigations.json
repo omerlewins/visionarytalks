@@ -689,6 +689,36 @@
       "accessed": "2026-12-15",
       "evidence": "More than C$4B in R&D and AI infrastructure in Canada between 2024 and 2031; more than 1,500 added Canada-based roles by 2031.",
       "type": "primary"
+    },
+    "canva-tender-2025": {
+      "id": "canva-tender-2025",
+      "title": "Canva valued at $42 billion in employee share sale",
+      "url": "https://www.forbes.com.au/news/billionaires/canva-valued-at-42-billion-in-employee-share-sale/",
+      "publisher": "Forbes Australia",
+      "date": "2025-08",
+      "accessed": "2026-12-17",
+      "evidence": "August 2025 employee share sale at a $42B valuation, led by Fidelity with J.P. Morgan Asset Management as a new buyer; up from $32B in 2024.",
+      "type": "reported"
+    },
+    "canva-markdown-2026": {
+      "id": "canva-markdown-2026",
+      "title": "Canva just wiped another $11 billion from its valuation",
+      "url": "https://www.smartcompany.com.au/startupsmart/canva-wiped-11-billion-from-valuation/",
+      "publisher": "SmartCompany",
+      "date": "2026-08-18",
+      "accessed": "2026-12-17",
+      "evidence": "Blackbird and Airtree marked Canva down 17% to US$34.9B; employee share valuation fell from US$38.9B to US$31B; growth forecast cut from 30% to 20%; June-quarter revenue US$921.9M, cash US$1.47B.",
+      "type": "reported"
+    },
+    "canva-restructure-2026": {
+      "id": "canva-restructure-2026",
+      "title": "Canva to cut or redeploy 22% of staff following 'hardest year yet'",
+      "url": "https://www.adweek.com/creativity/canva-to-cut-or-redeploy-22-of-staff-following-hardest-year-yet/",
+      "publisher": "Adweek",
+      "date": "2026-11-03",
+      "accessed": "2026-12-17",
+      "evidence": "Restructuring affecting 1,271 roles, about 22% of staff, announced by Melanie Perkins; product, growth and platform merged into one organisation.",
+      "type": "reported"
     }
   },
   "files": [
@@ -1260,8 +1290,8 @@
     },
     {
       "version": "ownership-v1",
-      "checked": "2026-10-12",
-      "updated": "2026-10-12",
+      "checked": "2026-12-17",
+      "updated": "2026-12-17",
       "published": null,
       "status": "review",
       "slug": "canva",
@@ -1275,12 +1305,12 @@
         "Cliff Obrecht",
         "Cameron Adams"
       ],
-      "title": "Who owns Canva? The US restructure preserved its owners’ rights",
-      "dek": "A tax ruling explains the holding-company share exchange and why it did not itself make Canva public.",
-      "answer": "Canva is owned by private shareholders through Canva, Inc., the US ultimate holding company identified in the Australian tax ruling. Founders and investors including Blackbird and T. Rowe Price have backed the group. As of October 12, 2026, complete current holdings and voting percentages are not disclosed in the reviewed records.",
+      "title": "Who owns Canva? Its founders and investors, at a lower 2026 value",
+      "dek": "A tax ruling explains the US holding company. Investor marks and an employee share price show what the stake is worth in 2026.",
+      "answer": "Canva is owned by private shareholders through Canva, Inc., its US holding company: the three founders, early backers such as Blackbird and AirTree, and later investors including T. Rowe Price and Fidelity. Its last employee share sale valued it at $42 billion in 2025. In 2026 two of its backers marked it down to $34.9 billion.",
       "seo": {
-        "title": "Who Owns Canva? Investors & US Restructure (2026)",
-        "description": "Canva is privately owned. I read the tax ruling behind its US holding company and separate the $40B priced round from IPO speculation."
+        "title": "Who Owns Canva? Founders, Investors and 2026 Value",
+        "description": "Canva is privately owned by its founders and investors through Canva, Inc. Valued at $42B in 2025, it was marked down to $34.9B in 2026. No IPO yet."
       },
       "card": {
         "owner": "Private shareholders via Canva, Inc.",
@@ -1289,14 +1319,15 @@
         "alt": "Canva remains privately owned through a US holding company; the tax ruling describes an identical-number share exchange."
       },
       "takeaways": [
-        "February 12, 2025 US time: the holding-company merger became effective.",
-        "The ruling says shareholders kept equivalent percentages and rights; this was not a cash buyout.",
-        "September 2021: $200M of financing valued Canva at $40B.",
-        "A new holding company does not establish a public listing date."
+        "Owners: the founders and investors including Blackbird, AirTree, T. Rowe Price and Fidelity, through Canva, Inc.",
+        "August 2025: an employee share sale valued Canva at $42 billion; buyers were investors, so no new money went to the company.",
+        "August 2026: Blackbird and AirTree marked their holdings down 17%, to a $34.9 billion company value.",
+        "November 2026: a restructuring affected 1,271 roles, about 22% of staff.",
+        "No IPO has happened. Canva is still private as of December 17, 2026."
       ],
       "changed": [
-        "The supplied brief placed the US restructuring in September 2025. [Class Ruling CR 2025/36](source:canva-ato) gives an earlier effective date and a step-by-step chain. I use that primary record to explain what moved and what shareholders received.",
-        "The current question is whether IPO preparation has become an offering. The documents here establish a private corporate structure and historical financing. They do not establish a completed 2026 IPO. Unverified listing predictions do not belong in the short answer."
+        "Since my October check, Canva's value has moved down on three separate measures. Two of its first Australian backers, Blackbird and AirTree, had external valuers mark it down 17% to $34.9 billion, the [August 2026 reporting](source:canva-markdown-2026) shows. The independent price set for Canva's own employee share issue fell from $38.9 billion to $31 billion. Neither figure is a new financing round.",
+        "The reason given was growth. Canva cut its 2026 revenue growth forecast from 30% to 20%, blamed on the cost of running AI models, while June-quarter revenue still rose 25.2% to $921.9 million. In November Melanie Perkins announced a [restructuring affecting 1,271 roles](source:canva-restructure-2026), about 22% of staff. None of this changed who owns Canva, but it changes what their stakes are worth."
       ],
       "ownership": [
         "Funding releases identify participants, not necessarily the largest current holders. The table therefore dates named backers without inventing a rank or a contemporary percentage.",
@@ -1332,6 +1363,14 @@
           "type": "Named financing investors",
           "sourceId": "canva-2021",
           "date": "2021-09-15",
+          "stake": "Not disclosed",
+          "votes": "Not disclosed"
+        },
+        {
+          "holder": "Fidelity; J.P. Morgan Asset Management",
+          "type": "Buyers in the 2025 employee share sale",
+          "sourceId": "canva-tender-2025",
+          "date": "2025-08",
           "stake": "Not disclosed",
           "votes": "Not disclosed"
         }
@@ -1410,6 +1449,30 @@
           "lead": "Existing shareholders",
           "sourceId": "canva-ato",
           "basis": "disclosed"
+        },
+        {
+          "date": "2025-08-20",
+          "event": "Employee share sale",
+          "amount": "Vested employee shares sold to investors",
+          "valuation": "$42B transaction benchmark",
+          "value": null,
+          "priced": false,
+          "currency": "USD",
+          "lead": "Fidelity; J.P. Morgan Asset Management",
+          "sourceId": "canva-tender-2025",
+          "basis": "reported"
+        },
+        {
+          "date": "2026-08-14",
+          "event": "Fund markdown",
+          "amount": "No capital raised",
+          "valuation": "$34.9B fund mark, not a transaction",
+          "value": null,
+          "priced": false,
+          "currency": "USD",
+          "lead": "Blackbird; AirTree valuers",
+          "sourceId": "canva-markdown-2026",
+          "basis": "reported"
         }
       ],
       "funding": [
@@ -1462,10 +1525,31 @@
           "sourceId": "canva-ato"
         },
         {
-          "date": "2026-10-12",
+          "date": "2025-08-20",
+          "event": "Employee share sale",
+          "ownerAfter": "Fidelity and J.P. Morgan Asset Management buy from staff",
+          "money": "$42B valuation, reported",
+          "sourceId": "canva-tender-2025"
+        },
+        {
+          "date": "2026-08-14",
+          "event": "Blackbird and AirTree mark Canva down",
+          "ownerAfter": "No change in holders",
+          "money": "$34.9B fund value, reported",
+          "sourceId": "canva-markdown-2026"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Restructuring announced",
+          "ownerAfter": "No change in holders",
+          "money": "1,271 roles affected",
+          "sourceId": "canva-restructure-2026"
+        },
+        {
+          "date": "2026-12-17",
           "event": "Research check",
           "ownerAfter": "Private group; current cap table unavailable",
-          "money": "Completed IPO not established in this review",
+          "money": "No IPO filed or completed",
           "sourceId": "canva-ato"
         }
       ],
@@ -1506,7 +1590,7 @@
         },
         {
           "question": "Is Canva publicly traded?",
-          "answer": "This investigation does not establish a completed Canva IPO or public ticker as of the research check. A Delaware parent can have private shares. Corporate reorganization and comments about IPO readiness are different milestones from an admitted exchange listing. The source date matters."
+          "answer": "No. Canva has no public ticker as of December 17, 2026, and I found no public IPO filing. A Delaware parent can have private shares, and talk of a 2027 listing is not an offering. The 2026 markdowns and restructuring make an early listing less likely, but that is my reading, not a company statement."
         },
         {
           "question": "Did Canva move ownership to the US?",
@@ -1514,7 +1598,7 @@
         },
         {
           "question": "What is Canva’s valuation?",
-          "answer": "The chart ends at the $40 billion company financing in September 2021. This historical benchmark is not a current tradable stock price. Later tenders and accounting marks need dates and separate labels before comparison with those financing observations. The source date matters."
+          "answer": "There is no single current price. The last priced financing valued Canva at $40 billion in 2021. A 2025 employee share sale used $42 billion. In August 2026 Blackbird and AirTree marked it at $34.9 billion, and the employee share price fell to $31 billion. None of these is a public stock price."
         },
         {
           "question": "Who built Canva?",
@@ -1523,8 +1607,8 @@
       ],
       "watching": [
         "Next offering: identify the issuer, classes and beneficial ownership table before attaching a listing date.",
-        "Next liquidity transaction: distinguish secondary proceeds from capital raised by the company.",
-        "Next governance refresh: confirm current leadership and votes from a recent direct record."
+        "Next employee share sale: whether its price recovers toward $42 billion or follows the 2026 marks down.",
+        "Restructuring: whether the November 2026 changes lead to a leadership or governance change on a direct record."
       ],
       "methodology": "I read the full ATO ruling in the browser, company funding announcements and historical timeline. The ruling establishes structure, not an audited current cap table. Our [research method](/about/#research-method) separates records, reported developments and interpretation. No confidential listing submission or private register was obtained.",
       "sourceIds": [
@@ -1533,7 +1617,10 @@
         "canva-2021",
         "canva-history",
         "canva-ceo",
-        "canva-coo"
+        "canva-coo",
+        "canva-tender-2025",
+        "canva-markdown-2026",
+        "canva-restructure-2026"
       ],
       "gaps": []
     },
