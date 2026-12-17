@@ -631,6 +631,15 @@ const batches = {
   // mismatch stops the batch before anything is written.
   // December 17 2026: the WordPress-era millionaires-by-state story is
   // rewritten in place (both state measures, answer first).
+  // December 17 2026: the WordPress-era net-worth-by-age story is rewritten
+  // in place on the Fed's 2025 survey, with the percentile calculator.
+  "refresh-2026-12-networth-age": async () => [
+    await markdownArticle(
+      "growth/articles/2026-12-refresh-networth-age/net-worth-by-age.md",
+      "article",
+      "Money",
+    ),
+  ],
   "refresh-2026-12-millionaires": async () => [
     await markdownArticle(
       "growth/articles/2026-12-refresh-millionaires/millionaires-by-state.md",
