@@ -629,6 +629,15 @@ const batches = {
   // and Krispy Kreme keep their refresh-2026-10 key; the WordPress-era
   // Cursor salary story is rewritten in place. Chipotle goes first so a key
   // mismatch stops the batch before anything is written.
+  // December 17 2026: the WordPress-era millionaires-by-state story is
+  // rewritten in place (both state measures, answer first).
+  "refresh-2026-12-millionaires": async () => [
+    await markdownArticle(
+      "growth/articles/2026-12-refresh-millionaires/millionaires-by-state.md",
+      "article",
+      "Money",
+    ),
+  ],
   "refresh-2026-12-decliners": async () => [
     {
       ...(await markdownArticle(
