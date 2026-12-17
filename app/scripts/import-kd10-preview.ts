@@ -679,6 +679,21 @@ const batches = {
       ),
     );
   },
+  // December 17 2026, batch 3: more WordPress-era brand ownership pages,
+  // rewritten in place from primary records.
+  "refresh-2026-12-lost-c": async () => {
+    const dir = "growth/articles/2026-12-refresh-lost/";
+    return Promise.all(
+      [
+        "who-owns-caribou-coffee",
+        "who-owns-einstein-bros",
+        "who-owns-dude-wipes",
+        "who-owns-supreme",
+      ].map((file) =>
+        markdownArticle(dir + file + ".md", "ownership", "Ownership"),
+      ),
+    );
+  },
   "refresh-2026-12-millionaires": async () => [
     await markdownArticle(
       "growth/articles/2026-12-refresh-millionaires/millionaires-by-state.md",
