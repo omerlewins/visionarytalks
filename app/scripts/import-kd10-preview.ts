@@ -640,11 +640,19 @@ const batches = {
       ["how-much-does-it-cost-to-make-a-dollar-bill", "article", "Money"],
       ["who-owned-oldsmobile", "ownership", "Ownership"],
     ];
-    return Promise.all(
-      pages.map(([file, kind, category]) =>
-        markdownArticle(dir + file + ".md", kind, category),
-      ),
-    );
+    return [
+      ...(await Promise.all(
+        pages.map(([file, kind, category]) =>
+          markdownArticle(dir + file + ".md", kind, category),
+        ),
+      )),
+      // The youngest billionaires page keeps its kd10 job key.
+      {
+        ...youngestBillionaires(),
+        jobBatch: "kd10-2026-10",
+        checked: "2026-12-17",
+      },
+    ];
   },
   "refresh-2026-12-millionaires": async () => [
     await markdownArticle(
