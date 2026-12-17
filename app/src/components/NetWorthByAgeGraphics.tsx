@@ -127,6 +127,7 @@ function Calculator() {
   const next = worth == null ? undefined : MILESTONES.find(([i]) => grid[i] > worth);
   const who =
     effective === "owner" ? "homeowner households" : effective === "renter" ? "renter households" : "US households";
+  const peers = effective === "owner" ? "homeowners" : effective === "renter" ? "renters" : "households";
 
   const partValue = (k: string) => parseMoney(parts[k] ?? "") ?? 0;
   const assets = ASSETS.reduce((s, [k]) => s + partValue(k), 0);
@@ -263,8 +264,8 @@ function Calculator() {
             </div>
             <p className="sp-note">
               {next
-                ? `To reach ${next[1]} for ${who.replace(" households", "")} your age (${usd(grid[next[0]])}), you would need about ${usd(grid[next[0]] - worth)} more.`
-                : `You are in the top 1% for ${who.replace(" households", "")} your age; the cutoff in the public survey data is about ${usd(grid[98])}.`}
+                ? `To reach ${next[1]} for ${peers} your age (${usd(grid[next[0]])}), you would need about ${usd(grid[next[0]] - worth)} more.`
+                : `You are in the top 1% for ${peers} your age; the cutoff in the public survey data is about ${usd(grid[98])}.`}
               {thin &&
                 ` Only ${sample} ${compare === "owner" ? "homeowner" : "renter"} households aged ${groupLabel(key)} were surveyed, too few to rank against, so this compares with everyone your age.`}
             </p>
