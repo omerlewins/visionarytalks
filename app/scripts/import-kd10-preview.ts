@@ -631,6 +631,21 @@ const batches = {
   // mismatch stops the batch before anything is written.
   // December 17 2026: the WordPress-era millionaires-by-state story is
   // rewritten in place (both state measures, answer first).
+  // December 17 2026: pages that lost the most clicks after the December
+  // 2026 spam update, rewritten in place (answer first, primary records).
+  "refresh-2026-12-lost": async () => {
+    const dir = "growth/articles/2026-12-refresh-lost/";
+    const pages: [string, Input["kind"], string][] = [
+      ["how-many-billionaires-by-state", "article", "Money"],
+      ["how-much-does-it-cost-to-make-a-dollar-bill", "article", "Money"],
+      ["who-owned-oldsmobile", "ownership", "Ownership"],
+    ];
+    return Promise.all(
+      pages.map(([file, kind, category]) =>
+        markdownArticle(dir + file + ".md", kind, category),
+      ),
+    );
+  },
   "refresh-2026-12-millionaires": async () => [
     await markdownArticle(
       "growth/articles/2026-12-refresh-millionaires/millionaires-by-state.md",
