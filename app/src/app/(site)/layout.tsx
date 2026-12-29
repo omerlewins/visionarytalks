@@ -101,7 +101,9 @@ export default async function Layout({
         <Header
           showCompanyTracker={companyRows.length > 0}
           showWatchlist={Boolean(watchlist)}
-          updated={updated}
+          // Only the front page carries the edition stamp. On articles, a
+          // sitewide "Updated" time contradicts the page's own dates.
+          updated={onHome ? updated : undefined}
           figures={figures}
         />
         <main id="main" className="page-width" tabIndex={-1}>
