@@ -4,7 +4,7 @@ import "@/styles/about.css";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Meet Daniel Mercer, the pen name behind Visionary Talks, and learn about his finance background, independent research methods and corrections contact.",
+    "Daniel Mercer is the pen name behind Visionary Talks. How the research works, why there is a pen name, and how to send corrections.",
   alternates: { canonical: "/about/" },
 };
 export default function AboutPage() {

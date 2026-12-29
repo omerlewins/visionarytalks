@@ -43,16 +43,16 @@ export function About({
       </header>
       <dl className="vt-about-facts">
         <div>
-          <dt>EXPERIENCE</dt>
-          <dd>7 years in finance</dd>
+          <dt>METHOD</dt>
+          <dd>Public records first</dd>
         </div>
         <div>
-          <dt>EDUCATION</dt>
-          <dd>Master’s in economics</dd>
+          <dt>SOURCES</dt>
+          <dd>Linked in every article</dd>
         </div>
         <div>
-          <dt>BACKGROUND</dt>
-          <dd>Major firms &amp; consulting</dd>
+          <dt>CORRECTIONS</dt>
+          <dd>Checked against the record</dd>
         </div>
       </dl>
       <div className="vt-about-reading">
@@ -85,7 +85,7 @@ export function About({
             </h2>
             <p>{profile.privacy}</p>
             <p>
-              I share my background, explain my research methods and provide a
+              I explain my research methods, show my sources and provide a
               direct contact for questions and corrections.
             </p>
           </section>
